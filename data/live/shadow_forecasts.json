@@ -308,5 +308,36 @@
     "training_hash": "d5b82f456d561ae3ca49ddb29fbc59b3a8e7874f70d2be25c1ebdb0b7d45b2de",
     "training_matches": 4180,
     "trial": "elo-form-10-v1"
+  },
+  "2026/27:125": {
+    "away_team": "Ipswich",
+    "feature_contract": "prematch-v2-shot-proxy",
+    "features": {
+      "Adjusted_Attack_Diff_10": 0.011558255524431953,
+      "Adjusted_Defense_Diff_10": -0.06429436841538227,
+      "Elo_Diff": -8.932922007714751
+    },
+    "home_team": "Coventry",
+    "information_cutoff": "2026-11-30T15:09:25.168882+00:00",
+    "issued_at": "2026-11-30T15:09:29.141019+00:00",
+    "kickoff_at": "2026-12-01T20:00:00+00:00",
+    "lead_hours": 28.8419052725,
+    "match_id": 125,
+    "probabilities": {
+      "elo": {
+        "away": 0.3132091694879847,
+        "draw": 0.2609712621956756,
+        "home": 0.4258195683163397
+      },
+      "elo_form_10": {
+        "away": 0.2994991682980412,
+        "draw": 0.25869961472438846,
+        "home": 0.4418012169775704
+      }
+    },
+    "state_observed_at": "2026-11-30T15:09:07.037736+00:00",
+    "training_hash": "d5b82f456d561ae3ca49ddb29fbc59b3a8e7874f70d2be25c1ebdb0b7d45b2de",
+    "training_matches": 4180,
+    "trial": "elo-form-10-v1"
   }
 }
