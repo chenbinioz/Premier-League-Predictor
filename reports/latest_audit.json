@@ -1,5 +1,5 @@
 {
-  "audited_at": "2026-11-30T15:09:09.794235+00:00",
+  "audited_at": "2026-11-30T15:09:19.035343+00:00",
   "feature_contract": "prematch-v2-shot-proxy",
   "sqlite_integrity": "ok",
   "fixtures": 380,
@@ -18,8 +18,8 @@
   },
   "state_replay_checked_teams": 20,
   "applied_results": 120,
-  "locked_forecasts": 120,
-  "verified_forecasts_checked": 30,
+  "locked_forecasts": 130,
+  "verified_forecasts_checked": 40,
   "legacy_quarantined": 90,
   "legacy_payloads_unchanged": true,
   "model_version": "603f94bdcd0988c9",
@@ -78,7 +78,7 @@
     {
       "severity": "low",
       "code": "market_snapshot_coverage",
-      "message": "30 eligible forecasts have no contemporaneous bookmaker quote; excluded from the common-cohort market race"
+      "message": "40 eligible forecasts have no contemporaneous bookmaker quote; excluded from the common-cohort market race"
     },
     {
       "severity": "info",
