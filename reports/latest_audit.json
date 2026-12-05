@@ -1,10 +1,10 @@
 {
-  "audited_at": "2026-12-04T05:06:18.878839+00:00",
+  "audited_at": "2026-12-05T13:10:55.205091+00:00",
   "feature_contract": "prematch-v2-shot-proxy",
   "sqlite_integrity": "ok",
   "fixtures": 380,
-  "completed": 129,
-  "pending": 251,
+  "completed": 130,
+  "pending": 250,
   "overdue": 0,
   "missing_observed_stats": {
     "home_shots_on_target": 0,
@@ -17,7 +17,7 @@
     "away_fouls": 0
   },
   "state_replay_checked_teams": 20,
-  "applied_results": 129,
+  "applied_results": 130,
   "locked_forecasts": 140,
   "verified_forecasts_checked": 50,
   "legacy_quarantined": 90,
@@ -52,21 +52,21 @@
   "model_only_metrics": {
     "blend": {
       "hits": 20,
-      "total": 39,
-      "acc": 51.282051282051285,
-      "loss": 1.0360428938485502
+      "total": 40,
+      "acc": 50.0,
+      "loss": 1.0435277418709075
     },
     "ndc": {
       "hits": 20,
-      "total": 39,
-      "acc": 51.282051282051285,
-      "loss": 1.0607699357168925
+      "total": 40,
+      "acc": 50.0,
+      "loss": 1.06753171872448
     },
     "xgb": {
       "hits": 20,
-      "total": 39,
-      "acc": 51.282051282051285,
-      "loss": 1.0322168338845514
+      "total": 40,
+      "acc": 50.0,
+      "loss": 1.0399322752767421
     }
   },
   "findings": [
