@@ -1176,5 +1176,129 @@
     "training_hash": "d5b82f456d561ae3ca49ddb29fbc59b3a8e7874f70d2be25c1ebdb0b7d45b2de",
     "training_matches": 4180,
     "trial": "elo-form-10-v1"
+  },
+  "2026/27:151": {
+    "away_team": "Coventry",
+    "feature_contract": "prematch-v2-shot-proxy",
+    "features": {
+      "Adjusted_Attack_Diff_10": 0.3271658625730993,
+      "Adjusted_Defense_Diff_10": -0.5333907866070405,
+      "Elo_Diff": 147.1496294627534
+    },
+    "home_team": "Bournemouth",
+    "information_cutoff": "2026-12-18T10:28:32.962262+00:00",
+    "issued_at": "2026-12-18T10:28:36.104190+00:00",
+    "kickoff_at": "2026-12-19T15:00:00+00:00",
+    "lead_hours": 28.523304391666667,
+    "match_id": 151,
+    "probabilities": {
+      "elo": {
+        "away": 0.11968377091375611,
+        "draw": 0.20438448271877488,
+        "home": 0.6759317463674691
+      },
+      "elo_form_10": {
+        "away": 0.10250970863344866,
+        "draw": 0.1862207750845721,
+        "home": 0.7112695162819792
+      }
+    },
+    "state_observed_at": "2026-12-18T10:28:16.374820+00:00",
+    "training_hash": "d5b82f456d561ae3ca49ddb29fbc59b3a8e7874f70d2be25c1ebdb0b7d45b2de",
+    "training_matches": 4180,
+    "trial": "elo-form-10-v1"
+  },
+  "2026/27:153": {
+    "away_team": "Newcastle",
+    "feature_contract": "prematch-v2-shot-proxy",
+    "features": {
+      "Adjusted_Attack_Diff_10": 0.08670783965633043,
+      "Adjusted_Defense_Diff_10": 0.1750568047979426,
+      "Elo_Diff": 42.38604795943297
+    },
+    "home_team": "Brentford",
+    "information_cutoff": "2026-12-18T10:28:32.962262+00:00",
+    "issued_at": "2026-12-18T10:28:36.104190+00:00",
+    "kickoff_at": "2026-12-19T12:30:00+00:00",
+    "lead_hours": 26.023304391666667,
+    "match_id": 153,
+    "probabilities": {
+      "elo": {
+        "away": 0.23661057714680273,
+        "draw": 0.24961024666385936,
+        "home": 0.5137791761893379
+      },
+      "elo_form_10": {
+        "away": 0.25577822722713783,
+        "draw": 0.2631756177309613,
+        "home": 0.4810461550419009
+      }
+    },
+    "state_observed_at": "2026-12-18T10:28:16.374820+00:00",
+    "training_hash": "d5b82f456d561ae3ca49ddb29fbc59b3a8e7874f70d2be25c1ebdb0b7d45b2de",
+    "training_matches": 4180,
+    "trial": "elo-form-10-v1"
+  },
+  "2026/27:156": {
+    "away_team": "Fulham",
+    "feature_contract": "prematch-v2-shot-proxy",
+    "features": {
+      "Adjusted_Attack_Diff_10": -0.09620896542827657,
+      "Adjusted_Defense_Diff_10": -0.0033136769620128737,
+      "Elo_Diff": 47.95953486179701
+    },
+    "home_team": "Leeds",
+    "information_cutoff": "2026-12-18T10:28:32.962262+00:00",
+    "issued_at": "2026-12-18T10:28:36.104190+00:00",
+    "kickoff_at": "2026-12-19T15:00:00+00:00",
+    "lead_hours": 28.523304391666667,
+    "match_id": 156,
+    "probabilities": {
+      "elo": {
+        "away": 0.22898946345579133,
+        "draw": 0.2478406233652331,
+        "home": 0.5231699131789757
+      },
+      "elo_form_10": {
+        "away": 0.2515798901283576,
+        "draw": 0.2534205571488003,
+        "home": 0.4949995527228422
+      }
+    },
+    "state_observed_at": "2026-12-18T10:28:16.374820+00:00",
+    "training_hash": "d5b82f456d561ae3ca49ddb29fbc59b3a8e7874f70d2be25c1ebdb0b7d45b2de",
+    "training_matches": 4180,
+    "trial": "elo-form-10-v1"
+  },
+  "2026/27:158": {
+    "away_team": "Hull",
+    "feature_contract": "prematch-v2-shot-proxy",
+    "features": {
+      "Adjusted_Attack_Diff_10": 0.3912298345946566,
+      "Adjusted_Defense_Diff_10": -0.6495493808049535,
+      "Elo_Diff": 155.5616313863543
+    },
+    "home_team": "Man City",
+    "information_cutoff": "2026-12-18T10:28:32.962262+00:00",
+    "issued_at": "2026-12-18T10:28:36.104190+00:00",
+    "kickoff_at": "2026-12-19T15:00:00+00:00",
+    "lead_hours": 28.523304391666667,
+    "match_id": 158,
+    "probabilities": {
+      "elo": {
+        "away": 0.1126986325963755,
+        "draw": 0.20004503847275806,
+        "home": 0.6872563289308665
+      },
+      "elo_form_10": {
+        "away": 0.08959489082893964,
+        "draw": 0.1747517491063237,
+        "home": 0.7356533600647367
+      }
+    },
+    "state_observed_at": "2026-12-18T10:28:16.374820+00:00",
+    "training_hash": "d5b82f456d561ae3ca49ddb29fbc59b3a8e7874f70d2be25c1ebdb0b7d45b2de",
+    "training_matches": 4180,
+    "trial": "elo-form-10-v1"
   }
 }
