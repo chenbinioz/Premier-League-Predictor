@@ -1,10 +1,10 @@
 {
-  "audited_at": "2026-11-27T13:41:42.234615+00:00",
+  "audited_at": "2026-12-22T11:17:07.915930+00:00",
   "feature_contract": "prematch-v2-shot-proxy",
   "sqlite_integrity": "ok",
   "fixtures": 380,
-  "completed": 110,
-  "pending": 270,
+  "completed": 160,
+  "pending": 220,
   "overdue": 0,
   "missing_observed_stats": {
     "home_shots_on_target": 0,
@@ -17,9 +17,9 @@
     "away_fouls": 0
   },
   "state_replay_checked_teams": 20,
-  "applied_results": 110,
-  "locked_forecasts": 120,
-  "verified_forecasts_checked": 30,
+  "applied_results": 160,
+  "locked_forecasts": 170,
+  "verified_forecasts_checked": 80,
   "legacy_quarantined": 90,
   "legacy_payloads_unchanged": true,
   "model_version": "603f94bdcd0988c9",
@@ -51,22 +51,22 @@
   },
   "model_only_metrics": {
     "blend": {
-      "hits": 10,
-      "total": 20,
-      "acc": 50.0,
-      "loss": 1.0266603614273133
+      "hits": 33,
+      "total": 70,
+      "acc": 47.142857142857146,
+      "loss": 1.0434649761264678
     },
     "ndc": {
-      "hits": 10,
-      "total": 20,
-      "acc": 50.0,
-      "loss": 1.0580044909666195
+      "hits": 34,
+      "total": 70,
+      "acc": 48.57142857142857,
+      "loss": 1.0550166552873048
     },
     "xgb": {
-      "hits": 11,
-      "total": 20,
-      "acc": 55.0,
-      "loss": 1.0124823799643186
+      "hits": 35,
+      "total": 70,
+      "acc": 50.0,
+      "loss": 1.0564103852472897
     }
   },
   "findings": [
@@ -78,7 +78,7 @@
     {
       "severity": "low",
       "code": "market_snapshot_coverage",
-      "message": "30 eligible forecasts have no contemporaneous bookmaker quote; excluded from the common-cohort market race"
+      "message": "80 eligible forecasts have no contemporaneous bookmaker quote; excluded from the common-cohort market race"
     },
     {
       "severity": "info",
