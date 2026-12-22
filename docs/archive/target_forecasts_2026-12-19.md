@@ -59,4 +59,4 @@ Percentages show home win, draw and away win in that order. The score is the mos
 | Tuned LightGBM | 56.5% | 23.0% | 20.5% | 1-0 |
 | Combined | 57.5% | 22.1% | 20.5% | 1-1 |
 
-Trial bundle `3a74a4d50fe0b42491cb4eb27e140ca4387d2d7694be77e4190d6e0ddf47503e`. [Historical evaluation](target_trials.md)
+Trial bundle `3a74a4d50fe0b42491cb4eb27e140ca4387d2d7694be77e4190d6e0ddf47503e`. [Historical evaluation](../../reports/target_trials.md)

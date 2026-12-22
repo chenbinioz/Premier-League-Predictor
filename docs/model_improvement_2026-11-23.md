@@ -8,7 +8,7 @@ In parallel, start collecting timestamped odds and source snapshots, and fix how
 
 ## Measured performance
 
-The saved training report uses 2,660 training matches through 2022/23, 380 in 2023/24 for XGBoost calibration and neural early stopping, 380 in 2024/25 for blend selection, and 380 in 2025/26 for testing. The deployed outcome forecast is roughly 56% neural Dixon–Coles and 44% market-free XGBoost. Exact score candidates come from the neural score distribution. The market-aware XGBoost artifact is an offline challenger. [Training procedure](../scripts/train_models.py) · [Saved evaluation](training_evaluation.json) · [Deployed manifest](../models/bin/manifest.json)
+The saved training report uses 2,660 training matches through 2022/23, 380 in 2023/24 for XGBoost calibration and neural early stopping, 380 in 2024/25 for blend selection, and 380 in 2025/26 for testing. The deployed outcome forecast is roughly 56% neural Dixon–Coles and 44% market-free XGBoost. Exact score candidates come from the neural score distribution. The market-aware XGBoost artifact is an offline challenger. [Training procedure](../scripts/train_models.py) · [Saved evaluation](../reports/training_evaluation.json) · [Deployed manifest](../models/bin/manifest.json)
 
 | Forecast | 2024/25 log loss | 2025/26 log loss | 2025/26 Brier | 2025/26 accuracy |
 | --- | ---: | ---: | ---: | ---: |
