@@ -3,7 +3,7 @@ import pandas as pd
 import streamlit as st
 
 from src.dashboard import standings, remaining_grids, simulate_table, ROOT
-from src.matchday_ui import DB, models, season, stamp, heading, metrics
+from src.matchday_ui import data_version, models, season, stamp, heading, metrics
 
 data = season()
 heading("League predictions", "Season simulator   /   2026–27")
@@ -23,7 +23,7 @@ n = a.select_slider("Seasons to simulate", options=[500, 1000, 5000, 10000], val
 if b.button("Resimulate", type="primary", icon=":material/refresh:", width="stretch"):
     st.session_state.league_seed = st.session_state.get("league_seed", 42) + 1
 try:
-    projections, ranks = simulate((str(DB),stamp(DB),stamp(ROOT / "models/bin/manifest.json")), n,
+    projections, ranks = simulate((data_version(),stamp(ROOT / "models/bin/manifest.json")), n,
                                   st.session_state.get("league_seed",42), data)
 except ValueError as exc:
     st.warning(f"Reconcile the fixture schedule before simulating. {exc}")

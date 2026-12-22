@@ -167,7 +167,15 @@ The daily workflow generates player projections. The [matchday workflow](.github
 
 ## Scheduled forecast trials and manual release policy
 
-The [daily job](.github/workflows/epl_live_pipeline.yml) reconciles results, verifies and locks the approved gameweek forecasts, then updates the [trial ledger](data/live/trial/ledger.json). The [matchday job](.github/workflows/player_previews.yml) polls within 90 minutes before kickoff and from 105 minutes after kickoff while a result is pending. The UTC polling hours are 10–23 on weekends and 17–23 on weekdays. Outside these windows and during provider delays the next scheduled run catches up on results. Late lineup announcements can be missed. Both workflows serialize database publication. Enabling them on GitHub requires publishing these changes and enabling Actions with repository write permission.
+The [daily job](.github/workflows/epl_live_pipeline.yml) reconciles results, verifies and locks the approved gameweek forecasts, then updates the [trial ledger](data/live/trial/ledger.json). It is scheduled twice a day because GitHub can start jobs hours late. The [matchday job](.github/workflows/player_previews.yml) is offered every hour and exits at once unless a kickoff is near or a result is missing. Otherwise [one run](scripts/matchday_watch.py) stays active for up to 5 hours 20 minutes. It checks every five minutes for confirmed lineups from 75 minutes before kickoff and for results from 115 minutes after. It gives way to the daily job. Late lineup announcements can still be missed.
+
+Football-Data often publishes a day or two after a match. Until then [ESPN](src/data/espn_results.py) supplies the score and team statistics, checked against the official score once FPL marks the match finished. Football-Data values replace them when available. A score without statistics is held back for two days because the forecasts need both.
+
+### Keeping the app current
+
+The app checks GitHub every five minutes while it runs and copies the published data into `data/synced/`. Open pages redraw when something changes. It never modifies your branches, uncommitted work or `data/live/`. Set `LIVE_DB_PATH` to any other file to turn the copy off. The sidebar shows the age of the data. New code still needs a `git pull` and a restart.
+
+On a Mac, `scripts/background_app.sh install` starts the app at login and restarts it if it stops. Open http://localhost:8501. Remove it with `scripts/background_app.sh uninstall`.
 
 Run the same stages from the project root. The first two commands update the live database. The daily command uses the approved model and allows new production locks. Omit both flags for a trial using the existing snapshot. Use a separate database and folder for simulations.
 

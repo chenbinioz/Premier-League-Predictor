@@ -7,10 +7,13 @@ for name in ("OMP_NUM_THREADS", "MKL_NUM_THREADS", "OPENBLAS_NUM_THREADS"):
 from dotenv import load_dotenv
 import streamlit as st
 
+from src.matchday_ui import live_updates, start_sync
+
 load_dotenv()
 st.set_page_config(page_title="Matchday · Premier League", page_icon=":material/sports_soccer:",
                    layout="wide", initial_sidebar_state="expanded")
 
+start_sync()
 sections = {
     "Match centre": [("overview", "Overview", "dashboard"), ("matches", "Match predictions", "sports_soccer"),
                      ("teams", "Team analysis", "shield"), ("players", "Player analysis", "groups")],
@@ -34,5 +37,6 @@ with st.sidebar:
     st.divider()
     st.caption(":material/contrast: Light or dark mode · ⋮ → Light / Dark")
     st.page_link(classic, width="stretch")
+    live_updates()
 
 current.run()
