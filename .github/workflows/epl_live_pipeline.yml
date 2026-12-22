@@ -4,7 +4,9 @@ on:
   pull_request:
     branches: [main]
   schedule:
-    - cron: '0 4 * * *' # Daily at 04:00 UTC
+    # GitHub can start these hours late, so a second run covers forecasts due within 30 hours of kickoff.
+    - cron: '17 4 * * *'
+    - cron: '17 16 * * *'
   workflow_dispatch:
     inputs:
       action:

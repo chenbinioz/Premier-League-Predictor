@@ -241,3 +241,6 @@ data/optimisation/
 
 # Cached public Understat event archives
 data/backtest/events/
+
+# Copy of the published data, refreshed by the running app
+data/synced/

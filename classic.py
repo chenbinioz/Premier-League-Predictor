@@ -20,7 +20,6 @@ import json
 from contextlib import closing
 import re
 import sys
-import subprocess
 from pathlib import Path
 import joblib
 import numpy as np
@@ -50,6 +49,7 @@ from scripts.predict_next_gameweek import (
     run_xgb_inference,
     snapshot as model_snapshot, _load_ndc, _load_xgb, model_manifest,
 )
+from src import live_sync
 from src.data.live_fetchers import fetch_from_football_data_csv, normalize_team_name
 from src.evaluation import eligible, common_cohort, model_metrics, score_candidates, market_triplet, tracker_coverage
 
@@ -847,9 +847,7 @@ if not ndc_available:
     )
 
 # Load Live database
-LIVE_DB_PATH = os.environ.get("LIVE_DB_PATH", "data/live/epl_2627.db")
-if not os.path.isabs(LIVE_DB_PATH):
-    LIVE_DB_PATH = os.path.join(REPO_ROOT, LIVE_DB_PATH)
+LIVE_DB_PATH = str(live_sync.database())
 
 df_fixtures, df_predictions = load_live_tracker_data(LIVE_DB_PATH)
 live_team_states = load_live_team_states(LIVE_DB_PATH)
@@ -873,40 +871,12 @@ selected_gw = st.sidebar.selectbox(
     key="tracker_gameweek"
 )
 
-# Sidebar expander for live data pipeline & git sync
-with st.sidebar.expander("⚡ Pipeline & Data Sync", expanded=False):
-    st.caption("Fetch live match results, update team states, and sync GitHub repo.")
-    
-    if st.button("📥 Pull Latest from GitHub", help="Fetch and fast-forward latest data commits from remote main", width="stretch"):
-        with st.spinner("Executing git pull origin main..."):
-            try:
-                res = subprocess.run(["git", "pull", "origin", "main"], capture_output=True, text=True, timeout=30)
-                if res.returncode == 0:
-                    st.success("Successfully pulled latest commits!")
-                    st.cache_data.clear()
-                    st.cache_resource.clear()
-                    st.rerun()
-                else:
-                    st.error(f"Git pull failed: {res.stderr or res.stdout}")
-            except Exception as e:
-                st.error(f"Failed to execute git pull: {e}")
-                
-    if st.button("🔄 Run Live Update Pipeline", help="Reconcile the official schedule/results and lock missing future forecasts", width="stretch"):
-        with st.spinner("Running live state update & prediction engine..."):
-            try:
-                res1 = subprocess.run([sys.executable, "scripts/update_live_state.py", "--db", LIVE_DB_PATH], capture_output=True, text=True, timeout=120)
-                if res1.returncode != 0:
-                    raise RuntimeError(res1.stderr or res1.stdout)
-                res2 = subprocess.run([sys.executable, "scripts/predict_next_gameweek.py", "--auto", "--db", LIVE_DB_PATH], capture_output=True, text=True, timeout=120)
-                if res1.returncode == 0 and res2.returncode == 0:
-                    st.success("Live states and predictions recalculated!")
-                    st.cache_data.clear()
-                    st.cache_resource.clear()
-                    st.rerun()
-                else:
-                    st.error(f"Pipeline failed:\n{res1.stderr or res1.stdout}\n{res2.stderr or res2.stdout}")
-            except Exception as e:
-                st.error(f"Failed to execute live pipeline: {e}")
+# Data arrives automatically. This only checks sooner.
+if st.sidebar.button("Check for updates now", width="stretch"):
+    with st.spinner("Checking GitHub"):
+        live_sync.sync()
+    st.cache_data.clear()
+    st.rerun()
 
 # ---------------------------------------------------------------------------
 # Navigation Tabs

@@ -2,7 +2,6 @@
 import base64
 from functools import lru_cache
 from html import escape
-import os
 from pathlib import Path
 
 import numpy as np
@@ -10,9 +9,8 @@ import pandas as pd
 import plotly.graph_objects as go
 import streamlit as st
 
+from src import live_sync
 from src.dashboard import BADGES, ROOT, grid_summary, read_season, sample_scores
-
-DB = ROOT / os.getenv("LIVE_DB_PATH", "data/live/epl_2627.db")
 
 
 def stamp(path):
@@ -24,12 +22,40 @@ def _load(path, version):
     return read_season(path)
 
 
+def data_version():
+    db = live_sync.database()
+    return tuple((str(p), stamp(p)) for p in sorted([db, *(db.parent / "trial").glob("*.json")]))
+
+
 def season():
-    if not DB.exists():
+    db = live_sync.database()
+    if not db.exists():
         st.error("Live database unavailable. Check LIVE_DB_PATH in your project environment.")
         st.stop()
-    paths = [DB, *(DB.parent / "trial").glob("*.json")]
-    return _load(DB, tuple((str(p), stamp(p)) for p in sorted(paths)))
+    return _load(db, data_version())
+
+
+@st.cache_resource
+def start_sync():
+    return live_sync.start()
+
+
+@st.fragment(run_every=30)
+def live_updates():
+    """Redraw an open page when new data arrives, and show how fresh it is."""
+    version = data_version()
+    if st.session_state.setdefault("data_version", version) != version:
+        st.session_state.data_version = version
+        st.rerun(scope="app")
+    state = live_sync.status()
+    if state.get("error"):
+        st.caption(":material/cloud_off: Update check failed. Showing the last saved data.")
+    elif state.get("checked_at"):
+        minutes = (pd.Timestamp.now(tz="UTC") - pd.Timestamp(state["checked_at"])).total_seconds() // 60
+        published = pd.Timestamp(state["published_at"]).tz_convert("Europe/London")
+        st.caption(f":material/sync: Data from {published:%a %d %b, %H:%M}  \nChecked {minutes:.0f} min ago")
+    else:
+        st.caption(":material/sync: Checking for updates")
 
 
 @st.cache_resource(max_entries=2)

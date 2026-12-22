@@ -10,6 +10,7 @@ import sqlite3
 import sys
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0,str(ROOT))
+from src.data.espn_results import fetch_missing
 from src.data.live_fetchers import fetch_results, fetch_official_schedule, fetch_upcoming_odds
 from src.data.state_manager import TeamStateManager, utcnow
 
@@ -46,6 +47,15 @@ def merge_official_scores(results, schedule):
     return list(merged.values())
 
 
+def await_statistics(results, schedule, now=None):
+    """Hold back a bare score for two days, since forecasts need the match statistics too."""
+    now = now or datetime.now(timezone.utc)
+    recent = {(r["home_team"], r["away_team"]) for r in schedule if r.get("kickoff_at")
+              and now - datetime.fromisoformat(r["kickoff_at"]) < timedelta(days=2)}
+    return [r for r in results if r.get("home_shots") is not None
+            or (r["home_team"], r["away_team"]) not in recent]
+
+
 def _reconcile(db_path, results_csv=None, gameweek=None, dry_run=False, include_understat=False, schedule_csv=None, odds_csv=None):
     schedule = fetch_official_schedule(schedule_csv) if not dry_run else None
     try:
@@ -55,7 +65,9 @@ def _reconcile(db_path, results_csv=None, gameweek=None, dry_run=False, include_
             raise
         results = []
     if schedule:
-        results = merge_official_scores(results, schedule)
+        if results_csv is None:
+            results = results + fetch_missing(schedule, results)
+        results = await_statistics(merge_official_scores(results, schedule), schedule)
         if not results:
             raise RuntimeError("Neither results source returned usable completed matches")
     quotes = fetch_upcoming_odds(odds_csv) if not dry_run and (odds_csv is not None or results_csv is None) else []
