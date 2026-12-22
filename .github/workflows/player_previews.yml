@@ -1,0 +1,62 @@
+name: Matchday ratings and lineup trials
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: '10,40 10-23 * * 0,6'
+    - cron: '10,40 17-23 * * 1-5'
+
+permissions:
+  contents: write
+
+concurrency:
+  group: epl-live-database-production
+  cancel-in-progress: false
+
+jobs:
+  matchday:
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@v4
+      - name: Check kickoff windows
+        id: window
+        run: python3 scripts/fixture_window.py >> "$GITHUB_OUTPUT"
+      - uses: actions/setup-python@v5
+        if: steps.window.outputs.lineup == 'true' || steps.window.outputs.results == 'true'
+        with:
+          python-version: '3.13'
+          cache: pip
+      - name: Verify approved bundle and install dependencies
+        if: steps.window.outputs.lineup == 'true' || steps.window.outputs.results == 'true'
+        run: |
+          python scripts/check_production.py
+          python -m pip install -r requirements.txt
+      - name: Record reported starting elevens before kickoff
+        if: steps.window.outputs.lineup == 'true'
+        run: python scripts/forecast_cycle.py lineup --preview-dir player-report
+      - name: Save lineup locks before contacting results providers
+        if: steps.window.outputs.lineup == 'true'
+        uses: stefanzweifel/git-auto-commit-action@v5
+        with:
+          commit_message: "auto: record pre-kickoff lineup trials"
+          file_pattern: "data/live/trial/*.json"
+      - name: Refresh ratings and evaluate results
+        if: always() && steps.window.outputs.results == 'true'
+        id: results
+        run: |
+          python scripts/check_production.py
+          python scripts/forecast_cycle.py results --reconcile
+          python scripts/audit_project.py --strict --output reports/latest_audit.json
+      - name: Publish audited results and candidate metrics
+        if: always() && steps.results.outcome == 'success'
+        uses: stefanzweifel/git-auto-commit-action@v5
+        with:
+          commit_message: "auto: update matchday ratings and experimental leaderboard"
+          file_pattern: "data/live/epl_2627.db data/live/trial/*.json reports/latest_audit.json"
+      - name: Preserve full lineup context
+        if: always() && hashFiles('player-report/*.json') != ''
+        uses: actions/upload-artifact@v4
+        with:
+          name: player-forecasts
+          path: player-report/*.json

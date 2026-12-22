@@ -1,0 +1,46 @@
+name: Verify and extend historical event data
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: '25 6 * * 2'
+permissions:
+  contents: read
+concurrency:
+  group: epl-event-archive
+  cancel-in-progress: false
+jobs:
+  archive:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.13'
+          cache: pip
+      - run: python -m pip install -r requirements.txt
+      - name: Restore historical downloads
+        id: archive
+        uses: actions/cache/restore@v4
+        with:
+          path: |
+            data/backtest/events
+            data/backtest/understat_team_match.csv
+          key: epl-events-${{ hashFiles('data/backtest/event_hashes.json') }}
+          restore-keys: epl-events-
+      - name: Check for new complete seasons and reconcile results
+        run: python -B scripts/event_archive.py --refresh > coverage.json
+      - name: Cache validated downloads
+        if: steps.archive.outputs.cache-matched-key != format('epl-events-{0}', hashFiles('data/backtest/event_hashes.json'))
+        uses: actions/cache/save@v4
+        with:
+          path: |
+            data/backtest/events
+            data/backtest/understat_team_match.csv
+          key: epl-events-${{ hashFiles('data/backtest/event_hashes.json') }}
+      - uses: actions/upload-artifact@v4
+        with:
+          name: event-archive-coverage
+          path: |
+            coverage.json
+            data/backtest/event_hashes.json

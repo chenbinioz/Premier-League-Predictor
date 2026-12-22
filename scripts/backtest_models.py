@@ -28,7 +28,7 @@ DEFAULT_SEASONS = ("2018/19", "2019/20", "2020/21", "2021/22",
 OUTCOMES = ("away", "draw", "home")
 
 
-def replay(raw, horizon_hours, result_lag_hours, *, return_engine=False):
+def replay(raw, horizon_hours, result_lag_hours, *, return_engine=False, engine_factory=ChallengerEngine):
     """Estimate when a historical result and its statistics could be used."""
     # Canonical rows normalize teams and dates using the live pipeline rules.
     rows = historical_rows(raw)
@@ -41,7 +41,7 @@ def replay(raw, horizon_hours, result_lag_hours, *, return_engine=False):
         if key in times:
             raise ValueError(f"Duplicate historical fixture: {key}")
         times[key] = item.get("Time")
-    engine = ChallengerEngine()
+    engine = engine_factory()
     output = []
     prior_season_available = None
     for season in sorted({row["season"] for row in rows}):

@@ -1,0 +1,41 @@
+{
+  "approval": "Manual approval required for production changes",
+  "approved_version": "603f94bdcd0988c9",
+  "coverage": {
+    "changed": 0,
+    "completed": 0,
+    "locks": 32,
+    "pending": 32
+  },
+  "feed_errors": [],
+  "matched_to_form": {},
+  "matched_to_production": {},
+  "matched_to_season": {},
+  "overall": {
+    "production": {
+      "accuracy": 0.4,
+      "away_mae": 1.0981577154558324,
+      "brier": 0.6865530657551235,
+      "exact": 0.04,
+      "home_mae": 1.0218019945354953,
+      "joint_objective": 2.204296916067969,
+      "monitor": {
+        "joint_loss_change": -0.06469503252699793,
+        "status": "ok"
+      },
+      "n": 50,
+      "outcome_loss": 1.1228262409665588,
+      "score_loss": 3.285767591169379,
+      "top3": 0.24,
+      "top5": 0.36,
+      "total_mae": 1.4103056320827883
+    }
+  },
+  "score_calibration": {},
+  "trial_months": [
+    "2026-12"
+  ],
+  "weight_versions": [
+    "15-00d601815d8e"
+  ]
+}

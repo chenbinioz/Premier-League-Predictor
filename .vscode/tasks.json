@@ -1,0 +1,13 @@
+{
+    "version": "2.0.0",
+    "tasks": [
+        {
+            "label": "Run Premier League predictor",
+            "type": "process",
+            "command": "${workspaceFolder}/venv/bin/python",
+            "args": ["-m", "streamlit", "run", "${workspaceFolder}/app.py"],
+            "options": {"cwd": "${workspaceFolder}"},
+            "problemMatcher": []
+        }
+    ]
+}

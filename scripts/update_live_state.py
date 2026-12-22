@@ -27,6 +27,25 @@ def overdue_fixtures(conn, now=None):
     return [dict(r) for r in conn.execute("SELECT match_id,home_team,away_team,match_date FROM fixtures_26_27 WHERE status='pending' AND schedule_status!='postponed' AND match_date <= ?",((now-timedelta(days=2)).date().isoformat(),))]
 
 
+def merge_official_scores(results, schedule):
+    """Keep detailed results and fill individual gaps from finished FPL fixtures."""
+    merged = {(row["home_team"], row["away_team"]): row for row in results}
+    for row in schedule:
+        goals = row.get("official_home_goals"), row.get("official_away_goals")
+        if None in goals:
+            continue
+        key = row["home_team"], row["away_team"]
+        if key in merged:
+            result = merged[key]
+            if (result["home_goals"], result["away_goals"]) != goals:
+                raise ValueError(f"Official and CSV scores disagree: {key[0]} vs {key[1]}")
+            continue
+        merged[key] = dict(home_team=key[0], away_team=key[1], match_date=row["match_date"],
+                           home_goals=goals[0], away_goals=goals[1],
+                           result_source="premier-league-fpl", observed_at=utcnow())
+    return list(merged.values())
+
+
 def _reconcile(db_path, results_csv=None, gameweek=None, dry_run=False, include_understat=False, schedule_csv=None, odds_csv=None):
     schedule = fetch_official_schedule(schedule_csv) if not dry_run else None
     try:
@@ -34,19 +53,11 @@ def _reconcile(db_path, results_csv=None, gameweek=None, dry_run=False, include_
     except RuntimeError:
         if not schedule:
             raise
-        results = [dict(home_team=r['home_team'],away_team=r['away_team'],match_date=r['match_date'],
-                        home_goals=int(r['official_home_goals']),away_goals=int(r['official_away_goals']),
-                        result_source='premier-league-fpl',observed_at=utcnow())
-                   for r in schedule if r.get('official_home_goals') is not None and r.get('official_away_goals') is not None]
-        if not results:
-            raise RuntimeError('Neither results source returned usable completed matches')
+        results = []
     if schedule:
-        official={(r['home_team'],r['away_team']):r for r in schedule}
-        for result in results:
-            reference=official.get((result['home_team'],result['away_team']))
-            if reference and reference.get('official_home_goals') is not None:
-                if (result['home_goals'],result['away_goals']) != (reference['official_home_goals'],reference['official_away_goals']):
-                    raise ValueError(f"Official and CSV scores disagree: {result['home_team']} vs {result['away_team']}")
+        results = merge_official_scores(results, schedule)
+        if not results:
+            raise RuntimeError("Neither results source returned usable completed matches")
     quotes = fetch_upcoming_odds(odds_csv) if not dry_run and (odds_csv is not None or results_csv is None) else []
     if dry_run:
         with closing(sqlite3.connect(f'file:{db_path}?mode=ro',uri=True)) as conn, conn:

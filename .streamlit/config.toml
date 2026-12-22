@@ -1,0 +1,29 @@
+[theme]
+baseRadius = "0.8rem"
+buttonRadius = "full"
+showWidgetBorder = true
+chartCategoricalColors = ["#7554ed", "#0cb486", "#f09642", "#4398ee", "#d25496"]
+
+[theme.light]
+primaryColor = "#6339CF"
+backgroundColor = "#FAFAFE"
+secondaryBackgroundColor = "#F0EFF8"
+textColor = "#201B36"
+borderColor = "#DFDFEC"
+greenColor = "#06836C"
+
+[theme.light.sidebar]
+backgroundColor = "#F1F0F9"
+secondaryBackgroundColor = "#FFFFFF"
+
+[theme.dark]
+primaryColor = "#9473FF"
+backgroundColor = "#111020"
+secondaryBackgroundColor = "#211F36"
+textColor = "#F5F4FF"
+borderColor = "#393451"
+greenColor = "#22DBAC"
+
+[theme.dark.sidebar]
+backgroundColor = "#19172C"
+secondaryBackgroundColor = "#2A2642"

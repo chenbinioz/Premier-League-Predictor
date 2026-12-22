@@ -35,6 +35,9 @@ jobs:
           cache: 'pip'
       - name: Install pinned runtime
         run: python -m pip install -r requirements.txt
+      - name: Check manually approved production version
+        run: python scripts/check_production.py
+
       - name: Verify pipeline invariants
         run: python -m unittest discover -s tests -v
       - name: Verify deployed model and database snapshot
@@ -64,6 +67,9 @@ jobs:
         run: |
           python -m pip install --upgrade pip
           pip install -r requirements.txt
+
+      - name: Check manually approved production version
+        run: python scripts/check_production.py
 
       - name: Verify pipeline invariants
         run: python -m unittest discover -s tests -v
@@ -117,6 +123,45 @@ jobs:
         with:
           commit_message: "auto: record paired Elo shadow forecasts"
           file_pattern: "data/live/shadow_forecasts.json"
+
+      - name: Refresh monthly candidates and daily trial forecasts
+        if: github.event_name == 'schedule' || inputs.action == 'both' || inputs.action == 'update'
+        run: |
+          if [[ "${{ inputs.action }}" == "update" ]]; then
+            python scripts/forecast_cycle.py results
+          else
+            python scripts/forecast_cycle.py daily --preview-dir player-report
+          fi
+          cat data/live/trial/leaderboard.json >> "$GITHUB_STEP_SUMMARY"
+
+      - name: Save trial ledger and ratings
+        if: github.event_name == 'schedule' || inputs.action == 'both' || inputs.action == 'update'
+        uses: stefanzweifel/git-auto-commit-action@v5
+        with:
+          commit_message: "auto: record challenger forecasts and evaluation"
+          file_pattern: "data/live/trial/*.json"
+
+      - name: Preserve full player context
+        if: hashFiles('player-report/*.json') != ''
+        uses: actions/upload-artifact@v4
+        with:
+          name: player-forecasts
+          path: player-report/*.json
+
+      - name: Train and evaluate independent challengers for review
+        if: github.event_name == 'schedule' || inputs.action == 'both' || inputs.action == 'update'
+        id: diagnostics
+        run: |
+          python -B scripts/diagnose_predictions.py --output-dir prediction-review
+          cat prediction-review/prediction_diagnostics.md >> "$GITHUB_STEP_SUMMARY"
+
+      - name: Preserve diagnostic results for manual review
+        if: steps.diagnostics.outcome == 'success'
+        uses: actions/upload-artifact@v4
+        with:
+          name: prediction-review
+          path: prediction-review/
+          if-no-files-found: error
 
       - name: Record data freshness in run summary
         if: always()
