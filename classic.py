@@ -842,7 +842,7 @@ st.markdown(
 if not ndc_available:
     st.warning(
         "⚠️ Neural Dixon-Coles artifacts not found in `models/bin/`. "
-        "Run `python scripts/train_neural_dixon_coles.py` to generate them.",
+        "Run `python scripts/train_models.py` to generate them.",
         icon="⚠️",
     )
 

@@ -1,6 +1,6 @@
 Project repair and second audit — 4 November 2026
 
-**Outcome:** the original critical, high, and medium findings have been addressed locally. The strict second audit passes with **no critical, high, or medium findings**. Its machine-readable evidence is in [reports/latest_audit.json](reports/latest_audit.json). The initial audit is preserved unchanged in [project_audit_2026-11-04.md](project_audit_2026-11-04.md).
+**Outcome:** the original critical, high, and medium findings have been addressed locally. The strict second audit passes with **no critical, high, or medium findings**. Its machine-readable evidence is in [reports/latest_audit.json](../reports/latest_audit.json). The initial audit is preserved unchanged in [project_audit_2026-11-04.md](project_audit_2026-11-04.md).
 
 **What changed, in priority order**
 
@@ -55,7 +55,7 @@ The original database, processed dataset, and model artifacts are retained local
 
 **Retrained historical evaluation**
 
-The fitting period ends in 2022/23. Calibration/early stopping uses 2023/24, blend selection uses 2024/25, and final historical evaluation uses all 380 matches from 2025/26. Hyperparameters were not selected against the final test results. Full results are in [reports/training_evaluation.json](reports/training_evaluation.json).
+The fitting period ends in 2022/23. Calibration/early stopping uses 2023/24, blend selection uses 2024/25, and final historical evaluation uses all 380 matches from 2025/26. Hyperparameters were not selected against the final test results. Full results are in [reports/training_evaluation.json](../reports/training_evaluation.json).
 
 | Model | 2025/26 accuracy | 1X2 log loss, lower is better |
 |---|---:|---:|
@@ -87,4 +87,4 @@ PYTHONDONTWRITEBYTECODE=1 venv/bin/python scripts/audit_project.py --strict \
   --output reports/latest_audit.json
 ```
 
-See [README.md](README.md) for live updates, offline replay, training, initialization, and provenance details.
+See [README.md](../README.md) for live updates, offline replay, training, initialization, and provenance details.
