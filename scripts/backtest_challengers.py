@@ -81,7 +81,10 @@ class ChallengerEngine(FeatureEngine):
         features = dict(zip(DYNAMIC_FEATURES, self.goal_rates(home, away)))
         for window in FORM_WINDOWS:
             for column, metric in zip(form_columns(window), ("adjusted_attack", "adjusted_defense")):
-                features[column] = form(home, metric, window) - form(away, metric, window)
+                left, right = form(home, metric, window), form(away, metric, window)
+                features[column] = left - right
+                if window == 10:
+                    features[column.replace("_Diff_", "_Sum_")] = left + right
         return features
 
 

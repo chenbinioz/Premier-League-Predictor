@@ -1,0 +1,95 @@
+{
+  "form": [
+    {
+      "intercept": 0.1719649024482476,
+      "coefficients": {
+        "Elo_Diff": 0.001597362104628637,
+        "Expected_Match_xG": 0.06885254320283148,
+        "Adjusted_Attack_Diff_10": 0.1475520388609709,
+        "Adjusted_Defense_Diff_10": -0.20409339929500858
+      }
+    },
+    {
+      "intercept": -0.0010778766309185728,
+      "coefficients": {
+        "Elo_Diff": -0.0015170455764121008,
+        "Expected_Match_xG": 0.05947888379006239,
+        "Adjusted_Attack_Diff_10": -0.22042535483548467,
+        "Adjusted_Defense_Diff_10": 0.18208228292862857
+      }
+    }
+  ],
+  "train_end": "2026-05-24",
+  "n": 4180,
+  "weights": {
+    "catboost": 0.35086878760636414,
+    "lightgbm": 0.028155542704896067
+  },
+  "tuning": {
+    "lightgbm": {
+      "trials": 50,
+      "completed": 27,
+      "plateau": true,
+      "params": {
+        "trees": 160,
+        "depth": 3,
+        "rate": 0.13694275856480448,
+        "l2": 3.8260022496795867,
+        "columns": 0.8498588440060841,
+        "rows": 0.9209602965303153,
+        "minimum": 34
+      },
+      "hits": 142,
+      "log_loss": 2.9722530057920027
+    },
+    "catboost": {
+      "trials": 66,
+      "completed": 34,
+      "plateau": true,
+      "params": {
+        "trees": 200,
+        "depth": 2,
+        "rate": 0.13510575106983244,
+        "l2": 4.964735406057355,
+        "random_strength": 1.6375965273159934
+      },
+      "hits": 626,
+      "log_loss": 0.990397194719078
+    }
+  },
+  "inputs": [
+    "Elo_Diff",
+    "Home_Elo",
+    "Away_Elo",
+    "xG_Attack_Diff_roll3",
+    "xG_Defense_Diff_roll3",
+    "xG_Attack_Diff_roll5",
+    "xG_Defense_Diff_roll5",
+    "xG_Attack_Diff_roll10",
+    "xG_Defense_Diff_roll10",
+    "Corner_Diff_roll5",
+    "Foul_Diff_roll5",
+    "Venue_xG_Attack_Diff",
+    "Expected_Match_xG",
+    "Rest_Diff",
+    "Congestion_Diff",
+    "Home_Form_Missing_Fraction",
+    "Away_Form_Missing_Fraction",
+    "Adjusted_Attack_Diff_10",
+    "Adjusted_Defense_Diff_10",
+    "Adjusted_Attack_Sum_10",
+    "Adjusted_Defense_Sum_10",
+    "Dynamic_Home_Rate",
+    "Dynamic_Away_Rate",
+    "Home_Rest_Days",
+    "Away_Rest_Days"
+  ],
+  "files": {
+    "home.txt": "faf8edd2c1b1e571ae9b6ad5a3b9a0facf1e66e196ad4d74b6e259d2659932c5",
+    "away.txt": "69fcf88b297433c7b254c9ab8569a7d30bf1465d83fcfb0929f8b2aaa0897009",
+    "default_home.txt": "a731fa831351b251486b69c4591e9a9d074fcc51c310f80a6cad276730d8716f",
+    "default_away.txt": "d536ec96497d3db78167491b1e261363f0579ad92ef3cec6f21dad88981b1955",
+    "outcomes.cbm": "91b199b02636a6b97763a9fa3957b1c0a7b775af9514dc3d32ffae7c2f35e933"
+  },
+  "fitted_at": "2026-12-18T23:43:25.840548+00:00"
+}

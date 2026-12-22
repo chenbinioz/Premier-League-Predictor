@@ -11,3 +11,8 @@ python-dotenv==1.2.3
 understatapi==0.7.1
 plotly==6.9.0
 streamlit==1.61.1
+filelock==3.32.2
+beautifulsoup4==4.15.0
+# Native inference for independent forecast trials
+catboost==1.2.10
+lightgbm==4.7.0

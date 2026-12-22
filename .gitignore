@@ -224,3 +224,20 @@ __pycache__/
 *.py[cod]
 data/live/*-wal
 data/live/*-shm
+
+# Local lock for concurrent shadow forecast runs
+data/live/shadow_forecasts.json.lock
+
+# Local, pinned external xG archive
+data/backtest/understat_team_match.csv
+
+# External player and competition feed cache
+data/player_cache/
+
+data/live/trial/*.lock
+
+# Local resumable hyperparameter searches
+data/optimisation/
+
+# Cached public Understat event archives
+data/backtest/events/

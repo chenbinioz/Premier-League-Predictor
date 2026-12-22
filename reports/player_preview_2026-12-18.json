@@ -1,0 +1,2431 @@
+{
+  "cutoff": "2026-12-18T22:10:00.365526+00:00",
+  "forecasts": {
+    "2026/27:151": {
+      "away": "Coventry",
+      "home": "Bournemouth",
+      "independent": {
+        "probabilities": {
+          "away": 0.14239702672833274,
+          "draw": 0.1815242673740141,
+          "home": 0.6760787058976533
+        },
+        "top_three": [
+          {
+            "probability": 0.09996048781092635,
+            "score": "2-0"
+          },
+          {
+            "probability": 0.09718666650984173,
+            "score": "2-1"
+          },
+          {
+            "probability": 0.08598131169612035,
+            "score": "1-0"
+          }
+        ]
+      },
+      "inputs": {
+        "Adjusted_Attack_Diff_10": 0.3271658625730993,
+        "Adjusted_Defense_Diff_10": -0.5333907866070405,
+        "Elo_Diff": 147.1496294627534,
+        "Expected_Match_xG": 3.91,
+        "players_attack": 0.4978604013205806,
+        "players_chemistry": 0.13636363636363635,
+        "players_continuity": 0.09090909090909094,
+        "players_defence": 0.577837566666192,
+        "players_depth": 0.061522990882729195,
+        "players_keeper": 0.22999999999999987,
+        "players_load28": 162.0,
+        "players_load7": 69.0
+      },
+      "issued_at": "2026-12-18T22:10:02.675633+00:00",
+      "kickoff": "2026-12-19T15:00:00+00:00",
+      "lineup": "projected",
+      "odds_observed_at": null,
+      "rates": [
+        2.3251677798127095,
+        0.9722508226817453
+      ],
+      "teams": {
+        "Bournemouth": {
+          "absences": [
+            {
+              "chance": 0.0,
+              "name": "T\u00f3th.A",
+              "status": "i"
+            },
+            {
+              "chance": 0.0,
+              "name": "Sanchez",
+              "status": "i"
+            }
+          ],
+          "club_matches_28d": [
+            {
+              "competition": "eng.league_cup",
+              "date": "2026-12-16T20:00Z"
+            },
+            {
+              "competition": "eng.1",
+              "date": "2026-12-13T14:00Z"
+            },
+            {
+              "competition": "uefa.europa",
+              "date": "2026-12-10T20:00Z"
+            },
+            {
+              "competition": "eng.1",
+              "date": "2026-12-05T15:00Z"
+            },
+            {
+              "competition": "eng.1",
+              "date": "2026-12-02T20:15Z"
+            },
+            {
+              "competition": "eng.1",
+              "date": "2026-11-29T14:05Z"
+            },
+            {
+              "competition": "uefa.europa",
+              "date": "2026-11-26T17:45Z"
+            },
+            {
+              "competition": "eng.1",
+              "date": "2026-11-21T15:00Z"
+            }
+          ],
+          "manager": {
+            "appointment": "1 June 2026",
+            "name": "Marco Rose"
+          },
+          "xi": [
+            {
+              "attack": -0.007142857142857143,
+              "defence": 0.00273913043478262,
+              "id": 57,
+              "keeper": -0.04880000000000007,
+              "load28": 450.0,
+              "load7": 90.0,
+              "name": "Petrovi\u0107",
+              "pos": "GK",
+              "replacement": null,
+              "replacement_gap": null,
+              "selection": 3.545556606423539,
+              "strength": -0.05320372670807459
+            },
+            {
+              "attack": 0.012857142857142859,
+              "defence": 0.006391304347826113,
+              "id": 60,
+              "keeper": 0.0,
+              "load28": 450.0,
+              "load7": 90.0,
+              "name": "Hill",
+              "pos": "DEF",
+              "replacement": "Diakit\u00e9",
+              "replacement_gap": 0.046518007706418674,
+              "selection": 3.545556606423539,
+              "strength": 0.01924844720496897
+            },
+            {
+              "attack": 0.0006190476190476143,
+              "defence": 0.006391304347826113,
+              "id": 566,
+              "keeper": 0.0,
+              "load28": 450.0,
+              "load7": 90.0,
+              "name": "Silva",
+              "pos": "DEF",
+              "replacement": "Diakit\u00e9",
+              "replacement_gap": 0.034279912468323424,
+              "selection": 3.545556606423539,
+              "strength": 0.0070103519668737275
+            },
+            {
+              "attack": -0.020392989909718526,
+              "defence": 0.004750363548230769,
+              "id": 61,
+              "keeper": 0.0,
+              "load28": 450.0,
+              "load7": 90.0,
+              "name": "Truffert",
+              "pos": "DEF",
+              "replacement": "Diakit\u00e9",
+              "replacement_gap": 0.011626934139961943,
+              "selection": 3.5439388691582074,
+              "strength": -0.015642626361487756
+            },
+            {
+              "attack": -0.04254514672686229,
+              "defence": 0.013304303278688482,
+              "id": 64,
+              "keeper": 0.0,
+              "load28": 385.0,
+              "load7": 63.0,
+              "name": "Smith",
+              "pos": "DEF",
+              "replacement": "Diakit\u00e9",
+              "replacement_gap": -0.00197128294672411,
+              "selection": 3.312986880848735,
+              "strength": -0.02924084344817381
+            },
+            {
+              "attack": -0.1868626274745051,
+              "defence": 0.016378992961559247,
+              "id": 73,
+              "keeper": 0.0,
+              "load28": 400.0,
+              "load7": 90.0,
+              "name": "Adams",
+              "pos": "MID",
+              "replacement": "Christie",
+              "replacement_gap": -0.15998780357226366,
+              "selection": 3.404106286397979,
+              "strength": -0.17048363451294585
+            },
+            {
+              "attack": -0.03925000000000003,
+              "defence": 0.008454545454545439,
+              "id": 67,
+              "keeper": 0.0,
+              "load28": 386.0,
+              "load7": 81.0,
+              "name": "Rayan",
+              "pos": "MID",
+              "replacement": "Christie",
+              "replacement_gap": -0.020299623604772398,
+              "selection": 3.3552512100548877,
+              "strength": -0.03079545454545459
+            },
+            {
+              "attack": 0.16731833910034596,
+              "defence": 0.001993730407523502,
+              "id": 68,
+              "keeper": 0.0,
+              "load28": 354.0,
+              "load7": 71.0,
+              "name": "Tavernier",
+              "pos": "MID",
+              "replacement": "Christie",
+              "replacement_gap": 0.17980790044855166,
+              "selection": 2.945635998144798,
+              "strength": 0.16931206950786948
+            },
+            {
+              "attack": 0.14368220015278838,
+              "defence": 0.00995298858294158,
+              "id": 70,
+              "keeper": 0.0,
+              "load28": 251.0,
+              "load7": 63.0,
+              "name": "Kluivert",
+              "pos": "MID",
+              "replacement": "Christie",
+              "replacement_gap": 0.16413101967641214,
+              "selection": 2.3525993504537976,
+              "strength": 0.15363518873572996
+            },
+            {
+              "attack": 0.040501592356687904,
+              "defence": -0.01934540389972145,
+              "id": 69,
+              "keeper": 0.0,
+              "load28": 270.0,
+              "load7": 90.0,
+              "name": "Scott",
+              "pos": "MID",
+              "replacement": "Christie",
+              "replacement_gap": 0.03165201939764865,
+              "selection": 2.278247210184046,
+              "strength": 0.021156188456966454
+            },
+            {
+              "attack": 0.07896648044692739,
+              "defence": 0.0029568527918781644,
+              "id": 79,
+              "keeper": 0.0,
+              "load28": 413.0,
+              "load7": 71.0,
+              "name": "Evanilson",
+              "pos": "FWD",
+              "replacement": "Rodr\u00edguez",
+              "replacement_gap": 0.07075615103350358,
+              "selection": 3.4020919807665897,
+              "strength": 0.08192333323880556
+            }
+          ]
+        },
+        "Coventry": {
+          "absences": [
+            {
+              "chance": 0.0,
+              "name": "Awoniyi",
+              "status": "i"
+            }
+          ],
+          "club_matches_28d": [
+            {
+              "competition": "eng.1",
+              "date": "2026-12-13T16:30Z"
+            },
+            {
+              "competition": "eng.1",
+              "date": "2026-12-05T16:35Z"
+            },
+            {
+              "competition": "eng.1",
+              "date": "2026-12-01T20:00Z"
+            },
+            {
+              "competition": "eng.1",
+              "date": "2026-11-28T15:00Z"
+            },
+            {
+              "competition": "eng.1",
+              "date": "2026-11-21T15:00Z"
+            }
+          ],
+          "manager": {
+            "appointment": null,
+            "name": "Frank Lampard"
+          },
+          "xi": [
+            {
+              "attack": 0.008142857142857143,
+              "defence": -0.03443478260869566,
+              "id": 110,
+              "keeper": -0.27879999999999994,
+              "load28": 450.0,
+              "load7": 90.0,
+              "name": "Rushworth",
+              "pos": "GK",
+              "replacement": null,
+              "replacement_gap": null,
+              "selection": 3.545556606423539,
+              "strength": -0.30509192546583846
+            },
+            {
+              "attack": -0.057491289198606264,
+              "defence": -0.09660883280757107,
+              "id": 91,
+              "keeper": 0.0,
+              "load28": 450.0,
+              "load7": 90.0,
+              "name": "Pinnock",
+              "pos": "DEF",
+              "replacement": "Amenda",
+              "replacement_gap": -0.07850845533951069,
+              "selection": 3.5222665144694205,
+              "strength": -0.15410012200617734
+            },
+            {
+              "attack": -0.044373589164785544,
+              "defence": -0.0885220286885246,
+              "id": 175,
+              "keeper": 0.0,
+              "load28": 422.0,
+              "load7": 90.0,
+              "name": "van Ewijk",
+              "pos": "DEF",
+              "replacement": "Amenda",
+              "replacement_gap": -0.057303951186643484,
+              "selection": 3.4185175439972935,
+              "strength": -0.13289561785331014
+            },
+            {
+              "attack": 0.0008095605242868036,
+              "defence": -0.08646919431279619,
+              "id": 656,
+              "keeper": 0.0,
+              "load28": 450.0,
+              "load7": 90.0,
+              "name": "Mfuni",
+              "pos": "DEF",
+              "replacement": "Amenda",
+              "replacement_gap": -0.010067967121842727,
+              "selection": 3.2656233430679604,
+              "strength": -0.08565963378850938
+            },
+            {
+              "attack": -0.026272509003601424,
+              "defence": -0.08164138678223182,
+              "id": 173,
+              "keeper": 0.0,
+              "load28": 450.0,
+              "load7": 90.0,
+              "name": "Thomas",
+              "pos": "DEF",
+              "replacement": "Amenda",
+              "replacement_gap": -0.03232222911916659,
+              "selection": 3.198123428170333,
+              "strength": -0.10791389578583324
+            },
+            {
+              "attack": 0.0036742192284139733,
+              "defence": -0.06285714285714286,
+              "id": 176,
+              "keeper": 0.0,
+              "load28": 199.0,
+              "load7": 64.0,
+              "name": "Dasilva",
+              "pos": "DEF",
+              "replacement": "Amenda",
+              "replacement_gap": 0.016408743037937767,
+              "selection": 2.0663449332690034,
+              "strength": -0.05918292362872889
+            },
+            {
+              "attack": 0.10680851063829783,
+              "defence": -0.015173076923076935,
+              "id": 183,
+              "keeper": 0.0,
+              "load28": 422.0,
+              "load7": 90.0,
+              "name": "Rudoni",
+              "pos": "MID",
+              "replacement": "Gboho",
+              "replacement_gap": 0.1740869754931838,
+              "selection": 3.4738657820272585,
+              "strength": 0.0916354337152209
+            },
+            {
+              "attack": -0.07513030528667165,
+              "defence": -0.00977806959947471,
+              "id": 185,
+              "keeper": 0.0,
+              "load28": 405.0,
+              "load7": 72.0,
+              "name": "Sakamoto",
+              "pos": "MID",
+              "replacement": "Gboho",
+              "replacement_gap": -0.002456833108183454,
+              "selection": 3.259714931341058,
+              "strength": -0.08490837488614636
+            },
+            {
+              "attack": -0.050661764705882344,
+              "defence": -0.024747634069400656,
+              "id": 188,
+              "keeper": 0.0,
+              "load28": 321.0,
+              "load7": 72.0,
+              "name": "Torp",
+              "pos": "MID",
+              "replacement": "Gboho",
+              "replacement_gap": 0.0070421430026799126,
+              "selection": 2.7208814285391236,
+              "strength": -0.075409398775283
+            },
+            {
+              "attack": -0.178150867823765,
+              "defence": -0.015239570917759238,
+              "id": 184,
+              "keeper": 0.0,
+              "load28": 242.0,
+              "load7": 0,
+              "name": "Grimes",
+              "pos": "MID",
+              "replacement": "Gboho",
+              "replacement_gap": -0.11093889696356132,
+              "selection": 1.7588672531959206,
+              "strength": -0.19339043874152423
+            },
+            {
+              "attack": -0.037464042392127174,
+              "defence": -0.00839773484343771,
+              "id": 194,
+              "keeper": 0.0,
+              "load28": 286.0,
+              "load7": 72.0,
+              "name": "Thomas-Asante",
+              "pos": "FWD",
+              "replacement": "Cherif",
+              "replacement_gap": 0.07351683653317914,
+              "selection": 2.474660805380289,
+              "strength": -0.045861777235564886
+            }
+          ]
+        }
+      }
+    },
+    "2026/27:153": {
+      "away": "Newcastle",
+      "home": "Brentford",
+      "independent": {
+        "probabilities": {
+          "away": 0.3279445108556909,
+          "draw": 0.24397832811637146,
+          "home": 0.42807716102793775
+        },
+        "top_three": [
+          {
+            "probability": 0.11346747368348259,
+            "score": "1-1"
+          },
+          {
+            "probability": 0.08988853212173545,
+            "score": "2-1"
+          },
+          {
+            "probability": 0.08354072713959915,
+            "score": "1-0"
+          }
+        ]
+      },
+      "inputs": {
+        "Adjusted_Attack_Diff_10": 0.08670783965633043,
+        "Adjusted_Defense_Diff_10": 0.1750568047979426,
+        "Elo_Diff": 42.38604795943297,
+        "Expected_Match_xG": 3.13,
+        "players_attack": 0.47437501766251156,
+        "players_chemistry": 0.051515151515151514,
+        "players_continuity": 0.0,
+        "players_defence": -0.18280202088258707,
+        "players_depth": 0.032641211374037325,
+        "players_keeper": 0.3443999999999999,
+        "players_load28": 38.0,
+        "players_load7": -24.0
+      },
+      "issued_at": "2026-12-18T22:10:02.679137+00:00",
+      "kickoff": "2026-12-19T12:30:00+00:00",
+      "lineup": "projected",
+      "odds_observed_at": null,
+      "rates": [
+        1.5843929401738408,
+        1.358229423762076
+      ],
+      "teams": {
+        "Brentford": {
+          "absences": [
+            {
+              "chance": 0.0,
+              "name": "Collins",
+              "status": "i"
+            },
+            {
+              "chance": 0.0,
+              "name": "Henry",
+              "status": "i"
+            },
+            {
+              "chance": 0.0,
+              "name": "Hickey",
+              "status": "i"
+            },
+            {
+              "chance": 0.0,
+              "name": "Schuster",
+              "status": "i"
+            },
+            {
+              "chance": 0.0,
+              "name": "Wilson",
+              "status": "i"
+            }
+          ],
+          "club_matches_28d": [
+            {
+              "competition": "eng.1",
+              "date": "2026-12-12T15:00Z"
+            },
+            {
+              "competition": "eng.1",
+              "date": "2026-12-05T20:00Z"
+            },
+            {
+              "competition": "eng.1",
+              "date": "2026-12-02T20:15Z"
+            },
+            {
+              "competition": "eng.1",
+              "date": "2026-11-28T15:00Z"
+            },
+            {
+              "competition": "eng.1",
+              "date": "2026-11-23T20:00Z"
+            }
+          ],
+          "manager": {
+            "appointment": null,
+            "name": "Keith Andrews"
+          },
+          "xi": [
+            {
+              "attack": -0.005476190476190476,
+              "defence": -0.024065217391304353,
+              "id": 82,
+              "keeper": 0.48760000000000003,
+              "load28": 450.0,
+              "load7": 90.0,
+              "name": "Kelleher",
+              "pos": "GK",
+              "replacement": null,
+              "replacement_gap": null,
+              "selection": 3.545556606423539,
+              "strength": 0.4580585921325052
+            },
+            {
+              "attack": 0.036707105719237444,
+              "defence": -0.05082417582417592,
+              "id": 88,
+              "keeper": 0.0,
+              "load28": 447.0,
+              "load7": 90.0,
+              "name": "Kayode",
+              "pos": "DEF",
+              "replacement": null,
+              "replacement_gap": null,
+              "selection": 3.505565310769772,
+              "strength": -0.014117070104938477
+            },
+            {
+              "attack": -0.04878440366972478,
+              "defence": -0.07733870967741942,
+              "id": 85,
+              "keeper": 0.0,
+              "load28": 450.0,
+              "load7": 90.0,
+              "name": "Van den Berg",
+              "pos": "DEF",
+              "replacement": null,
+              "replacement_gap": null,
+              "selection": 3.360380149431009,
+              "strength": -0.1261231133471442
+            },
+            {
+              "attack": 0.00375000000000002,
+              "defence": -0.04884090909090915,
+              "id": 87,
+              "keeper": 0.0,
+              "load28": 360.0,
+              "load7": 0,
+              "name": "Ajer",
+              "pos": "DEF",
+              "replacement": null,
+              "replacement_gap": null,
+              "selection": 2.545556606423539,
+              "strength": -0.04509090909090913
+            },
+            {
+              "attack": -0.009545454545454541,
+              "defence": -0.04504629629629629,
+              "id": 620,
+              "keeper": 0.0,
+              "load28": 67.0,
+              "load7": 14.0,
+              "name": "Diouf",
+              "pos": "DEF",
+              "replacement": null,
+              "replacement_gap": null,
+              "selection": 0.27852483055715793,
+              "strength": -0.05459175084175083
+            },
+            {
+              "attack": -0.12361797752808991,
+              "defence": -0.01984285714285715,
+              "id": 98,
+              "keeper": 0.0,
+              "load28": 430.0,
+              "load7": 90.0,
+              "name": "Janelt",
+              "pos": "MID",
+              "replacement": "Damsgaard",
+              "replacement_gap": -0.12407360051083761,
+              "selection": 3.399300933980659,
+              "strength": -0.14346083467094706
+            },
+            {
+              "attack": 0.04700884955752208,
+              "defence": -0.020409600000000017,
+              "id": 86,
+              "keeper": 0.0,
+              "load28": 382.0,
+              "load7": 75.0,
+              "name": "Lewis-Potter",
+              "pos": "MID",
+              "replacement": "Damsgaard",
+              "replacement_gap": 0.045986483717631504,
+              "selection": 3.305218478270362,
+              "strength": 0.026599249557522065
+            },
+            {
+              "attack": 0.10840262582056895,
+              "defence": -0.019032882011605447,
+              "id": 95,
+              "keeper": 0.0,
+              "load28": 391.0,
+              "load7": 60.0,
+              "name": "O.Dango",
+              "pos": "MID",
+              "replacement": "Damsgaard",
+              "replacement_gap": 0.10875697796907295,
+              "selection": 3.181911118818318,
+              "strength": 0.08936974380896351
+            },
+            {
+              "attack": 0.11668789808917189,
+              "defence": -0.025627118644067803,
+              "id": 105,
+              "keeper": 0.0,
+              "load28": 400.0,
+              "load7": 90.0,
+              "name": "Anthony",
+              "pos": "MID",
+              "replacement": "Damsgaard",
+              "replacement_gap": 0.11044801360521353,
+              "selection": 2.9753638293849374,
+              "strength": 0.09106077944510409
+            },
+            {
+              "attack": -0.09815091774303196,
+              "defence": -0.028179285281647485,
+              "id": 565,
+              "keeper": 0.0,
+              "load28": 318.0,
+              "load7": 90.0,
+              "name": "M.Sangar\u00e9",
+              "pos": "MID",
+              "replacement": "Damsgaard",
+              "replacement_gap": -0.10694296886457001,
+              "selection": 2.964704118059405,
+              "strength": -0.12633020302467945
+            },
+            {
+              "attack": 0.07357512953367872,
+              "defence": -0.004286542923433881,
+              "id": 106,
+              "keeper": 0.0,
+              "load28": 180.0,
+              "load7": 90.0,
+              "name": "Thiago",
+              "pos": "FWD",
+              "replacement": null,
+              "replacement_gap": null,
+              "selection": 2.326334799955124,
+              "strength": 0.06928858661024484
+            }
+          ]
+        },
+        "Newcastle": {
+          "absences": [
+            {
+              "chance": 0.0,
+              "name": "Livramento",
+              "status": "i"
+            },
+            {
+              "chance": 0.75,
+              "name": "Elanga",
+              "status": "d"
+            },
+            {
+              "chance": 0.75,
+              "name": "Willock",
+              "status": "d"
+            },
+            {
+              "chance": 0.0,
+              "name": "Woltemade",
+              "status": "u"
+            }
+          ],
+          "club_matches_28d": [
+            {
+              "competition": "eng.1",
+              "date": "2026-12-12T15:00Z"
+            },
+            {
+              "competition": "eng.1",
+              "date": "2026-12-06T14:00Z"
+            },
+            {
+              "competition": "eng.1",
+              "date": "2026-12-02T20:15Z"
+            },
+            {
+              "competition": "eng.1",
+              "date": "2026-11-29T14:05Z"
+            },
+            {
+              "competition": "eng.1",
+              "date": "2026-11-21T17:30Z"
+            }
+          ],
+          "manager": {
+            "appointment": "5 August 2026",
+            "name": "Matthias Jaissle"
+          },
+          "xi": [
+            {
+              "attack": -0.006142857142857143,
+              "defence": -0.01454347826086959,
+              "id": 567,
+              "keeper": 0.14320000000000016,
+              "load28": 450.0,
+              "load7": 90.0,
+              "name": "Horn\u00ed\u010dek",
+              "pos": "GK",
+              "replacement": null,
+              "replacement_gap": null,
+              "selection": 3.545556606423539,
+              "strength": 0.12251366459627343
+            },
+            {
+              "attack": 0.0162625727898359,
+              "defence": -0.033579023682938726,
+              "id": 449,
+              "keeper": 0.0,
+              "load28": 450.0,
+              "load7": 90.0,
+              "name": "Hall",
+              "pos": "DEF",
+              "replacement": "Sch\u00e4r",
+              "replacement_gap": 0.09135967813915521,
+              "selection": 3.5454703468237088,
+              "strength": -0.017316450893102825
+            },
+            {
+              "attack": 0.012492668621700889,
+              "defence": -0.018846153846153943,
+              "id": 445,
+              "keeper": 0.0,
+              "load28": 450.0,
+              "load7": 90.0,
+              "name": "Thiaw",
+              "pos": "DEF",
+              "replacement": "Sch\u00e4r",
+              "replacement_gap": 0.10232264380780498,
+              "selection": 3.301222431547072,
+              "strength": -0.006353485224453054
+            },
+            {
+              "attack": -0.03200158856235108,
+              "defence": 0.0020674079221681065,
+              "id": 448,
+              "keeper": 0.0,
+              "load28": 447.0,
+              "load7": 87.0,
+              "name": "Burn",
+              "pos": "DEF",
+              "replacement": "Sch\u00e4r",
+              "replacement_gap": 0.07874194839207507,
+              "selection": 3.3007172743533024,
+              "strength": -0.029934180640182974
+            },
+            {
+              "attack": -0.0035532233883058453,
+              "defence": -0.0804953764861295,
+              "id": 593,
+              "keeper": 0.0,
+              "load28": 170.0,
+              "load7": 0,
+              "name": "Dedi\u0107",
+              "pos": "DEF",
+              "replacement": "Sch\u00e4r",
+              "replacement_gap": 0.024627529157822695,
+              "selection": 1.3403900060232028,
+              "strength": -0.08404859987443535
+            },
+            {
+              "attack": 0.12076303062869428,
+              "defence": -0.010536011758941725,
+              "id": 453,
+              "keeper": 0.0,
+              "load28": 435.0,
+              "load7": 75.0,
+              "name": "Barnes",
+              "pos": "MID",
+              "replacement": "Willock",
+              "replacement_gap": 0.10704238040014005,
+              "selection": 3.472648669443093,
+              "strength": 0.11022701886975256
+            },
+            {
+              "attack": -0.17437619961612286,
+              "defence": -0.00896385542168675,
+              "id": 459,
+              "keeper": 0.0,
+              "load28": 450.0,
+              "load7": 90.0,
+              "name": "L.Miley",
+              "pos": "MID",
+              "replacement": "Willock",
+              "replacement_gap": -0.18652469350742212,
+              "selection": 3.1255843332479336,
+              "strength": -0.18334005503780962
+            },
+            {
+              "attack": -0.07234170854271356,
+              "defence": 0.00687319148936169,
+              "id": 456,
+              "keeper": 0.0,
+              "load28": 358.0,
+              "load7": 87.0,
+              "name": "J.Ramsey",
+              "pos": "MID",
+              "replacement": "Willock",
+              "replacement_gap": -0.06865315552296437,
+              "selection": 2.5647755302848307,
+              "strength": -0.06546851705335187
+            },
+            {
+              "attack": 0.020077519379844918,
+              "defence": -0.014577181208053708,
+              "id": 457,
+              "keeper": 0.0,
+              "load28": 188.0,
+              "load7": 90.0,
+              "name": "J.Murphy",
+              "pos": "MID",
+              "replacement": "Willock",
+              "replacement_gap": 0.0023156997021787015,
+              "selection": 1.7434413048383721,
+              "strength": 0.00550033817179121
+            },
+            {
+              "attack": -0.11216039279869068,
+              "defence": -0.0031669044222539253,
+              "id": 405,
+              "keeper": 0.0,
+              "load28": 125.0,
+              "load7": 90.0,
+              "name": "N.Gonzalez",
+              "pos": "MID",
+              "replacement": "Willock",
+              "replacement_gap": -0.11851193569055711,
+              "selection": 1.6536773415544546,
+              "strength": -0.1153272972209446
+            },
+            {
+              "attack": -0.14283817427385895,
+              "defence": -0.004924187725631766,
+              "id": 465,
+              "keeper": 0.0,
+              "load28": 314.0,
+              "load7": 14.0,
+              "name": "Osula",
+              "pos": "FWD",
+              "replacement": "Fernandez-Pardo",
+              "replacement_gap": -0.11055418986550253,
+              "selection": 2.2538893706802763,
+              "strength": -0.14776236199949072
+            }
+          ]
+        }
+      }
+    },
+    "2026/27:156": {
+      "away": "Fulham",
+      "home": "Leeds",
+      "independent": {
+        "probabilities": {
+          "away": 0.23724823880639562,
+          "draw": 0.23122190117903793,
+          "home": 0.531529860014566
+        },
+        "top_three": [
+          {
+            "probability": 0.10850790230222179,
+            "score": "1-1"
+          },
+          {
+            "probability": 0.09779387052912264,
+            "score": "2-1"
+          },
+          {
+            "probability": 0.09616203934119243,
+            "score": "1-0"
+          }
+        ]
+      },
+      "inputs": {
+        "Adjusted_Attack_Diff_10": -0.09620896542827657,
+        "Adjusted_Defense_Diff_10": -0.0033136769620128737,
+        "Elo_Diff": 47.95953486179701,
+        "Expected_Match_xG": 3.176,
+        "players_attack": 0.13795959931878962,
+        "players_chemistry": 0.2151515151515152,
+        "players_continuity": 0.18181818181818177,
+        "players_defence": 0.47536321860038455,
+        "players_depth": 0.03327990792823052,
+        "players_keeper": 0.1472,
+        "players_load28": 1121.0,
+        "players_load7": 234.0
+      },
+      "issued_at": "2026-12-18T22:10:02.682449+00:00",
+      "kickoff": "2026-12-19T15:00:00+00:00",
+      "lineup": "projected",
+      "odds_observed_at": null,
+      "rates": [
+        1.8025207096298315,
+        1.1283860351299853
+      ],
+      "teams": {
+        "Fulham": {
+          "absences": [
+            {
+              "chance": 0.75,
+              "name": "Smith Rowe",
+              "status": "d"
+            },
+            {
+              "chance": 0.0,
+              "name": "Bobb",
+              "status": "i"
+            },
+            {
+              "chance": 0.0,
+              "name": "King",
+              "status": "i"
+            },
+            {
+              "chance": 0.0,
+              "name": "Sessegnon",
+              "status": "i"
+            },
+            {
+              "chance": 0.75,
+              "name": "Larsson",
+              "status": "d"
+            }
+          ],
+          "club_matches_28d": [
+            {
+              "competition": "eng.1",
+              "date": "2026-12-12T15:00Z"
+            },
+            {
+              "competition": "eng.1",
+              "date": "2026-12-06T14:00Z"
+            },
+            {
+              "competition": "eng.1",
+              "date": "2026-12-03T20:00Z"
+            },
+            {
+              "competition": "eng.1",
+              "date": "2026-11-29T14:05Z"
+            }
+          ],
+          "manager": {
+            "appointment": "7 July 2026",
+            "name": "\u00c1lvaro Arbeloa"
+          },
+          "xi": [
+            {
+              "attack": -0.007142857142857143,
+              "defence": -0.009521739130434788,
+              "id": 250,
+              "keeper": 0.08640000000000005,
+              "load28": 360.0,
+              "load7": 90.0,
+              "name": "Leno",
+              "pos": "GK",
+              "replacement": null,
+              "replacement_gap": null,
+              "selection": 3.545556606423539,
+              "strength": 0.06973540372670811
+            },
+            {
+              "attack": -0.04461111111111111,
+              "defence": 0.009974999999999942,
+              "id": 650,
+              "keeper": 0.0,
+              "load28": 360.0,
+              "load7": 90.0,
+              "name": "Affengruber",
+              "pos": "DEF",
+              "replacement": "J.Cuenca",
+              "replacement_gap": 0.026156874245525583,
+              "selection": 3.5021128215651234,
+              "strength": -0.034636111111111166
+            },
+            {
+              "attack": -0.012753183747725907,
+              "defence": -0.01565336249316566,
+              "id": 254,
+              "keeper": 0.0,
+              "load28": 300.0,
+              "load7": 90.0,
+              "name": "Robinson",
+              "pos": "DEF",
+              "replacement": "J.Cuenca",
+              "replacement_gap": 0.03238643911574518,
+              "selection": 2.9237880526223825,
+              "strength": -0.02840654624089157
+            },
+            {
+              "attack": -0.046599999999999996,
+              "defence": -0.01718181818181821,
+              "id": 257,
+              "keeper": 0.0,
+              "load28": 270.0,
+              "load7": 0,
+              "name": "Bassey",
+              "pos": "DEF",
+              "replacement": "J.Cuenca",
+              "replacement_gap": -0.0029888328251814547,
+              "selection": 2.545556606423539,
+              "strength": -0.0637818181818182
+            },
+            {
+              "attack": 0.010504281636536635,
+              "defence": -0.032782290820471176,
+              "id": 256,
+              "keeper": 0.0,
+              "load28": 271.0,
+              "load7": 76.0,
+              "name": "Tete",
+              "pos": "DEF",
+              "replacement": "J.Cuenca",
+              "replacement_gap": 0.038514976172702206,
+              "selection": 2.2480583699479895,
+              "strength": -0.022278009183934543
+            },
+            {
+              "attack": 0.04783430232558137,
+              "defence": 0.02438303341902313,
+              "id": 258,
+              "keeper": 0.0,
+              "load28": 86.0,
+              "load7": 13.0,
+              "name": "Castagne",
+              "pos": "DEF",
+              "replacement": "J.Cuenca",
+              "replacement_gap": 0.13301032110124125,
+              "selection": 1.2952113903614262,
+              "strength": 0.0722173357446045
+            },
+            {
+              "attack": -0.13050984936268828,
+              "defence": -0.010602308499475348,
+              "id": 265,
+              "keeper": 0.0,
+              "load28": 360.0,
+              "load7": 90.0,
+              "name": "Berge",
+              "pos": "MID",
+              "replacement": "Kevin",
+              "replacement_gap": -0.0825899405809393,
+              "selection": 3.436749027884078,
+              "strength": -0.14111215786216363
+            },
+            {
+              "attack": -0.11044457617071725,
+              "defence": -0.0057139796464917274,
+              "id": 580,
+              "keeper": 0.0,
+              "load28": 324.0,
+              "load7": 66.0,
+              "name": "Charles",
+              "pos": "MID",
+              "replacement": "Kevin",
+              "replacement_gap": -0.05763633853598464,
+              "selection": 3.3916856257118875,
+              "strength": -0.11615855581720898
+            },
+            {
+              "attack": 0.0002688172043010695,
+              "defence": -0.005766990291262168,
+              "id": 261,
+              "keeper": 0.0,
+              "load28": 244.0,
+              "load7": 76.0,
+              "name": "Iwobi",
+              "pos": "MID",
+              "replacement": "Kevin",
+              "replacement_gap": 0.05302404419426324,
+              "selection": 2.7245968901945368,
+              "strength": -0.005498173086961098
+            },
+            {
+              "attack": 0.008920863309352529,
+              "defence": -0.023177797051170873,
+              "id": 570,
+              "keeper": 0.0,
+              "load28": 150.0,
+              "load7": 51.0,
+              "name": "Palacios",
+              "pos": "MID",
+              "replacement": "Kevin",
+              "replacement_gap": 0.044265283539405995,
+              "selection": 1.6107236598611172,
+              "strength": -0.014256933741818344
+            },
+            {
+              "attack": 0.06983002832861188,
+              "defence": -0.008777239709443099,
+              "id": 271,
+              "keeper": 0.0,
+              "load28": 341.0,
+              "load7": 90.0,
+              "name": "Muniz",
+              "pos": "FWD",
+              "replacement": "Gonzalo",
+              "replacement_gap": 0.1235775913576232,
+              "selection": 2.8649633481542005,
+              "strength": 0.061052788619168775
+            }
+          ]
+        },
+        "Leeds": {
+          "absences": [
+            {
+              "chance": 0.75,
+              "name": "Gudmundsson",
+              "status": "d"
+            },
+            {
+              "chance": 0.75,
+              "name": "Justin",
+              "status": "d"
+            },
+            {
+              "chance": 0.0,
+              "name": "Okafor",
+              "status": "i"
+            },
+            {
+              "chance": 0.0,
+              "name": "Aaronson",
+              "status": "i"
+            },
+            {
+              "chance": 0.75,
+              "name": "Calvert-Lewin",
+              "status": "d"
+            }
+          ],
+          "club_matches_28d": [
+            {
+              "competition": "eng.1",
+              "date": "2026-12-12T15:00Z"
+            },
+            {
+              "competition": "eng.1",
+              "date": "2026-12-05T15:00Z"
+            },
+            {
+              "competition": "eng.1",
+              "date": "2026-12-02T19:30Z"
+            },
+            {
+              "competition": "eng.1",
+              "date": "2026-11-28T15:00Z"
+            },
+            {
+              "competition": "eng.1",
+              "date": "2026-11-21T15:00Z"
+            }
+          ],
+          "manager": {
+            "appointment": null,
+            "name": "Daniel Farke"
+          },
+          "xi": [
+            {
+              "attack": -0.0064761904761904765,
+              "defence": 0.021913043478260865,
+              "id": 385,
+              "keeper": 0.23360000000000003,
+              "load28": 450.0,
+              "load7": 90.0,
+              "name": "Trafford",
+              "pos": "GK",
+              "replacement": null,
+              "replacement_gap": null,
+              "selection": 3.545556606423539,
+              "strength": 0.24903685300207043
+            },
+            {
+              "attack": -0.007476190476190477,
+              "defence": 0.05113043478260869,
+              "id": 334,
+              "keeper": 0.0,
+              "load28": 450.0,
+              "load7": 90.0,
+              "name": "Muharemovi\u0107",
+              "pos": "DEF",
+              "replacement": "Bard",
+              "replacement_gap": 0.04529310625327217,
+              "selection": 3.545556606423539,
+              "strength": 0.04365424430641821
+            },
+            {
+              "attack": -0.003075995174909528,
+              "defence": 0.03532372143634386,
+              "id": 598,
+              "keeper": 0.0,
+              "load28": 437.0,
+              "load7": 90.0,
+              "name": "Elvedi",
+              "pos": "DEF",
+              "replacement": "Bard",
+              "replacement_gap": 0.033886588208288285,
+              "selection": 3.3935855619310633,
+              "strength": 0.03224772626143433
+            },
+            {
+              "attack": 0.10222873900293256,
+              "defence": 0.10180636604774533,
+              "id": 330,
+              "keeper": 0.0,
+              "load28": 355.0,
+              "load7": 90.0,
+              "name": "Bogle",
+              "pos": "DEF",
+              "replacement": "Bard",
+              "replacement_gap": 0.20567396699753185,
+              "selection": 3.011060924847113,
+              "strength": 0.2040351050506779
+            },
+            {
+              "attack": 0.008266151297625639,
+              "defence": 0.061087393269713706,
+              "id": 332,
+              "keeper": 0.0,
+              "load28": 390.0,
+              "load7": 90.0,
+              "name": "Justin",
+              "pos": "DEF",
+              "replacement": "Bard",
+              "replacement_gap": 0.0709924065141933,
+              "selection": 3.3867691270444333,
+              "strength": 0.06935354456733935
+            },
+            {
+              "attack": -0.002284963887065014,
+              "defence": 0.04552260716382851,
+              "id": 331,
+              "keeper": 0.0,
+              "load28": 352.0,
+              "load7": 90.0,
+              "name": "Gudmundsson",
+              "pos": "DEF",
+              "replacement": "Bard",
+              "replacement_gap": 0.044876505223617455,
+              "selection": 2.9328968341928974,
+              "strength": 0.0432376432767635
+            },
+            {
+              "attack": -0.13304761904761905,
+              "defence": 0.017530434782608694,
+              "id": 338,
+              "keeper": 0.0,
+              "load28": 450.0,
+              "load7": 90.0,
+              "name": "Ampadu",
+              "pos": "MID",
+              "replacement": "Stach",
+              "replacement_gap": -0.061789978927723484,
+              "selection": 3.545556606423539,
+              "strength": -0.11551718426501036
+            },
+            {
+              "attack": -0.0776605504587156,
+              "defence": 0.028726846424384517,
+              "id": 345,
+              "keeper": 0.0,
+              "load28": 353.0,
+              "load7": 79.0,
+              "name": "Tanaka",
+              "pos": "MID",
+              "replacement": "Stach",
+              "replacement_gap": 0.004793501302955784,
+              "selection": 3.238421118856097,
+              "strength": -0.04893370403433109
+            },
+            {
+              "attack": 0.03337209302325578,
+              "defence": 0.017940594059405943,
+              "id": 339,
+              "keeper": 0.0,
+              "load28": 357.0,
+              "load7": 90.0,
+              "name": "Longstaff",
+              "pos": "MID",
+              "replacement": "Stach",
+              "replacement_gap": 0.1050398924199486,
+              "selection": 2.868373151635591,
+              "strength": 0.05131268708266172
+            },
+            {
+              "attack": -0.05422700587084147,
+              "defence": -0.009813643926788695,
+              "id": 260,
+              "keeper": 0.0,
+              "load28": 157.0,
+              "load7": 77.0,
+              "name": "Wilson",
+              "pos": "MID",
+              "replacement": "Stach",
+              "replacement_gap": -0.01031344446034329,
+              "selection": 1.380146709095598,
+              "strength": -0.06404064979763016
+            },
+            {
+              "attack": 0.06363784665579107,
+              "defence": 0.00937592867756315,
+              "id": 346,
+              "keeper": 0.0,
+              "load28": 436.0,
+              "load7": 90.0,
+              "name": "Calvert-Lewin",
+              "pos": "FWD",
+              "replacement": "Nmecha",
+              "replacement_gap": 0.0844102556859368,
+              "selection": 3.51654731849519,
+              "strength": 0.07301377533335422
+            }
+          ]
+        }
+      }
+    },
+    "2026/27:157": {
+      "away": "Tottenham",
+      "home": "Liverpool",
+      "independent": {
+        "probabilities": {
+          "away": 0.21935363210914982,
+          "draw": 0.2192012782605869,
+          "home": 0.5614450896302631
+        },
+        "top_three": [
+          {
+            "probability": 0.10138072151935948,
+            "score": "1-1"
+          },
+          {
+            "probability": 0.09862986318896869,
+            "score": "2-1"
+          },
+          {
+            "probability": 0.08905387363141896,
+            "score": "1-0"
+          }
+        ]
+      },
+      "inputs": {
+        "Adjusted_Attack_Diff_10": 0.17832085626648322,
+        "Adjusted_Defense_Diff_10": 0.1873982714138287,
+        "Elo_Diff": 109.41214260322909,
+        "Expected_Match_xG": 4.194,
+        "players_attack": 0.4650437533417115,
+        "players_chemistry": 0.05454545454545445,
+        "players_continuity": 0.0,
+        "players_defence": -0.2857818125932604,
+        "players_depth": -0.04407563751566485,
+        "players_keeper": 0.1255999999999999,
+        "players_load28": 750.0,
+        "players_load7": -768.0
+      },
+      "issued_at": "2026-12-18T22:10:02.685659+00:00",
+      "kickoff": "2026-12-19T17:30:00+00:00",
+      "lineup": "projected",
+      "odds_observed_at": null,
+      "rates": [
+        1.9457321216664356,
+        1.1384201201506354
+      ],
+      "teams": {
+        "Liverpool": {
+          "absences": [
+            {
+              "chance": 0.25,
+              "name": "Virgil",
+              "status": "d"
+            },
+            {
+              "chance": 0.0,
+              "name": "Gravenberch",
+              "status": "i"
+            }
+          ],
+          "club_matches_28d": [
+            {
+              "competition": "eng.league_cup",
+              "date": "2026-12-16T20:00Z"
+            },
+            {
+              "competition": "eng.1",
+              "date": "2026-12-12T15:00Z"
+            },
+            {
+              "competition": "uefa.champions",
+              "date": "2026-12-09T20:00Z"
+            },
+            {
+              "competition": "eng.1",
+              "date": "2026-12-05T12:30Z"
+            },
+            {
+              "competition": "eng.1",
+              "date": "2026-12-02T19:30Z"
+            },
+            {
+              "competition": "eng.1",
+              "date": "2026-11-29T12:00Z"
+            },
+            {
+              "competition": "uefa.champions",
+              "date": "2026-11-25T20:00Z"
+            },
+            {
+              "competition": "eng.1",
+              "date": "2026-11-22T16:30Z"
+            }
+          ],
+          "manager": {
+            "appointment": "4 June 2026",
+            "name": "Andoni Iraola"
+          },
+          "xi": [
+            {
+              "attack": -0.006809523809523809,
+              "defence": 0.011869565217391307,
+              "id": 350,
+              "keeper": 0.15919999999999998,
+              "load28": 450.0,
+              "load7": 0,
+              "name": "A.Becker",
+              "pos": "GK",
+              "replacement": null,
+              "replacement_gap": null,
+              "selection": 3.545556606423539,
+              "strength": 0.16426004140786749
+            },
+            {
+              "attack": -0.03704643628509719,
+              "defence": 0.03145177165354333,
+              "id": 362,
+              "keeper": 0.0,
+              "load28": 450.0,
+              "load7": 0,
+              "name": "Jacquet",
+              "pos": "DEF",
+              "replacement": "Virgil",
+              "replacement_gap": 0.008818971732082587,
+              "selection": 3.5430547371788053,
+              "strength": -0.005594664631553864
+            },
+            {
+              "attack": -0.007716484926234775,
+              "defence": 0.05218803910293267,
+              "id": 579,
+              "keeper": 0.0,
+              "load28": 356.0,
+              "load7": 0,
+              "name": "Araujo",
+              "pos": "DEF",
+              "replacement": "Virgil",
+              "replacement_gap": 0.05888519054033435,
+              "selection": 3.1033168799903454,
+              "strength": 0.044471554176697896
+            },
+            {
+              "attack": -0.05269296740994854,
+              "defence": 0.012356143079315608,
+              "id": 358,
+              "keeper": 0.0,
+              "load28": 387.0,
+              "load7": 0,
+              "name": "Kerkez",
+              "pos": "DEF",
+              "replacement": "Virgil",
+              "replacement_gap": -0.02592318796699648,
+              "selection": 3.0590284167388306,
+              "strength": -0.04033682433063293
+            },
+            {
+              "attack": -0.008790697674418606,
+              "defence": -0.03690909090909091,
+              "id": 359,
+              "keeper": 0.0,
+              "load28": 91.0,
+              "load7": 0,
+              "name": "Gomez",
+              "pos": "DEF",
+              "replacement": "Virgil",
+              "replacement_gap": -0.03128615221987306,
+              "selection": 0.9843360289278581,
+              "strength": -0.04569978858350952
+            },
+            {
+              "attack": 0.17939582156973463,
+              "defence": 0.013998974884674512,
+              "id": 366,
+              "keeper": 0.0,
+              "load28": 440.0,
+              "load7": 0,
+              "name": "Wirtz",
+              "pos": "MID",
+              "replacement": "Nyoni",
+              "replacement_gap": 0.3099234677830805,
+              "selection": 3.488498554324372,
+              "strength": 0.19339479645440916
+            },
+            {
+              "attack": 0.07822549647661753,
+              "defence": 0.01595634692705341,
+              "id": 368,
+              "keeper": 0.0,
+              "load28": 450.0,
+              "load7": 0,
+              "name": "Szoboszlai",
+              "pos": "MID",
+              "replacement": "Nyoni",
+              "replacement_gap": 0.21071051473234229,
+              "selection": 3.2342303153079586,
+              "strength": 0.09418184340367095
+            },
+            {
+              "attack": 0.05738473767885535,
+              "defence": -0.013977746870653696,
+              "id": 377,
+              "keeper": 0.0,
+              "load28": 263.0,
+              "load7": 0,
+              "name": "Munoz",
+              "pos": "MID",
+              "replacement": "Nyoni",
+              "replacement_gap": 0.159935662136873,
+              "selection": 2.334541979673209,
+              "strength": 0.04340699080820166
+            },
+            {
+              "attack": -0.06262443438914025,
+              "defence": 0.010221192819918899,
+              "id": 372,
+              "keeper": 0.0,
+              "load28": 251.0,
+              "load7": 0,
+              "name": "Mac Allister",
+              "pos": "MID",
+              "replacement": "Nyoni",
+              "replacement_gap": 0.06412542975944999,
+              "selection": 1.946581877747187,
+              "strength": -0.052403241569221354
+            },
+            {
+              "attack": 0.11785767234988878,
+              "defence": 0.03146370176586004,
+              "id": 627,
+              "keeper": 0.0,
+              "load28": 230.0,
+              "load7": 0,
+              "name": "Barcola",
+              "pos": "MID",
+              "replacement": "Nyoni",
+              "replacement_gap": 0.26585004544442015,
+              "selection": 1.8667775360294487,
+              "strength": 0.1493213741157488
+            },
+            {
+              "attack": 0.09555227406969871,
+              "defence": 0.008374265883609192,
+              "id": 379,
+              "keeper": 0.0,
+              "load28": 406.0,
+              "load7": 0,
+              "name": "Isak",
+              "pos": "FWD",
+              "replacement": null,
+              "replacement_gap": null,
+              "selection": 3.3370166648875275,
+              "strength": 0.1039265399533079
+            }
+          ]
+        },
+        "Tottenham": {
+          "absences": [
+            {
+              "chance": 0.0,
+              "name": "Tosin",
+              "status": "i"
+            },
+            {
+              "chance": 0.0,
+              "name": "S\u00e1vio",
+              "status": "i"
+            },
+            {
+              "chance": 0.0,
+              "name": "Moore",
+              "status": "u"
+            },
+            {
+              "chance": 0.0,
+              "name": "Richarlison",
+              "status": "u"
+            },
+            {
+              "chance": 0.0,
+              "name": "Mudryk",
+              "status": "i"
+            },
+            {
+              "chance": 0.0,
+              "name": "Williams-Barnett",
+              "status": "i"
+            }
+          ],
+          "club_matches_28d": [
+            {
+              "competition": "eng.1",
+              "date": "2026-12-14T20:00Z"
+            },
+            {
+              "competition": "eng.1",
+              "date": "2026-12-06T16:30Z"
+            },
+            {
+              "competition": "eng.1",
+              "date": "2026-12-03T20:00Z"
+            },
+            {
+              "competition": "eng.1",
+              "date": "2026-11-29T14:05Z"
+            }
+          ],
+          "manager": {
+            "appointment": null,
+            "name": "Roberto De Zerbi"
+          },
+          "xi": [
+            {
+              "attack": -0.007142857142857143,
+              "defence": 0.03104347826086955,
+              "id": 496,
+              "keeper": 0.03360000000000008,
+              "load28": 360.0,
+              "load7": 90.0,
+              "name": "Kinsky",
+              "pos": "GK",
+              "replacement": null,
+              "replacement_gap": null,
+              "selection": 3.545556606423539,
+              "strength": 0.05750062111801249
+            },
+            {
+              "attack": -0.03880195599022004,
+              "defence": 0.09538270925110129,
+              "id": 503,
+              "keeper": 0.0,
+              "load28": 360.0,
+              "load7": 90.0,
+              "name": "Van de Ven",
+              "pos": "DEF",
+              "replacement": "Udogie",
+              "replacement_gap": -0.029975801564438666,
+              "selection": 3.218455714063032,
+              "strength": 0.05658075326088125
+            },
+            {
+              "attack": 0.08153327716933446,
+              "defence": 0.08397951719092901,
+              "id": 499,
+              "keeper": 0.0,
+              "load28": 225.0,
+              "load7": 90.0,
+              "name": "Pedro Porro",
+              "pos": "DEF",
+              "replacement": "Udogie",
+              "replacement_gap": 0.07895623953494356,
+              "selection": 2.6724402420532027,
+              "strength": 0.16551279436026348
+            },
+            {
+              "attack": 0.11137651821862346,
+              "defence": 0.0311462093862816,
+              "id": 502,
+              "keeper": 0.0,
+              "load28": 267.0,
+              "load7": 70.0,
+              "name": "Robertson",
+              "pos": "DEF",
+              "replacement": "Udogie",
+              "replacement_gap": 0.05596617277958514,
+              "selection": 2.6241805356514303,
+              "strength": 0.14252272760490506
+            },
+            {
+              "attack": 0.044974358974358974,
+              "defence": 0.06983720930232556,
+              "id": 112,
+              "keeper": 0.0,
+              "load28": 225.0,
+              "load7": 0,
+              "name": "Van Hecke",
+              "pos": "DEF",
+              "replacement": "Udogie",
+              "replacement_gap": 0.02825501345136462,
+              "selection": 2.441876606423539,
+              "strength": 0.11481156827668454
+            },
+            {
+              "attack": 0.0017715458276334208,
+              "defence": 0.038689403166869654,
+              "id": 512,
+              "keeper": 0.0,
+              "load28": 298.0,
+              "load7": 90.0,
+              "name": "Kudus",
+              "pos": "MID",
+              "replacement": "Fernandes",
+              "replacement_gap": 0.1050822240879768,
+              "selection": 2.9914719933913942,
+              "strength": 0.040460948994503074
+            },
+            {
+              "attack": -0.12923331130204893,
+              "defence": 0.01362315416420555,
+              "id": 522,
+              "keeper": 0.0,
+              "load28": 260.0,
+              "load7": 79.0,
+              "name": "Gray",
+              "pos": "MID",
+              "replacement": "Fernandes",
+              "replacement_gap": -0.05098888204436966,
+              "selection": 2.437056495134704,
+              "strength": -0.11561015713784338
+            },
+            {
+              "attack": 0.10073891625615765,
+              "defence": 0.021318828451882838,
+              "id": 515,
+              "keeper": 0.0,
+              "load28": 219.0,
+              "load7": 79.0,
+              "name": "Maddison",
+              "pos": "MID",
+              "replacement": "Fernandes",
+              "replacement_gap": 0.1866790198015142,
+              "selection": 2.3415366587844413,
+              "strength": 0.12205774470804048
+            },
+            {
+              "attack": -0.09214582098399526,
+              "defence": 0.02025923942153185,
+              "id": 455,
+              "keeper": 0.0,
+              "load28": 270.0,
+              "load7": 0,
+              "name": "Tonali",
+              "pos": "MID",
+              "replacement": "Fernandes",
+              "replacement_gap": -0.0072653064689896935,
+              "selection": 2.274659565002458,
+              "strength": -0.07188658156246341
+            },
+            {
+              "attack": -0.13385690789473687,
+              "defence": 0.008011461318051563,
+              "id": 516,
+              "keeper": 0.0,
+              "load28": 270.0,
+              "load7": 90.0,
+              "name": "Bentancur",
+              "pos": "MID",
+              "replacement": "Fernandes",
+              "replacement_gap": -0.06122417148321159,
+              "selection": 2.21255984898759,
+              "strength": -0.1258454465766853
+            },
+            {
+              "attack": -0.05152205882352939,
+              "defence": 0.009483766233766233,
+              "id": 526,
+              "keeper": 0.0,
+              "load28": 270.0,
+              "load7": 90.0,
+              "name": "Solanke",
+              "pos": "FWD",
+              "replacement": "Marmoush",
+              "replacement_gap": 0.13654744066973698,
+              "selection": 2.6886688639933207,
+              "strength": -0.04203829258976316
+            }
+          ]
+        }
+      }
+    },
+    "2026/27:158": {
+      "away": "Hull",
+      "home": "Man City",
+      "independent": {
+        "probabilities": {
+          "away": 0.11593570646867873,
+          "draw": 0.1634553354220097,
+          "home": 0.7206089581093119
+        },
+        "top_three": [
+          {
+            "probability": 0.1037215767113136,
+            "score": "2-0"
+          },
+          {
+            "probability": 0.09397371766249749,
+            "score": "2-1"
+          },
+          {
+            "probability": 0.08634157642081215,
+            "score": "3-0"
+          }
+        ]
+      },
+      "inputs": {
+        "Adjusted_Attack_Diff_10": 0.3912298345946566,
+        "Adjusted_Defense_Diff_10": -0.6495493808049535,
+        "Elo_Diff": 155.5616313863543,
+        "Expected_Match_xG": 3.616,
+        "players_attack": 0.8332931412524773,
+        "players_chemistry": 0.22727272727272724,
+        "players_continuity": 0.09090909090909083,
+        "players_defence": 0.17080511677036958,
+        "players_depth": -0.0008646638138534984,
+        "players_keeper": -0.3972,
+        "players_load28": -371.0,
+        "players_load7": 118.0
+      },
+      "issued_at": "2026-12-18T22:10:02.689987+00:00",
+      "kickoff": "2026-12-19T15:00:00+00:00",
+      "lineup": "projected",
+      "odds_observed_at": null,
+      "rates": [
+        2.497308057545011,
+        0.9060189850762955
+      ],
+      "teams": {
+        "Hull": {
+          "absences": [
+            {
+              "chance": 0.0,
+              "name": "Iroegbunam",
+              "status": "i"
+            },
+            {
+              "chance": 0.0,
+              "name": "Drameh",
+              "status": "u"
+            },
+            {
+              "chance": 0.0,
+              "name": "Giles",
+              "status": "i"
+            },
+            {
+              "chance": 0.0,
+              "name": "Millar",
+              "status": "u"
+            },
+            {
+              "chance": 0.0,
+              "name": "McBurnie",
+              "status": "i"
+            },
+            {
+              "chance": 0.0,
+              "name": "Targett",
+              "status": "i"
+            },
+            {
+              "chance": 0.0,
+              "name": "Morita",
+              "status": "i"
+            },
+            {
+              "chance": 0.0,
+              "name": "Stroud",
+              "status": "i"
+            }
+          ],
+          "club_matches_28d": [
+            {
+              "competition": "eng.1",
+              "date": "2026-12-14T20:00Z"
+            },
+            {
+              "competition": "eng.1",
+              "date": "2026-12-05T15:00Z"
+            },
+            {
+              "competition": "eng.1",
+              "date": "2026-12-02T19:30Z"
+            },
+            {
+              "competition": "eng.1",
+              "date": "2026-11-29T14:05Z"
+            },
+            {
+              "competition": "eng.1",
+              "date": "2026-11-22T14:00Z"
+            }
+          ],
+          "manager": {
+            "appointment": null,
+            "name": "Sergej Jakirovi\u0107"
+          },
+          "xi": [
+            {
+              "attack": -0.007142857142857143,
+              "defence": -0.006978260869565219,
+              "id": 572,
+              "keeper": 0.3648,
+              "load28": 450.0,
+              "load7": 90.0,
+              "name": "Tzolakis",
+              "pos": "GK",
+              "replacement": null,
+              "replacement_gap": null,
+              "selection": 3.545556606423539,
+              "strength": 0.35067888198757763
+            },
+            {
+              "attack": -0.030439978272677894,
+              "defence": -0.0019049975259772044,
+              "id": 279,
+              "keeper": 0.0,
+              "load28": 450.0,
+              "load7": 90.0,
+              "name": "Ajayi",
+              "pos": "DEF",
+              "replacement": "Norton-Cuffy",
+              "replacement_gap": -0.00681555922063367,
+              "selection": 3.5254300534326375,
+              "strength": -0.0323449757986551
+            },
+            {
+              "attack": -0.011630218687872769,
+              "defence": -0.009262877442273491,
+              "id": 586,
+              "keeper": 0.0,
+              "load28": 450.0,
+              "load7": 90.0,
+              "name": "Mendy",
+              "pos": "DEF",
+              "replacement": "Norton-Cuffy",
+              "replacement_gap": 0.004636320447875167,
+              "selection": 3.3268372687875054,
+              "strength": -0.02089309613014626
+            },
+            {
+              "attack": -0.0598002421307506,
+              "defence": -0.012418122270742406,
+              "id": 277,
+              "keeper": 0.0,
+              "load28": 270.0,
+              "load7": 90.0,
+              "name": "Egan",
+              "pos": "DEF",
+              "replacement": "Norton-Cuffy",
+              "replacement_gap": -0.046688947823471584,
+              "selection": 2.728392086693667,
+              "strength": -0.07221836440149301
+            },
+            {
+              "attack": -0.05796977660972404,
+              "defence": -0.03339600470035252,
+              "id": 280,
+              "keeper": 0.0,
+              "load28": 254.0,
+              "load7": 77.0,
+              "name": "Coyle",
+              "pos": "DEF",
+              "replacement": "Norton-Cuffy",
+              "replacement_gap": -0.06583636473205512,
+              "selection": 2.3592106883762964,
+              "strength": -0.09136578131007655
+            },
+            {
+              "attack": -0.1166684782608696,
+              "defence": -0.005548514851485142,
+              "id": 290,
+              "keeper": 0.0,
+              "load28": 446.0,
+              "load7": 90.0,
+              "name": "Slater",
+              "pos": "MID",
+              "replacement": "Cho",
+              "replacement_gap": -0.18106626766061776,
+              "selection": 3.527305407916131,
+              "strength": -0.12221699311235473
+            },
+            {
+              "attack": -0.03324137931034484,
+              "defence": 0.013253731343283576,
+              "id": 642,
+              "keeper": 0.0,
+              "load28": 349.0,
+              "load7": 68.0,
+              "name": "Thomas",
+              "pos": "MID",
+              "replacement": "Cho",
+              "replacement_gap": -0.0788369225153243,
+              "selection": 2.634777806168496,
+              "strength": -0.019987647967061265
+            },
+            {
+              "attack": -0.13373279352226722,
+              "defence": -0.010753356890459363,
+              "id": 289,
+              "keeper": 0.0,
+              "load28": 316.0,
+              "load7": 77.0,
+              "name": "Crooks",
+              "pos": "MID",
+              "replacement": "Cho",
+              "replacement_gap": -0.2033354249609896,
+              "selection": 2.598094809800143,
+              "strength": -0.14448615041272658
+            },
+            {
+              "attack": -0.0761864406779661,
+              "defence": 0.006782608695652168,
+              "id": 589,
+              "keeper": 0.0,
+              "load28": 294.0,
+              "load7": 90.0,
+              "name": "Gourna-Douath",
+              "pos": "MID",
+              "replacement": "Cho",
+              "replacement_gap": -0.12825310653057695,
+              "selection": 2.300366789793855,
+              "strength": -0.06940383198231392
+            },
+            {
+              "attack": 0.12781065088757396,
+              "defence": -0.0069841269841269815,
+              "id": 286,
+              "keeper": 0.0,
+              "load28": 296.0,
+              "load7": 22.0,
+              "name": "Belloumi",
+              "pos": "MID",
+              "replacement": "Cho",
+              "replacement_gap": 0.06197724935518394,
+              "selection": 1.7123331631388932,
+              "strength": 0.12082652390344698
+            },
+            {
+              "attack": -0.043989983305509184,
+              "defence": -0.009717586649550707,
+              "id": 632,
+              "keeper": 0.0,
+              "load28": 59.0,
+              "load7": 34.0,
+              "name": "Ansah",
+              "pos": "FWD",
+              "replacement": "Vaz",
+              "replacement_gap": -0.011454433261245227,
+              "selection": 0.22186439111111114,
+              "strength": -0.05370756995505989
+            }
+          ]
+        },
+        "Man City": {
+          "absences": [
+            {
+              "chance": 0.0,
+              "name": "Kova\u010di\u0107",
+              "status": "i"
+            }
+          ],
+          "club_matches_28d": [
+            {
+              "competition": "eng.league_cup",
+              "date": "2026-12-15T20:00Z"
+            },
+            {
+              "competition": "eng.1",
+              "date": "2026-12-12T17:30Z"
+            },
+            {
+              "competition": "uefa.champions",
+              "date": "2026-12-08T20:00Z"
+            },
+            {
+              "competition": "eng.1",
+              "date": "2026-12-05T20:00Z"
+            },
+            {
+              "competition": "eng.1",
+              "date": "2026-12-02T19:30Z"
+            },
+            {
+              "competition": "eng.1",
+              "date": "2026-11-29T16:30Z"
+            },
+            {
+              "competition": "uefa.champions",
+              "date": "2026-11-24T20:00Z"
+            }
+          ],
+          "manager": {
+            "appointment": "29 June 2026",
+            "name": "Enzo Maresca"
+          },
+          "xi": [
+            {
+              "attack": -0.007142857142857143,
+              "defence": 0.0088695652173913,
+              "id": 384,
+              "keeper": -0.03239999999999998,
+              "load28": 360.0,
+              "load7": 90.0,
+              "name": "Donnarumma",
+              "pos": "GK",
+              "replacement": null,
+              "replacement_gap": null,
+              "selection": 3.545556606423539,
+              "strength": -0.03067329192546582
+            },
+            {
+              "attack": 0.01763157894736842,
+              "defence": 0.0001666666666666927,
+              "id": 388,
+              "keeper": 0.0,
+              "load28": 360.0,
+              "load7": 90.0,
+              "name": "Gu\u00e9hi",
+              "pos": "DEF",
+              "replacement": "Matheus N.",
+              "replacement_gap": 0.05653465035557249,
+              "selection": 3.347482958270963,
+              "strength": 0.01779824561403511
+            },
+            {
+              "attack": -0.014315789473684223,
+              "defence": 0.0168333333333333,
+              "id": 390,
+              "keeper": 0.0,
+              "load28": 180.0,
+              "load7": 90.0,
+              "name": "R\u00faben",
+              "pos": "DEF",
+              "replacement": "Matheus N.",
+              "replacement_gap": 0.04125394860118645,
+              "selection": 2.653908606423539,
+              "strength": 0.002517543859649078
+            },
+            {
+              "attack": -0.0528099173553719,
+              "defence": 0.06247242647058819,
+              "id": 393,
+              "keeper": 0.0,
+              "load28": 270.0,
+              "load7": 90.0,
+              "name": "Khusanov",
+              "pos": "DEF",
+              "replacement": "Matheus N.",
+              "replacement_gap": 0.04839891385675366,
+              "selection": 2.641311808407461,
+              "strength": 0.009662509115216288
+            },
+            {
+              "attack": 0.14074385510996124,
+              "defence": -0.005677867902665198,
+              "id": 391,
+              "keeper": 0.0,
+              "load28": 294.0,
+              "load7": 90.0,
+              "name": "Gvardiol",
+              "pos": "DEF",
+              "replacement": "Matheus N.",
+              "replacement_gap": 0.1738023919488334,
+              "selection": 2.491464447876344,
+              "strength": 0.13506598720729604
+            },
+            {
+              "attack": -0.06590340909090911,
+              "defence": 0.0026597938144329895,
+              "id": 481,
+              "keeper": 0.0,
+              "load28": 344.0,
+              "load7": 90.0,
+              "name": "Anderson",
+              "pos": "MID",
+              "replacement": "Semenyo",
+              "replacement_gap": -0.12230559262631129,
+              "selection": 3.4388338902520967,
+              "strength": -0.06324361527647612
+            },
+            {
+              "attack": 0.039500693481276015,
+              "defence": 0.00047348951911221015,
+              "id": 155,
+              "keeper": 0.0,
+              "load28": 302.0,
+              "load7": 90.0,
+              "name": "Enzo",
+              "pos": "MID",
+              "replacement": "Semenyo",
+              "replacement_gap": -0.019087794349446935,
+              "selection": 3.0260127805498898,
+              "strength": 0.03997418300038823
+            },
+            {
+              "attack": 0.09080870917573867,
+              "defence": 0.012998635743519784,
+              "id": 400,
+              "keeper": 0.0,
+              "load28": 261.0,
+              "load7": 90.0,
+              "name": "Doku",
+              "pos": "MID",
+              "replacement": "Semenyo",
+              "replacement_gap": 0.044745367569423294,
+              "selection": 2.6878296202499543,
+              "strength": 0.10380734491925846
+            },
+            {
+              "attack": 0.09003474635163308,
+              "defence": -0.0019048795552810511,
+              "id": 237,
+              "keeper": 0.0,
+              "load28": 236.0,
+              "load7": 45.0,
+              "name": "Ndiaye",
+              "pos": "MID",
+              "replacement": "Semenyo",
+              "replacement_gap": 0.029067889446516865,
+              "selection": 2.4508550425153435,
+              "strength": 0.08812986679635203
+            },
+            {
+              "attack": -0.09918795620437958,
+              "defence": -0.00576489028213166,
+              "id": 616,
+              "keeper": 0.0,
+              "load28": 296.0,
+              "load7": 81.0,
+              "name": "Bouaddi",
+              "pos": "MID",
+              "replacement": "Semenyo",
+              "replacement_gap": -0.1640148238363464,
+              "selection": 2.418479973343064,
+              "strength": -0.10495284648651124
+            },
+            {
+              "attack": 0.2509419904204364,
+              "defence": 0.002751335599805726,
+              "id": 411,
+              "keeper": 0.0,
+              "load28": 360.0,
+              "load7": 90.0,
+              "name": "Haaland",
+              "pos": "FWD",
+              "replacement": null,
+              "replacement_gap": null,
+              "selection": 3.543014447863732,
+              "strength": 0.25369332602024214
+            }
+          ]
+        }
+      }
+    }
+  },
+  "international": {
+    "appearances": {},
+    "incomplete_dates": [],
+    "matches_checked": 2
+  },
+  "managers": {
+    "Arsenal": {
+      "appointment": null,
+      "name": "Mikel Arteta"
+    },
+    "Aston Villa": {
+      "appointment": null,
+      "name": "Unai Emery"
+    },
+    "Bournemouth": {
+      "appointment": "1 June 2026",
+      "name": "Marco Rose"
+    },
+    "Brentford": {
+      "appointment": null,
+      "name": "Keith Andrews"
+    },
+    "Brighton": {
+      "appointment": null,
+      "name": "Fabian H\u00fcrzeler"
+    },
+    "Chelsea": {
+      "appointment": "1 July 2026",
+      "name": "Xabi Alonso"
+    },
+    "Coventry": {
+      "appointment": null,
+      "name": "Frank Lampard"
+    },
+    "Crystal Palace": {
+      "appointment": "16 November 2026",
+      "name": "Thomas Frank"
+    },
+    "Everton": {
+      "appointment": null,
+      "name": "David Moyes"
+    },
+    "Fulham": {
+      "appointment": "7 July 2026",
+      "name": "\u00c1lvaro Arbeloa"
+    },
+    "Hull": {
+      "appointment": null,
+      "name": "Sergej Jakirovi\u0107"
+    },
+    "Ipswich": {
+      "appointment": "23 June 2026",
+      "name": "Gary O'Neil"
+    },
+    "Leeds": {
+      "appointment": null,
+      "name": "Daniel Farke"
+    },
+    "Liverpool": {
+      "appointment": "4 June 2026",
+      "name": "Andoni Iraola"
+    },
+    "Man City": {
+      "appointment": "29 June 2026",
+      "name": "Enzo Maresca"
+    },
+    "Man United": {
+      "appointment": "18 November 2026",
+      "name": "Mauricio Pochettino"
+    },
+    "Newcastle": {
+      "appointment": "5 August 2026",
+      "name": "Matthias Jaissle"
+    },
+    "Nott'm Forest": {
+      "appointment": "6 July 2026",
+      "name": "Oliver Glasner"
+    },
+    "Sunderland": {
+      "appointment": null,
+      "name": "R\u00e9gis Le Bris"
+    },
+    "Tottenham": {
+      "appointment": null,
+      "name": "Roberto De Zerbi"
+    }
+  },
+  "missing": [],
+  "skipped_team_matches": [
+    [
+      3,
+      "Everton"
+    ],
+    [
+      3,
+      "Crystal Palace"
+    ],
+    [
+      12,
+      "Everton"
+    ]
+  ]
+}

@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 44">
+<rect width="200" height="44" fill="#32176B" rx="12"/>
+<path d="M12 32 18 12H24L28 23 37 12H43L37 32H31L34 23 26 32H23L20 23 17 32Z" fill="#52F4B8"/>
+<text x="54" y="30" font-family="Arial,sans-serif" font-size="23" font-weight="900" letter-spacing="-.8" fill="white">Matchday</text>
+<circle cx="180" cy="22" r="6" fill="#52F4B8"/></svg>

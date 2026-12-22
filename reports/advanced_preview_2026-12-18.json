@@ -1,0 +1,250 @@
+{
+  "cutoff": "2026-12-18T21:36:47.564246+00:00",
+  "state_observed_at": "2026-12-18T15:13:16.891035+00:00",
+  "weights": {
+    "form": 0.6883715633701488,
+    "bivariate": 2.2831488481153e-16,
+    "negative_binomial": 0.0,
+    "dynamic": 1.9876813051809256e-18,
+    "bayesian": 0.311628436629851
+  },
+  "forecasts": {
+    "2026/27:151": {
+      "home": "Bournemouth",
+      "away": "Coventry",
+      "kickoff": "2026-12-19T15:00:00+00:00",
+      "ensemble": {
+        "probabilities": {
+          "away": 0.13721318981290556,
+          "draw": 0.18147361479094737,
+          "home": 0.6813131953961471
+        },
+        "top_three": [
+          {
+            "score": "2-0",
+            "probability": 0.10676393639060927
+          },
+          {
+            "score": "2-1",
+            "probability": 0.09488705020888658
+          },
+          {
+            "score": "1-0",
+            "probability": 0.09458156154519243
+          }
+        ]
+      },
+      "conditional": {
+        "probabilities": {
+          "away": 0.12285305974544579,
+          "draw": 0.1776189379651691,
+          "home": 0.6995280022893849
+        },
+        "top_three": [
+          {
+            "score": "2-0",
+            "probability": 0.10961825434255519
+          },
+          {
+            "score": "2-1",
+            "probability": 0.09742384137615419
+          },
+          {
+            "score": "1-0",
+            "probability": 0.0971101855184957
+          }
+        ]
+      }
+    },
+    "2026/27:153": {
+      "home": "Brentford",
+      "away": "Newcastle",
+      "kickoff": "2026-12-19T12:30:00+00:00",
+      "ensemble": {
+        "probabilities": {
+          "away": 0.26465669069371717,
+          "draw": 0.24473976468660563,
+          "home": 0.4906035446196771
+        },
+        "top_three": [
+          {
+            "score": "1-1",
+            "probability": 0.11528225236012965
+          },
+          {
+            "score": "1-0",
+            "probability": 0.10374470215747994
+          },
+          {
+            "score": "2-1",
+            "probability": 0.0928053747520957
+          }
+        ]
+      },
+      "conditional": {
+        "probabilities": {
+          "away": 0.28210520807114214,
+          "draw": 0.2531551542510162,
+          "home": 0.4647396376778416
+        },
+        "top_three": [
+          {
+            "score": "1-1",
+            "probability": 0.1192462386159613
+          },
+          {
+            "score": "1-0",
+            "probability": 0.09827543200699705
+          },
+          {
+            "score": "2-1",
+            "probability": 0.08791281006801638
+          }
+        ]
+      }
+    },
+    "2026/27:156": {
+      "home": "Leeds",
+      "away": "Fulham",
+      "kickoff": "2026-12-19T15:00:00+00:00",
+      "ensemble": {
+        "probabilities": {
+          "away": 0.266750931627357,
+          "draw": 0.25725827349839114,
+          "home": 0.47599079487425205
+        },
+        "top_three": [
+          {
+            "score": "1-1",
+            "probability": 0.11974137177072572
+          },
+          {
+            "score": "1-0",
+            "probability": 0.11554166632573196
+          },
+          {
+            "score": "2-1",
+            "probability": 0.09040725871142632
+          }
+        ]
+      },
+      "conditional": {
+        "probabilities": {
+          "away": 0.27706891629866104,
+          "draw": 0.25032614384509744,
+          "home": 0.47260493985624097
+        },
+        "top_three": [
+          {
+            "score": "1-1",
+            "probability": 0.11651479832494262
+          },
+          {
+            "score": "1-0",
+            "probability": 0.11471978629164083
+          },
+          {
+            "score": "2-1",
+            "probability": 0.08976416671496544
+          }
+        ]
+      }
+    },
+    "2026/27:157": {
+      "home": "Liverpool",
+      "away": "Tottenham",
+      "kickoff": "2026-12-19T17:30:00+00:00",
+      "ensemble": {
+        "probabilities": {
+          "away": 0.2218113895505073,
+          "draw": 0.23293530488199576,
+          "home": 0.5452533055674965
+        },
+        "top_three": [
+          {
+            "score": "1-1",
+            "probability": 0.10874202759227829
+          },
+          {
+            "score": "1-0",
+            "probability": 0.10621109860039549
+          },
+          {
+            "score": "2-1",
+            "probability": 0.09599995313012981
+          }
+        ]
+      },
+      "conditional": {
+        "probabilities": {
+          "away": 0.2173419328627204,
+          "draw": 0.2254282861009426,
+          "home": 0.5572297810363371
+        },
+        "top_three": [
+          {
+            "score": "1-0",
+            "probability": 0.10854402277328483
+          },
+          {
+            "score": "1-1",
+            "probability": 0.10523749896859634
+          },
+          {
+            "score": "2-1",
+            "probability": 0.09810858974348548
+          }
+        ]
+      }
+    },
+    "2026/27:158": {
+      "home": "Man City",
+      "away": "Hull",
+      "kickoff": "2026-12-19T15:00:00+00:00",
+      "ensemble": {
+        "probabilities": {
+          "away": 0.1466537821205533,
+          "draw": 0.1889075546905191,
+          "home": 0.6644386631889276
+        },
+        "top_three": [
+          {
+            "score": "2-0",
+            "probability": 0.11005172565853027
+          },
+          {
+            "score": "1-0",
+            "probability": 0.1025042038191206
+          },
+          {
+            "score": "2-1",
+            "probability": 0.09349786168220134
+          }
+        ]
+      },
+      "conditional": {
+        "probabilities": {
+          "away": 0.10848489438678917,
+          "draw": 0.16888375719711027,
+          "home": 0.7226313484161009
+        },
+        "top_three": [
+          {
+            "score": "2-0",
+            "probability": 0.11969024578801447
+          },
+          {
+            "score": "1-0",
+            "probability": 0.11148169895566111
+          },
+          {
+            "score": "2-1",
+            "probability": 0.10168656582559497
+          }
+        ]
+      }
+    }
+  },
+  "shared_fraction": 0.0,
+  "dispersion": 0.0
+}
