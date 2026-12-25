@@ -4,8 +4,8 @@
   "coverage": {
     "changed": 0,
     "completed": 32,
-    "locks": 32,
-    "pending": 0
+    "locks": 56,
+    "pending": 24
   },
   "feed_errors": [],
   "matched_to_form": {
