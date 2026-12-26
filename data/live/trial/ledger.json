@@ -14264,6 +14264,131 @@
       "stage": "projected",
       "state_at": "2026-12-25T21:20:44.131894+00:00"
     },
+    "2026/27:168:reported": {
+      "away": "Man City",
+      "checksum": "0487a31465ab6c40553ffdf50a1a079bac46ece381023c6fdf82c72a0294ec8f",
+      "cutoff": "2026-12-26T19:05:19.249381+00:00",
+      "home": "Newcastle",
+      "inputs": {
+        "Adjusted_Attack_Diff_10": -0.3995803233574132,
+        "Adjusted_Attack_Sum_10": 0.17025976378855645,
+        "Adjusted_Defense_Diff_10": 0.26555343280587085,
+        "Adjusted_Defense_Sum_10": -0.1962061819172113,
+        "Elo_Diff": -109.70166260447468,
+        "Expected_Match_xG": 3.8120000000000003,
+        "players_attack": -0.6647630448513102,
+        "players_chemistry": -0.054545454545454564,
+        "players_continuity": 0.18181818181818177,
+        "players_defence": -0.2851678657266027,
+        "players_depth": -0.059363134799310685,
+        "players_keeper": 0.2096153846153847,
+        "players_load28": -181.0,
+        "players_load7": 0
+      },
+      "issued": "2026-12-26T19:05:21.285919+00:00",
+      "kickoff": "2026-12-26T20:00:00+00:00",
+      "lineup": {
+        "Man City": [
+          384,
+          391,
+          393,
+          390,
+          388,
+          616,
+          397,
+          481,
+          400,
+          155,
+          411
+        ],
+        "Newcastle": [
+          567,
+          448,
+          449,
+          459,
+          445,
+          453,
+          457,
+          405,
+          456,
+          458,
+          634
+        ]
+      },
+      "market": null,
+      "match_id": 168,
+      "month": "2026-12",
+      "predictions": {
+        "reported": {
+          "probabilities": {
+            "away": 0.5140437990147578,
+            "draw": 0.23155784991410744,
+            "home": 0.25439835107113506
+          },
+          "top_three": [
+            {
+              "probability": 0.10764885633319178,
+              "score": "1-1"
+            },
+            {
+              "probability": 0.09677119508043192,
+              "score": "1-2"
+            },
+            {
+              "probability": 0.08974353486706622,
+              "score": "0-1"
+            }
+          ]
+        },
+        "reported_blend": {
+          "probabilities": {
+            "away": 0.5069314923506099,
+            "draw": 0.2357936976777957,
+            "home": 0.2572748099715945
+          },
+          "top_three": [
+            {
+              "probability": 0.11039641531722039,
+              "score": "1-1"
+            },
+            {
+              "probability": 0.09636995231893922,
+              "score": "1-2"
+            },
+            {
+              "probability": 0.0937568852849041,
+              "score": "0-1"
+            }
+          ]
+        },
+        "reported_form": {
+          "probabilities": {
+            "away": 0.49981918568646183,
+            "draw": 0.24002954544148408,
+            "home": 0.260151268872054
+          },
+          "top_three": [
+            {
+              "probability": 0.113143974301249,
+              "score": "1-1"
+            },
+            {
+              "probability": 0.09777023570274197,
+              "score": "0-1"
+            },
+            {
+              "probability": 0.09596870955744652,
+              "score": "1-2"
+            }
+          ]
+        }
+      },
+      "quote_at": null,
+      "round_id": null,
+      "specialist": "form-specialists-v1",
+      "stage": "reported",
+      "state_at": "2026-12-26T17:00:16.104976+00:00"
+    },
     "2026/27:168:score": {
       "away": "Man City",
       "calibration": {
