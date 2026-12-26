@@ -7509,6 +7509,131 @@
       "stage": "projected",
       "state_at": "2026-12-25T11:34:23.655493+00:00"
     },
+    "2026/27:161:reported": {
+      "away": "Leeds",
+      "checksum": "723301a0b556eb8921cc036e094341585844656ca2c2b702cf57c1d845af5495",
+      "cutoff": "2026-12-26T11:35:29.080241+00:00",
+      "home": "Aston Villa",
+      "inputs": {
+        "Adjusted_Attack_Diff_10": 0.16638553348239885,
+        "Adjusted_Attack_Sum_10": 0.20031731022818497,
+        "Adjusted_Defense_Diff_10": 0.18741242260061922,
+        "Adjusted_Defense_Sum_10": -0.2059261538241027,
+        "Elo_Diff": 39.611774328704996,
+        "Expected_Match_xG": 3.684,
+        "players_attack": -0.02786579397857708,
+        "players_chemistry": -0.11212121212121218,
+        "players_continuity": -0.09090909090909094,
+        "players_defence": -0.5007754506978352,
+        "players_depth": 0.04151772661692018,
+        "players_keeper": -0.1577999999999998,
+        "players_load28": -238.0,
+        "players_load7": -63.0
+      },
+      "issued": "2026-12-26T11:35:33.267687+00:00",
+      "kickoff": "2026-12-26T12:30:00+00:00",
+      "lineup": {
+        "Aston Villa": [
+          597,
+          36,
+          32,
+          630,
+          33,
+          41,
+          53,
+          47,
+          45,
+          46,
+          166
+        ],
+        "Leeds": [
+          385,
+          598,
+          334,
+          332,
+          260,
+          344,
+          345,
+          339,
+          330,
+          641,
+          346
+        ]
+      },
+      "market": null,
+      "match_id": 161,
+      "month": "2026-12",
+      "predictions": {
+        "reported": {
+          "probabilities": {
+            "away": 0.32079161552621116,
+            "draw": 0.25085839857153713,
+            "home": 0.4283499859022514
+          },
+          "top_three": [
+            {
+              "probability": 0.1183756554008329,
+              "score": "1-1"
+            },
+            {
+              "probability": 0.09244652395667403,
+              "score": "1-0"
+            },
+            {
+              "probability": 0.08985432465145693,
+              "score": "2-1"
+            }
+          ]
+        },
+        "reported_blend": {
+          "probabilities": {
+            "away": 0.2989201662336793,
+            "draw": 0.24897213831431622,
+            "home": 0.45210769545200435
+          },
+          "top_three": [
+            {
+              "probability": 0.11767174266639266,
+              "score": "1-1"
+            },
+            {
+              "probability": 0.09628982611809074,
+              "score": "1-0"
+            },
+            {
+              "probability": 0.09195771668041845,
+              "score": "2-1"
+            }
+          ]
+        },
+        "reported_form": {
+          "probabilities": {
+            "away": 0.27704871694114797,
+            "draw": 0.2470858780570952,
+            "home": 0.475865405001757
+          },
+          "top_three": [
+            {
+              "probability": 0.1169678299319524,
+              "score": "1-1"
+            },
+            {
+              "probability": 0.10013312827950745,
+              "score": "1-0"
+            },
+            {
+              "probability": 0.09406110870937998,
+              "score": "2-1"
+            }
+          ]
+        }
+      },
+      "quote_at": null,
+      "round_id": null,
+      "specialist": "form-specialists-v1",
+      "stage": "reported",
+      "state_at": "2026-12-26T11:00:44.673785+00:00"
+    },
     "2026/27:161:score": {
       "away": "Leeds",
       "calibration": {
