@@ -1576,6 +1576,66 @@
     "training_matches": 4180,
     "trial": "elo-form-10-v1"
   },
+  "2026/27:163": {
+    "away_team": "Arsenal",
+    "feature_contract": "prematch-v2-shot-proxy",
+    "features": {
+      "Adjusted_Attack_Diff_10": -0.4331630991285403,
+      "Adjusted_Defense_Diff_10": 0.88171579377365,
+      "Elo_Diff": -246.313290802462,
+      "Expected_Match_xG": 3.344
+    },
+    "goals": {
+      "independent": {
+        "probabilities": {
+          "away": 0.7113254404411457,
+          "draw": 0.1754404595651633,
+          "home": 0.11323409999369123
+        },
+        "top_three": [
+          {
+            "probability": 0.12048544222492467,
+            "score": "0-2"
+          },
+          {
+            "probability": 0.10533683429485542,
+            "score": "0-1"
+          },
+          {
+            "probability": 0.09524178395024484,
+            "score": "1-2"
+          }
+        ]
+      },
+      "rates": [
+        0.7904837480070458,
+        2.2876222364470484
+      ],
+      "version": "elo-form-poisson-v1"
+    },
+    "home_team": "Crystal Palace",
+    "information_cutoff": "2026-12-26T20:08:40.529783+00:00",
+    "issued_at": "2026-12-26T20:08:44.578763+00:00",
+    "kickoff_at": "2026-12-27T19:00:00+00:00",
+    "lead_hours": 22.854283676944444,
+    "match_id": 163,
+    "probabilities": {
+      "elo": {
+        "away": 0.6965601661181023,
+        "draw": 0.1948645180506104,
+        "home": 0.10857531583128745
+      },
+      "elo_form_10": {
+        "away": 0.7162491034660536,
+        "draw": 0.19543408699194023,
+        "home": 0.08831680954200624
+      }
+    },
+    "state_observed_at": "2026-12-26T20:08:24.221116+00:00",
+    "training_hash": "916fe7e9221b5ca10a4041b98ebb0c73130a28d9aa7ed94041b5892962016a53",
+    "training_matches": 4180,
+    "trial": "elo-form-10-v1"
+  },
   "2026/27:164": {
     "away_team": "Sunderland",
     "feature_contract": "prematch-v2-shot-proxy",
