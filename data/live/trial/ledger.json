@@ -14264,6 +14264,131 @@
       "stage": "projected",
       "state_at": "2026-12-26T11:00:44.673785+00:00"
     },
+    "2026/27:167:reported": {
+      "away": "Nott'm Forest",
+      "checksum": "07e902f097035260a7dd044d94fa7d180bfcfac49f0045812ae15b483d471874",
+      "cutoff": "2026-12-27T15:30:25.411775+00:00",
+      "home": "Man United",
+      "inputs": {
+        "Adjusted_Attack_Diff_10": 0.5063374596622274,
+        "Adjusted_Attack_Sum_10": 0.3707011396956444,
+        "Adjusted_Defense_Diff_10": 0.6373792764181696,
+        "Adjusted_Defense_Sum_10": 0.19550525803888807,
+        "Elo_Diff": 4.592463062765546,
+        "Expected_Match_xG": 4.390000000000001,
+        "players_attack": 0.43838260303803095,
+        "players_chemistry": -0.16969696969696973,
+        "players_continuity": -0.09090909090909083,
+        "players_defence": -0.5329778998825707,
+        "players_depth": -0.11027584800875284,
+        "players_keeper": -0.1492307692307693,
+        "players_load28": -466.0,
+        "players_load7": 808.0
+      },
+      "issued": "2026-12-27T15:30:29.450063+00:00",
+      "kickoff": "2026-12-27T16:30:00+00:00",
+      "lineup": {
+        "Man United": [
+          412,
+          423,
+          422,
+          418,
+          415,
+          427,
+          43,
+          426,
+          432,
+          430,
+          429
+        ],
+        "Nott'm Forest": [
+          467,
+          472,
+          474,
+          581,
+          201,
+          478,
+          480,
+          488,
+          483,
+          558,
+          167
+        ]
+      },
+      "market": null,
+      "match_id": 167,
+      "month": "2026-12",
+      "predictions": {
+        "reported": {
+          "probabilities": {
+            "away": 0.36397775826784073,
+            "draw": 0.24616469134859917,
+            "home": 0.38985755038356035
+          },
+          "top_three": [
+            {
+              "probability": 0.11454157592204676,
+              "score": "1-1"
+            },
+            {
+              "probability": 0.08558127723616096,
+              "score": "2-1"
+            },
+            {
+              "probability": 0.08224610962325724,
+              "score": "1-2"
+            }
+          ]
+        },
+        "reported_blend": {
+          "probabilities": {
+            "away": 0.3428268866474274,
+            "draw": 0.24783772963623876,
+            "home": 0.40933538371633377
+          },
+          "top_three": [
+            {
+              "probability": 0.11601489718067834,
+              "score": "1-1"
+            },
+            {
+              "probability": 0.08777132984170369,
+              "score": "2-1"
+            },
+            {
+              "probability": 0.08528712743541159,
+              "score": "1-0"
+            }
+          ]
+        },
+        "reported_form": {
+          "probabilities": {
+            "away": 0.3216760150270139,
+            "draw": 0.24951076792387825,
+            "home": 0.4288132170491076
+          },
+          "top_three": [
+            {
+              "probability": 0.11748821843930993,
+              "score": "1-1"
+            },
+            {
+              "probability": 0.09081502568172577,
+              "score": "1-0"
+            },
+            {
+              "probability": 0.08996138244724641,
+              "score": "2-1"
+            }
+          ]
+        }
+      },
+      "quote_at": null,
+      "round_id": null,
+      "specialist": "form-specialists-v1",
+      "stage": "reported",
+      "state_at": "2026-12-27T11:12:02.121238+00:00"
+    },
     "2026/27:167:score": {
       "away": "Nott'm Forest",
       "calibration": {
