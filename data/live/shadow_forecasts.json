@@ -2056,6 +2056,246 @@
     "training_matches": 4180,
     "trial": "elo-form-10-v1"
   },
+  "2026/27:171": {
+    "away_team": "Liverpool",
+    "feature_contract": "prematch-v2-shot-proxy",
+    "features": {
+      "Adjusted_Attack_Diff_10": -0.14418794862974427,
+      "Adjusted_Defense_Diff_10": 0.02532607499140009,
+      "Elo_Diff": -7.0796066741813775,
+      "Expected_Match_xG": 4.42
+    },
+    "goals": {
+      "independent": {
+        "probabilities": {
+          "away": 0.3350958623698492,
+          "draw": 0.245940373386908,
+          "home": 0.4189637642432429
+        },
+        "top_three": [
+          {
+            "probability": 0.1147559658448669,
+            "score": "1-1"
+          },
+          {
+            "probability": 0.08896126003061883,
+            "score": "2-1"
+          },
+          {
+            "probability": 0.08425558455222001,
+            "score": "1-0"
+          }
+        ]
+      },
+      "rates": [
+        1.550442443243104,
+        1.361998334647401
+      ],
+      "version": "elo-form-poisson-v1"
+    },
+    "home_team": "Aston Villa",
+    "information_cutoff": "2026-12-29T22:14:32.389110+00:00",
+    "issued_at": "2026-12-29T22:14:35.213239+00:00",
+    "kickoff_at": "2026-12-30T20:15:00+00:00",
+    "lead_hours": 22.006885211388887,
+    "match_id": 171,
+    "probabilities": {
+      "elo": {
+        "away": 0.3102632593500172,
+        "draw": 0.2607288779490203,
+        "home": 0.4290078627009625
+      },
+      "elo_form_10": {
+        "away": 0.32265061876070067,
+        "draw": 0.2612884252620916,
+        "home": 0.4160609559772077
+      }
+    },
+    "state_observed_at": "2026-12-29T22:14:18.846977+00:00",
+    "training_hash": "916fe7e9221b5ca10a4041b98ebb0c73130a28d9aa7ed94041b5892962016a53",
+    "training_matches": 4180,
+    "trial": "elo-form-10-v1"
+  },
+  "2026/27:172": {
+    "away_team": "Brentford",
+    "feature_contract": "prematch-v2-shot-proxy",
+    "features": {
+      "Adjusted_Attack_Diff_10": 0.09608505250053243,
+      "Adjusted_Defense_Diff_10": 0.075227731092437,
+      "Elo_Diff": -140.22280982340226,
+      "Expected_Match_xG": 2.938
+    },
+    "goals": {
+      "independent": {
+        "probabilities": {
+          "away": 0.4401663184713246,
+          "draw": 0.25916217652493173,
+          "home": 0.30067150500374346
+        },
+        "top_three": [
+          {
+            "probability": 0.12325858347821941,
+            "score": "1-1"
+          },
+          {
+            "probability": 0.1061861110860005,
+            "score": "0-1"
+          },
+          {
+            "probability": 0.09002170476290777,
+            "score": "1-2"
+          }
+        ]
+      },
+      "rates": [
+        1.1607787705719053,
+        1.4606967275234863
+      ],
+      "version": "elo-form-poisson-v1"
+    },
+    "home_team": "Coventry",
+    "information_cutoff": "2026-12-29T22:14:32.389110+00:00",
+    "issued_at": "2026-12-29T22:14:35.213239+00:00",
+    "kickoff_at": "2026-12-30T19:30:00+00:00",
+    "lead_hours": 21.256885211388887,
+    "match_id": 172,
+    "probabilities": {
+      "elo": {
+        "away": 0.5359124279159819,
+        "draw": 0.24417535079950015,
+        "home": 0.219912221284518
+      },
+      "elo_form_10": {
+        "away": 0.4707592800426935,
+        "draw": 0.25733867256523435,
+        "home": 0.2719020473920722
+      }
+    },
+    "state_observed_at": "2026-12-29T22:14:18.846977+00:00",
+    "training_hash": "916fe7e9221b5ca10a4041b98ebb0c73130a28d9aa7ed94041b5892962016a53",
+    "training_matches": 4180,
+    "trial": "elo-form-10-v1"
+  },
+  "2026/27:173": {
+    "away_team": "Bournemouth",
+    "feature_contract": "prematch-v2-shot-proxy",
+    "features": {
+      "Adjusted_Attack_Diff_10": -0.4842015250544661,
+      "Adjusted_Defense_Diff_10": 0.8177987730764822,
+      "Elo_Diff": -90.87364696900454,
+      "Expected_Match_xG": 3.122
+    },
+    "goals": {
+      "independent": {
+        "probabilities": {
+          "away": 0.5566474801000847,
+          "draw": 0.2322670493828484,
+          "home": 0.21108547051706705
+        },
+        "top_three": [
+          {
+            "probability": 0.11029871004196067,
+            "score": "1-1"
+          },
+          {
+            "probability": 0.10992299361845002,
+            "score": "0-1"
+          },
+          {
+            "probability": 0.09831304003944223,
+            "score": "1-2"
+          }
+        ]
+      },
+      "rates": [
+        1.003417996646041,
+        1.7826688997911444
+      ],
+      "version": "elo-form-poisson-v1"
+    },
+    "home_team": "Crystal Palace",
+    "information_cutoff": "2026-12-29T22:14:32.389110+00:00",
+    "issued_at": "2026-12-29T22:14:35.213239+00:00",
+    "kickoff_at": "2026-12-30T19:30:00+00:00",
+    "lead_hours": 21.256885211388887,
+    "match_id": 173,
+    "probabilities": {
+      "elo": {
+        "away": 0.4513866153533325,
+        "draw": 0.2580438636374144,
+        "home": 0.29056952100925315
+      },
+      "elo_form_10": {
+        "away": 0.5460089054948539,
+        "draw": 0.2568557841273952,
+        "home": 0.19713531037775092
+      }
+    },
+    "state_observed_at": "2026-12-29T22:14:18.846977+00:00",
+    "training_hash": "916fe7e9221b5ca10a4041b98ebb0c73130a28d9aa7ed94041b5892962016a53",
+    "training_matches": 4180,
+    "trial": "elo-form-10-v1"
+  },
+  "2026/27:174": {
+    "away_team": "Arsenal",
+    "feature_contract": "prematch-v2-shot-proxy",
+    "features": {
+      "Adjusted_Attack_Diff_10": -0.3437421396628827,
+      "Adjusted_Defense_Diff_10": 0.3308870902747064,
+      "Elo_Diff": -220.8019773603287,
+      "Expected_Match_xG": 3.6479999999999997
+    },
+    "goals": {
+      "independent": {
+        "probabilities": {
+          "away": 0.6142607859739172,
+          "draw": 0.21156912454645432,
+          "home": 0.17417008947962853
+        },
+        "top_three": [
+          {
+            "probability": 0.10498454954349244,
+            "score": "0-1"
+          },
+          {
+            "probability": 0.10432926692098063,
+            "score": "0-2"
+          },
+          {
+            "probability": 0.10008298945124598,
+            "score": "1-1"
+          }
+        ]
+      },
+      "rates": [
+        0.9533116052451521,
+        1.9875165893388844
+      ],
+      "version": "elo-form-poisson-v1"
+    },
+    "home_team": "Fulham",
+    "information_cutoff": "2026-12-29T22:14:32.389110+00:00",
+    "issued_at": "2026-12-29T22:14:35.213239+00:00",
+    "kickoff_at": "2026-12-30T19:30:00+00:00",
+    "lead_hours": 21.256885211388887,
+    "match_id": 174,
+    "probabilities": {
+      "elo": {
+        "away": 0.6616851824371602,
+        "draw": 0.2081443860855403,
+        "home": 0.1301704314772996
+      },
+      "elo_form_10": {
+        "away": 0.6432082202730677,
+        "draw": 0.2157491578337127,
+        "home": 0.1410426218932195
+      }
+    },
+    "state_observed_at": "2026-12-29T22:14:18.846977+00:00",
+    "training_hash": "916fe7e9221b5ca10a4041b98ebb0c73130a28d9aa7ed94041b5892962016a53",
+    "training_matches": 4180,
+    "trial": "elo-form-10-v1"
+  },
   "2026/27:175": {
     "away_team": "Brighton",
     "feature_contract": "prematch-v2-shot-proxy",
@@ -2112,6 +2352,186 @@
       }
     },
     "state_observed_at": "2026-12-29T00:39:05.899076+00:00",
+    "training_hash": "916fe7e9221b5ca10a4041b98ebb0c73130a28d9aa7ed94041b5892962016a53",
+    "training_matches": 4180,
+    "trial": "elo-form-10-v1"
+  },
+  "2026/27:176": {
+    "away_team": "Nott'm Forest",
+    "feature_contract": "prematch-v2-shot-proxy",
+    "features": {
+      "Adjusted_Attack_Diff_10": 0.04260371353219648,
+      "Adjusted_Defense_Diff_10": 0.24835646796730387,
+      "Elo_Diff": 33.759919205764845,
+      "Expected_Match_xG": 3.596
+    },
+    "goals": {
+      "independent": {
+        "probabilities": {
+          "away": 0.30197395005102445,
+          "draw": 0.2515555804364063,
+          "home": 0.44647046951256947
+        },
+        "top_three": [
+          {
+            "probability": 0.11912257976929928,
+            "score": "1-1"
+          },
+          {
+            "probability": 0.09778095438669229,
+            "score": "1-0"
+          },
+          {
+            "probability": 0.09147719231441627,
+            "score": "2-1"
+          }
+        ]
+      },
+      "rates": [
+        1.5358497522732817,
+        1.218259532405541
+      ],
+      "version": "elo-form-poisson-v1"
+    },
+    "home_team": "Newcastle",
+    "information_cutoff": "2026-12-29T22:14:32.389110+00:00",
+    "issued_at": "2026-12-29T22:14:35.213239+00:00",
+    "kickoff_at": "2026-12-30T19:30:00+00:00",
+    "lead_hours": 21.256885211388887,
+    "match_id": 176,
+    "probabilities": {
+      "elo": {
+        "away": 0.2486952322097336,
+        "draw": 0.25215737751767486,
+        "home": 0.49914739027259153
+      },
+      "elo_form_10": {
+        "away": 0.27620012991426945,
+        "draw": 0.26816067124989046,
+        "home": 0.45563919883584014
+      }
+    },
+    "state_observed_at": "2026-12-29T22:14:18.846977+00:00",
+    "training_hash": "916fe7e9221b5ca10a4041b98ebb0c73130a28d9aa7ed94041b5892962016a53",
+    "training_matches": 4180,
+    "trial": "elo-form-10-v1"
+  },
+  "2026/27:177": {
+    "away_team": "Sunderland",
+    "feature_contract": "prematch-v2-shot-proxy",
+    "features": {
+      "Adjusted_Attack_Diff_10": 0.8017414230019493,
+      "Adjusted_Defense_Diff_10": 0.26145587661965364,
+      "Elo_Diff": 30.026695065477497,
+      "Expected_Match_xG": 3.684
+    },
+    "goals": {
+      "independent": {
+        "probabilities": {
+          "away": 0.230500874529485,
+          "draw": 0.23902446899740906,
+          "home": 0.5304746564731062
+        },
+        "top_three": [
+          {
+            "probability": 0.11350570518216713,
+            "score": "1-1"
+          },
+          {
+            "probability": 0.10868788017747874,
+            "score": "1-0"
+          },
+          {
+            "probability": 0.09724409495821373,
+            "score": "2-1"
+          }
+        ]
+      },
+      "rates": [
+        1.7134662051065206,
+        1.0443271595399712
+      ],
+      "version": "elo-form-poisson-v1"
+    },
+    "home_team": "Man United",
+    "information_cutoff": "2026-12-29T22:14:32.389110+00:00",
+    "issued_at": "2026-12-29T22:14:35.213239+00:00",
+    "kickoff_at": "2026-12-30T19:30:00+00:00",
+    "lead_hours": 21.256885211388887,
+    "match_id": 177,
+    "probabilities": {
+      "elo": {
+        "away": 0.25403159710991524,
+        "draw": 0.253184855453699,
+        "home": 0.4927835474363857
+      },
+      "elo_form_10": {
+        "away": 0.21080498923150418,
+        "draw": 0.26703396738520574,
+        "home": 0.5221610433832902
+      }
+    },
+    "state_observed_at": "2026-12-29T22:14:18.846977+00:00",
+    "training_hash": "916fe7e9221b5ca10a4041b98ebb0c73130a28d9aa7ed94041b5892962016a53",
+    "training_matches": 4180,
+    "trial": "elo-form-10-v1"
+  },
+  "2026/27:178": {
+    "away_team": "Chelsea",
+    "feature_contract": "prematch-v2-shot-proxy",
+    "features": {
+      "Adjusted_Attack_Diff_10": -0.6615949891067539,
+      "Adjusted_Defense_Diff_10": 0.32205282364407756,
+      "Elo_Diff": -127.76408962148821,
+      "Expected_Match_xG": 3.2460000000000004
+    },
+    "goals": {
+      "independent": {
+        "probabilities": {
+          "away": 0.5556650786954135,
+          "draw": 0.23044955546303963,
+          "home": 0.21388536584154605
+        },
+        "top_three": [
+          {
+            "probability": 0.10919548549488488,
+            "score": "1-1"
+          },
+          {
+            "probability": 0.10617763817542614,
+            "score": "0-1"
+          },
+          {
+            "probability": 0.09852196231550214,
+            "score": "1-2"
+          }
+        ]
+      },
+      "rates": [
+        1.028422626188696,
+        1.8045061454508076
+      ],
+      "version": "elo-form-poisson-v1"
+    },
+    "home_team": "Ipswich",
+    "information_cutoff": "2026-12-29T22:14:32.389110+00:00",
+    "issued_at": "2026-12-29T22:14:35.213239+00:00",
+    "kickoff_at": "2026-12-30T20:15:00+00:00",
+    "lead_hours": 22.006885211388887,
+    "match_id": 178,
+    "probabilities": {
+      "elo": {
+        "away": 0.5148701035250298,
+        "draw": 0.24841759046765802,
+        "home": 0.23671230600731222
+      },
+      "elo_form_10": {
+        "away": 0.5673658098970059,
+        "draw": 0.23599930324895976,
+        "home": 0.1966348868540345
+      }
+    },
+    "state_observed_at": "2026-12-29T22:14:18.846977+00:00",
     "training_hash": "916fe7e9221b5ca10a4041b98ebb0c73130a28d9aa7ed94041b5892962016a53",
     "training_matches": 4180,
     "trial": "elo-form-10-v1"
