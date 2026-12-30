@@ -20164,6 +20164,131 @@
       "stage": "projected",
       "state_at": "2026-12-29T22:14:18.846977+00:00"
     },
+    "2026/27:172:reported": {
+      "away": "Brentford",
+      "checksum": "94d0df4abbe97a891467a313dbd5e23f55da178d152e7eb2bb091da4e5286b1f",
+      "cutoff": "2026-12-30T18:35:30.722903+00:00",
+      "home": "Coventry",
+      "inputs": {
+        "Adjusted_Attack_Diff_10": 0.09608505250053243,
+        "Adjusted_Attack_Sum_10": -0.18306704997788584,
+        "Adjusted_Defense_Diff_10": 0.075227731092437,
+        "Adjusted_Defense_Sum_10": 0.5558163693547595,
+        "Elo_Diff": -140.22280982340226,
+        "Expected_Match_xG": 2.938,
+        "players_attack": -0.4785655132712806,
+        "players_chemistry": -0.06060606060606055,
+        "players_continuity": -0.18181818181818188,
+        "players_defence": -0.25359613388288094,
+        "players_depth": -0.15030770113604774,
+        "players_keeper": -0.5886452241715401,
+        "players_load28": -1034.0,
+        "players_load7": -122.0
+      },
+      "issued": "2026-12-30T18:35:33.023826+00:00",
+      "kickoff": "2026-12-30T19:30:00+00:00",
+      "lineup": {
+        "Brentford": [
+          82,
+          85,
+          87,
+          86,
+          88,
+          96,
+          98,
+          102,
+          106,
+          94,
+          105
+        ],
+        "Coventry": [
+          110,
+          91,
+          173,
+          656,
+          175,
+          184,
+          104,
+          183,
+          194,
+          655,
+          185
+        ]
+      },
+      "market": null,
+      "match_id": 172,
+      "month": "2026-12",
+      "predictions": {
+        "reported": {
+          "probabilities": {
+            "away": 0.4124636048347512,
+            "draw": 0.2526903558964534,
+            "home": 0.3348460392687951
+          },
+          "top_three": [
+            {
+              "probability": 0.11934279122568647,
+              "score": "1-1"
+            },
+            {
+              "probability": 0.09140748497861965,
+              "score": "0-1"
+            },
+            {
+              "probability": 0.08810286396754097,
+              "score": "1-2"
+            }
+          ]
+        },
+        "reported_blend": {
+          "probabilities": {
+            "away": 0.42631496165303795,
+            "draw": 0.25592626621069264,
+            "home": 0.31775877213626924
+          },
+          "top_three": [
+            {
+              "probability": 0.12130068735195293,
+              "score": "1-1"
+            },
+            {
+              "probability": 0.09879679803231006,
+              "score": "0-1"
+            },
+            {
+              "probability": 0.08906228436522438,
+              "score": "1-2"
+            }
+          ]
+        },
+        "reported_form": {
+          "probabilities": {
+            "away": 0.4401663184713246,
+            "draw": 0.2591621765249318,
+            "home": 0.30067150500374334
+          },
+          "top_three": [
+            {
+              "probability": 0.1232585834782194,
+              "score": "1-1"
+            },
+            {
+              "probability": 0.10618611108600048,
+              "score": "0-1"
+            },
+            {
+              "probability": 0.0900217047629078,
+              "score": "1-2"
+            }
+          ]
+        }
+      },
+      "quote_at": null,
+      "round_id": null,
+      "specialist": "form-specialists-v1",
+      "stage": "reported",
+      "state_at": "2026-12-30T11:55:36.360270+00:00"
+    },
     "2026/27:172:score": {
       "away": "Brentford",
       "calibration": {
@@ -22373,6 +22498,131 @@
       "specialist": "form-specialists-v1",
       "stage": "projected",
       "state_at": "2026-12-29T22:14:18.846977+00:00"
+    },
+    "2026/27:174:reported": {
+      "away": "Arsenal",
+      "checksum": "4b6018ef21f6d661ef1c63d7d58b740e5afd1f67e310c5e57787a8fb18330545",
+      "cutoff": "2026-12-30T18:35:30.722903+00:00",
+      "home": "Fulham",
+      "inputs": {
+        "Adjusted_Attack_Diff_10": -0.3437421396628827,
+        "Adjusted_Attack_Sum_10": 0.26126962504299966,
+        "Adjusted_Defense_Diff_10": 0.3308870902747064,
+        "Adjusted_Defense_Sum_10": -0.10106497944206919,
+        "Elo_Diff": -220.8019773603287,
+        "Expected_Match_xG": 3.6479999999999997,
+        "players_attack": -0.6407983412649586,
+        "players_chemistry": 0.09999999999999998,
+        "players_continuity": 0.09090909090909094,
+        "players_defence": -0.6912623076385411,
+        "players_depth": -0.1510261661739028,
+        "players_keeper": 0.009782297864489753,
+        "players_load28": 235.0,
+        "players_load7": 46.0
+      },
+      "issued": "2026-12-30T18:35:33.027045+00:00",
+      "kickoff": "2026-12-30T19:30:00+00:00",
+      "lineup": {
+        "Arsenal": [
+          1,
+          4,
+          6,
+          9,
+          5,
+          15,
+          452,
+          13,
+          26,
+          557,
+          16
+        ],
+        "Fulham": [
+          250,
+          650,
+          580,
+          257,
+          265,
+          258,
+          254,
+          256,
+          271,
+          261,
+          266
+        ]
+      },
+      "market": null,
+      "match_id": 174,
+      "month": "2026-12",
+      "predictions": {
+        "reported": {
+          "probabilities": {
+            "away": 0.5696563549278729,
+            "draw": 0.21558546844044554,
+            "home": 0.21475817663168184
+          },
+          "top_three": [
+            {
+              "probability": 0.09911190271455068,
+              "score": "1-1"
+            },
+            {
+              "probability": 0.09862476353774438,
+              "score": "1-2"
+            },
+            {
+              "probability": 0.0865841182666827,
+              "score": "0-1"
+            }
+          ]
+        },
+        "reported_blend": {
+          "probabilities": {
+            "away": 0.5919585704508946,
+            "draw": 0.21357729649344995,
+            "home": 0.19446413305565494
+          },
+          "top_three": [
+            {
+              "probability": 0.09959744608289833,
+              "score": "1-1"
+            },
+            {
+              "probability": 0.09904153223011719,
+              "score": "1-2"
+            },
+            {
+              "probability": 0.09578433390508757,
+              "score": "0-1"
+            }
+          ]
+        },
+        "reported_form": {
+          "probabilities": {
+            "away": 0.6142607859739172,
+            "draw": 0.21156912454645432,
+            "home": 0.17417008947962853
+          },
+          "top_three": [
+            {
+              "probability": 0.10498454954349244,
+              "score": "0-1"
+            },
+            {
+              "probability": 0.10432926692098063,
+              "score": "0-2"
+            },
+            {
+              "probability": 0.10008298945124598,
+              "score": "1-1"
+            }
+          ]
+        }
+      },
+      "quote_at": null,
+      "round_id": null,
+      "specialist": "form-specialists-v1",
+      "stage": "reported",
+      "state_at": "2026-12-30T11:55:36.360270+00:00"
     },
     "2026/27:174:score": {
       "away": "Arsenal",
@@ -24584,6 +24834,131 @@
       "stage": "projected",
       "state_at": "2026-12-29T22:14:18.846977+00:00"
     },
+    "2026/27:176:reported": {
+      "away": "Nott'm Forest",
+      "checksum": "171fe473dea90970a6785dc2190b3322315038c10dd7519987f01a16a4ca78d0",
+      "cutoff": "2026-12-30T18:35:30.722903+00:00",
+      "home": "Newcastle",
+      "inputs": {
+        "Adjusted_Attack_Diff_10": 0.04260371353219648,
+        "Adjusted_Attack_Sum_10": -0.09025760643438661,
+        "Adjusted_Defense_Diff_10": 0.24835646796730387,
+        "Adjusted_Defense_Sum_10": -0.11291755041197761,
+        "Elo_Diff": 33.759919205764845,
+        "Expected_Match_xG": 3.596,
+        "players_attack": -0.27681039279423153,
+        "players_chemistry": 0.2545454545454546,
+        "players_continuity": 0.18181818181818177,
+        "players_defence": -0.38882586665691027,
+        "players_depth": -0.006399360202961883,
+        "players_keeper": 0.20999999999999988,
+        "players_load28": 881.0,
+        "players_load7": 93.0
+      },
+      "issued": "2026-12-30T18:35:33.033003+00:00",
+      "kickoff": "2026-12-30T19:30:00+00:00",
+      "lineup": {
+        "Newcastle": [
+          567,
+          448,
+          445,
+          449,
+          459,
+          460,
+          456,
+          405,
+          634,
+          453,
+          457
+        ],
+        "Nott'm Forest": [
+          467,
+          471,
+          472,
+          474,
+          488,
+          486,
+          478,
+          469,
+          167,
+          480,
+          483
+        ]
+      },
+      "market": null,
+      "match_id": 176,
+      "month": "2026-12",
+      "predictions": {
+        "reported": {
+          "probabilities": {
+            "away": 0.32539038228988343,
+            "draw": 0.24828391154335594,
+            "home": 0.4263257061667609
+          },
+          "top_three": [
+            {
+              "probability": 0.11659730084761998,
+              "score": "1-1"
+            },
+            {
+              "probability": 0.0897426056243641,
+              "score": "2-1"
+            },
+            {
+              "probability": 0.08870304547585312,
+              "score": "1-0"
+            }
+          ]
+        },
+        "reported_blend": {
+          "probabilities": {
+            "away": 0.31368216617045386,
+            "draw": 0.2499197459898811,
+            "home": 0.4363980878396651
+          },
+          "top_three": [
+            {
+              "probability": 0.11785994030845963,
+              "score": "1-1"
+            },
+            {
+              "probability": 0.0932419999312727,
+              "score": "1-0"
+            },
+            {
+              "probability": 0.09060989896939019,
+              "score": "2-1"
+            }
+          ]
+        },
+        "reported_form": {
+          "probabilities": {
+            "away": 0.30197395005102445,
+            "draw": 0.2515555804364063,
+            "home": 0.44647046951256947
+          },
+          "top_three": [
+            {
+              "probability": 0.11912257976929928,
+              "score": "1-1"
+            },
+            {
+              "probability": 0.09778095438669229,
+              "score": "1-0"
+            },
+            {
+              "probability": 0.09147719231441627,
+              "score": "2-1"
+            }
+          ]
+        }
+      },
+      "quote_at": null,
+      "round_id": null,
+      "specialist": "form-specialists-v1",
+      "stage": "reported",
+      "state_at": "2026-12-30T11:55:36.360270+00:00"
+    },
     "2026/27:176:score": {
       "away": "Nott'm Forest",
       "calibration": {
@@ -25688,6 +26063,131 @@
       "specialist": "form-specialists-v1",
       "stage": "projected",
       "state_at": "2026-12-29T22:14:18.846977+00:00"
+    },
+    "2026/27:177:reported": {
+      "away": "Sunderland",
+      "checksum": "67c63d41e9b8af58bba03f73202fc2d6d9c956ceaa4d305199bde51619ede7ea",
+      "cutoff": "2026-12-30T18:35:30.722903+00:00",
+      "home": "Man United",
+      "inputs": {
+        "Adjusted_Attack_Diff_10": 0.8017414230019493,
+        "Adjusted_Attack_Sum_10": 0.12407217635592249,
+        "Adjusted_Defense_Diff_10": 0.26145587661965364,
+        "Adjusted_Defense_Sum_10": 0.5358703245040707,
+        "Elo_Diff": 30.026695065477497,
+        "Expected_Match_xG": 3.684,
+        "players_attack": 0.481561908353652,
+        "players_chemistry": -0.11818181818181817,
+        "players_continuity": 0.09090909090909083,
+        "players_defence": -0.15338334516249957,
+        "players_depth": -0.07120946529153509,
+        "players_keeper": -0.16962962962962952,
+        "players_load28": -336.0,
+        "players_load7": 49.0
+      },
+      "issued": "2026-12-30T18:35:33.030049+00:00",
+      "kickoff": "2026-12-30T19:30:00+00:00",
+      "lineup": {
+        "Man United": [
+          412,
+          423,
+          422,
+          418,
+          415,
+          432,
+          162,
+          43,
+          426,
+          427,
+          429
+        ],
+        "Sunderland": [
+          529,
+          539,
+          533,
+          501,
+          550,
+          534,
+          613,
+          545,
+          668,
+          536,
+          553
+        ]
+      },
+      "market": null,
+      "match_id": 177,
+      "month": "2026-12",
+      "predictions": {
+        "reported": {
+          "probabilities": {
+            "away": 0.2790594969930257,
+            "draw": 0.24250210461755978,
+            "home": 0.47843839838941427
+          },
+          "top_three": [
+            {
+              "probability": 0.11402539357572929,
+              "score": "1-1"
+            },
+            {
+              "probability": 0.09448006645451229,
+              "score": "2-1"
+            },
+            {
+              "probability": 0.0942837434689246,
+              "score": "1-0"
+            }
+          ]
+        },
+        "reported_blend": {
+          "probabilities": {
+            "away": 0.2547801857612555,
+            "draw": 0.24076328680748438,
+            "home": 0.5044565274312598
+          },
+          "top_three": [
+            {
+              "probability": 0.11376554937894821,
+              "score": "1-1"
+            },
+            {
+              "probability": 0.10148581182320165,
+              "score": "1-0"
+            },
+            {
+              "probability": 0.09586208070636301,
+              "score": "2-1"
+            }
+          ]
+        },
+        "reported_form": {
+          "probabilities": {
+            "away": 0.23050087452948506,
+            "draw": 0.2390244689974091,
+            "home": 0.530474656473106
+          },
+          "top_three": [
+            {
+              "probability": 0.11350570518216714,
+              "score": "1-1"
+            },
+            {
+              "probability": 0.10868788017747873,
+              "score": "1-0"
+            },
+            {
+              "probability": 0.09724409495821373,
+              "score": "2-1"
+            }
+          ]
+        }
+      },
+      "quote_at": null,
+      "round_id": null,
+      "specialist": "form-specialists-v1",
+      "stage": "reported",
+      "state_at": "2026-12-30T11:55:36.360270+00:00"
     },
     "2026/27:177:score": {
       "away": "Sunderland",
