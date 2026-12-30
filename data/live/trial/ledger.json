@@ -30348,6 +30348,39 @@
         "form": 0.6906056471844664,
         "negative_binomial": 0.0
       }
+    },
+    "18-860ccd1fbfda": {
+      "checksum": "35faa9b71070ddae18b36a83030b575e7922986d6e8a16022ef36f4c8cea94fa",
+      "fitted_at": "2026-12-30T22:20:38.426188+00:00",
+      "live": 29,
+      "matches": 3829,
+      "rounds": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18
+      ],
+      "weights": {
+        "bayesian": 0.3041486122370004,
+        "bivariate": 0.0,
+        "dynamic": 0.0,
+        "form": 0.6958513877629996,
+        "negative_binomial": 0.0
+      }
     }
   },
   "specialists": {
