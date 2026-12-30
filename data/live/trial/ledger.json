@@ -19059,6 +19059,131 @@
       "stage": "projected",
       "state_at": "2026-12-29T22:14:18.846977+00:00"
     },
+    "2026/27:171:reported": {
+      "away": "Liverpool",
+      "checksum": "013ebd5eccaede7286adabc8b387e8ce1173bb3e48a5ab92f911c3a706c5e6e2",
+      "cutoff": "2026-12-30T19:16:36.881484+00:00",
+      "home": "Aston Villa",
+      "inputs": {
+        "Adjusted_Attack_Diff_10": -0.14418794862974427,
+        "Adjusted_Attack_Sum_10": 0.6997907923403281,
+        "Adjusted_Defense_Diff_10": 0.02532607499140009,
+        "Adjusted_Defense_Sum_10": 0.046476860451783064,
+        "Elo_Diff": -7.0796066741813775,
+        "Expected_Match_xG": 4.42,
+        "players_attack": -0.11413693240496445,
+        "players_chemistry": 0.09090909090909088,
+        "players_continuity": 0.18181818181818188,
+        "players_defence": -0.19514502357270075,
+        "players_depth": 0.0019106920407111656,
+        "players_keeper": -0.07905982905982897,
+        "players_load28": 1023.0,
+        "players_load7": 159.0
+      },
+      "issued": "2026-12-30T19:16:38.918437+00:00",
+      "kickoff": "2026-12-30T20:15:00+00:00",
+      "lineup": {
+        "Aston Villa": [
+          597,
+          34,
+          33,
+          36,
+          32,
+          45,
+          631,
+          630,
+          47,
+          53,
+          166
+        ],
+        "Liverpool": [
+          350,
+          362,
+          579,
+          357,
+          364,
+          372,
+          375,
+          366,
+          627,
+          368,
+          379
+        ]
+      },
+      "market": null,
+      "match_id": 171,
+      "month": "2026-12",
+      "predictions": {
+        "reported": {
+          "probabilities": {
+            "away": 0.2880717528808784,
+            "draw": 0.23670717898053406,
+            "home": 0.4752210681385875
+          },
+          "top_three": [
+            {
+              "probability": 0.10948172132165619,
+              "score": "1-1"
+            },
+            {
+              "probability": 0.09404722471972449,
+              "score": "2-1"
+            },
+            {
+              "probability": 0.0849334133969811,
+              "score": "1-0"
+            }
+          ]
+        },
+        "reported_blend": {
+          "probabilities": {
+            "away": 0.3115838076253638,
+            "draw": 0.24132377618372103,
+            "home": 0.4470924161909152
+          },
+          "top_three": [
+            {
+              "probability": 0.11211884358326155,
+              "score": "1-1"
+            },
+            {
+              "probability": 0.09150424237517166,
+              "score": "2-1"
+            },
+            {
+              "probability": 0.08459449897460056,
+              "score": "1-0"
+            }
+          ]
+        },
+        "reported_form": {
+          "probabilities": {
+            "away": 0.3350958623698492,
+            "draw": 0.245940373386908,
+            "home": 0.4189637642432429
+          },
+          "top_three": [
+            {
+              "probability": 0.1147559658448669,
+              "score": "1-1"
+            },
+            {
+              "probability": 0.08896126003061883,
+              "score": "2-1"
+            },
+            {
+              "probability": 0.08425558455222001,
+              "score": "1-0"
+            }
+          ]
+        }
+      },
+      "quote_at": null,
+      "round_id": null,
+      "specialist": "form-specialists-v1",
+      "stage": "reported",
+      "state_at": "2026-12-30T11:55:36.360270+00:00"
+    },
     "2026/27:171:score": {
       "away": "Liverpool",
       "calibration": {
