@@ -4,8 +4,8 @@
   "coverage": {
     "changed": 0,
     "completed": 121,
-    "locks": 125,
-    "pending": 4
+    "locks": 153,
+    "pending": 32
   },
   "feed_errors": [],
   "matched_to_form": {
@@ -5683,7 +5683,8 @@
     }
   },
   "trial_months": [
-    "2026-12"
+    "2026-12",
+    "2027-01"
   ],
   "weight_versions": [
     "15-00d601815d8e",
