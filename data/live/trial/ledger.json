@@ -34575,6 +34575,1111 @@
         }
       }
     },
+    "2026/27:185:early": {
+      "away": "Newcastle",
+      "boost": {
+        "features": {
+          "Adjusted_Attack_Diff_10": 0.4102148148148148,
+          "Adjusted_Attack_Sum_10": 0.6219099415204679,
+          "Adjusted_Defense_Diff_10": -0.25354970760233925,
+          "Adjusted_Defense_Sum_10": 0.12103430799220272,
+          "Away_Congestion_Flag": 0.0,
+          "Away_Elo": 1517.0219116943304,
+          "Away_Form_Missing_Fraction": 0.0,
+          "Congestion_Diff": 0.0,
+          "Corner_Diff_roll5": -3.000000000000001,
+          "Dynamic_Away_Rate": 1.5509373236314732,
+          "Dynamic_Home_Rate": 2.10847799414471,
+          "Elo_Diff": 13.68538607217829,
+          "Expected_Match_xG": 4.666,
+          "Foul_Diff_roll5": -0.20000000000000107,
+          "Home_Congestion_Flag": 0.0,
+          "Home_Elo": 1530.7072977665086,
+          "Home_Form_Missing_Fraction": 0.0,
+          "Rest_Diff": 0.0,
+          "Venue_xG_Attack_Diff": 1.0239999999999998,
+          "xG_Attack_Diff_roll10": 0.5029999999999997,
+          "xG_Attack_Diff_roll3": 0.33000000000000007,
+          "xG_Attack_Diff_roll5": 0.7339999999999998,
+          "xG_Defense_Diff_roll10": 0.24299999999999988,
+          "xG_Defense_Diff_roll3": 1.5533333333333335,
+          "xG_Defense_Diff_roll5": 0.9220000000000002
+        },
+        "fitted_at": "2026-12-18T23:16:26.686408+00:00",
+        "outcomes": {
+          "catboost_sigmoid": [
+            0.21835066481028892,
+            0.23652912128152107,
+            0.54512021390819
+          ],
+          "dynamic_sigmoid": [
+            0.22168360728500996,
+            0.23440915354553588,
+            0.5439072391694542
+          ],
+          "fixed_raw": [
+            0.24037043292900745,
+            0.23785524006507075,
+            0.5217743270059219
+          ],
+          "lightgbm_sigmoid": [
+            0.24255717709931623,
+            0.2255806307480916,
+            0.5318621921525922
+          ],
+          "stack_sigmoid": [
+            0.22130955787528384,
+            0.23078232725318115,
+            0.547908114871535
+          ],
+          "xgboost_sigmoid": [
+            0.2583308479807921,
+            0.24956193893466289,
+            0.49210721308454514
+          ]
+        },
+        "selected": "form_raw",
+        "version": "6d49ed57d1eef47e7f844192177d322dec4658c70faae246ae84516b52369108"
+      },
+      "checksum": "158770d5ff1edfa563349dbff87daee12533a669c93a16addc039a49a80662c8",
+      "cutoff": "2027-01-02T11:32:28.722537+00:00",
+      "home": "Chelsea",
+      "inputs": {
+        "Adjusted_Attack_Diff_10": 0.4102148148148148,
+        "Adjusted_Attack_Sum_10": 0.6219099415204679,
+        "Adjusted_Defense_Diff_10": -0.25354970760233925,
+        "Adjusted_Defense_Sum_10": 0.12103430799220272,
+        "Dynamic_Away_Rate": 1.5509373236314732,
+        "Dynamic_Home_Rate": 2.10847799414471,
+        "Elo_Diff": 13.68538607217829,
+        "Expected_Match_xG": 4.666,
+        "away_log_mean": 0.35755329896324684,
+        "away_log_var": 0.03661318872079952,
+        "home_log_mean": 0.6574236290942245,
+        "home_log_var": 0.03550653320520261
+      },
+      "issued": "2027-01-02T11:32:31.155624+00:00",
+      "kickoff": "2027-01-03T14:00:00+00:00",
+      "lineup": null,
+      "market": null,
+      "match_id": 185,
+      "month": "2027-01",
+      "predictions": {
+        "bayesian": {
+          "probabilities": {
+            "away": 0.2909653382503026,
+            "draw": 0.2158186630052512,
+            "home": 0.49321599874444616
+          },
+          "top_three": [
+            {
+              "probability": 0.09210668776605828,
+              "score": "1-1"
+            },
+            {
+              "probability": 0.08752056315721367,
+              "score": "2-1"
+            },
+            {
+              "probability": 0.06659429301625056,
+              "score": "1-0"
+            }
+          ]
+        },
+        "bivariate": {
+          "probabilities": {
+            "away": 0.2264892214153325,
+            "draw": 0.2252620838785572,
+            "home": 0.5482486947061104
+          },
+          "top_three": [
+            {
+              "probability": 0.1051518043945171,
+              "score": "1-1"
+            },
+            {
+              "probability": 0.09843804553022584,
+              "score": "2-1"
+            },
+            {
+              "probability": 0.09346876104689279,
+              "score": "1-0"
+            }
+          ]
+        },
+        "conditional": {
+          "probabilities": {
+            "away": 0.22648922141533262,
+            "draw": 0.22526208387855726,
+            "home": 0.5482486947061102
+          },
+          "top_three": [
+            {
+              "probability": 0.10249096088686796,
+              "score": "1-1"
+            },
+            {
+              "probability": 0.0981129108792661,
+              "score": "2-1"
+            },
+            {
+              "probability": 0.08798100261409209,
+              "score": "1-0"
+            }
+          ]
+        },
+        "dynamic": {
+          "probabilities": {
+            "away": 0.23308069192090414,
+            "draw": 0.22234897639199935,
+            "home": 0.544570331687097
+          },
+          "top_three": [
+            {
+              "probability": 0.10244276770443754,
+              "score": "1-1"
+            },
+            {
+              "probability": 0.09795340053697674,
+              "score": "2-1"
+            },
+            {
+              "probability": 0.08684165337095177,
+              "score": "1-0"
+            }
+          ]
+        },
+        "early_draws": {
+          "probabilities": {
+            "away": 0.22207667358174601,
+            "draw": 0.24128625203458995,
+            "home": 0.5366370743836638
+          },
+          "top_three": [
+            {
+              "probability": 0.11260354426409283,
+              "score": "1-1"
+            },
+            {
+              "probability": 0.09638596239959256,
+              "score": "2-1"
+            },
+            {
+              "probability": 0.09138121463216567,
+              "score": "1-0"
+            }
+          ]
+        },
+        "early_form": {
+          "probabilities": {
+            "away": 0.22677274351180518,
+            "draw": 0.22524236611051832,
+            "home": 0.5479848903776764
+          },
+          "top_three": [
+            {
+              "probability": 0.10511617851662261,
+              "score": "1-1"
+            },
+            {
+              "probability": 0.09842415584154324,
+              "score": "2-1"
+            },
+            {
+              "probability": 0.09331357685321824,
+              "score": "1-0"
+            }
+          ]
+        },
+        "early_levels": {
+          "probabilities": {
+            "away": 0.23265854460792482,
+            "draw": 0.2246158600500538,
+            "home": 0.5427255953420215
+          },
+          "top_three": [
+            {
+              "probability": 0.10418942239207105,
+              "score": "1-1"
+            },
+            {
+              "probability": 0.09808969024348946,
+              "score": "2-1"
+            },
+            {
+              "probability": 0.0898900565191109,
+              "score": "1-0"
+            }
+          ]
+        },
+        "early_totals": {
+          "probabilities": {
+            "away": 0.2266428789992154,
+            "draw": 0.223176698782992,
+            "home": 0.5501804222177925
+          },
+          "top_three": [
+            {
+              "probability": 0.10364658453515468,
+              "score": "1-1"
+            },
+            {
+              "probability": 0.09839705283304208,
+              "score": "2-1"
+            },
+            {
+              "probability": 0.09074763341256137,
+              "score": "1-0"
+            }
+          ]
+        },
+        "ensemble": {
+          "probabilities": {
+            "away": 0.24609954287311933,
+            "draw": 0.2223898805251712,
+            "home": 0.5315105766017094
+          },
+          "top_three": [
+            {
+              "probability": 0.10118415027550152,
+              "score": "1-1"
+            },
+            {
+              "probability": 0.09511750841735228,
+              "score": "2-1"
+            },
+            {
+              "probability": 0.08529492889076531,
+              "score": "1-0"
+            }
+          ]
+        },
+        "form": {
+          "probabilities": {
+            "away": 0.2264892214153325,
+            "draw": 0.2252620838785572,
+            "home": 0.5482486947061104
+          },
+          "top_three": [
+            {
+              "probability": 0.1051518043945171,
+              "score": "1-1"
+            },
+            {
+              "probability": 0.09843804553022584,
+              "score": "2-1"
+            },
+            {
+              "probability": 0.09346876104689279,
+              "score": "1-0"
+            }
+          ]
+        },
+        "ml_catboost_sigmoid_6d49ed57d1ee": {
+          "probabilities": {
+            "away": 0.21835066481028886,
+            "draw": 0.23652912128152104,
+            "home": 0.5451202139081898
+          },
+          "top_three": [
+            {
+              "probability": 0.11038348498261134,
+              "score": "1-1"
+            },
+            {
+              "probability": 0.0979096282182104,
+              "score": "2-1"
+            },
+            {
+              "probability": 0.09282576557851177,
+              "score": "1-0"
+            }
+          ]
+        },
+        "ml_dynamic_sigmoid_6d49ed57d1ee": {
+          "probabilities": {
+            "away": 0.22168360728500996,
+            "draw": 0.23440915354553585,
+            "home": 0.5439072391694545
+          },
+          "top_three": [
+            {
+              "probability": 0.10939413777039127,
+              "score": "1-1"
+            },
+            {
+              "probability": 0.09769176452011663,
+              "score": "2-1"
+            },
+            {
+              "probability": 0.0926192142419849,
+              "score": "1-0"
+            }
+          ]
+        },
+        "ml_fixed_raw_6d49ed57d1ee": {
+          "probabilities": {
+            "away": 0.24037043292900734,
+            "draw": 0.23785524006507075,
+            "home": 0.5217743270059219
+          },
+          "top_three": [
+            {
+              "probability": 0.11100235851512193,
+              "score": "1-1"
+            },
+            {
+              "probability": 0.09371644834942931,
+              "score": "2-1"
+            },
+            {
+              "probability": 0.08885031251417654,
+              "score": "1-0"
+            }
+          ]
+        },
+        "ml_lightgbm_sigmoid_6d49ed57d1ee": {
+          "probabilities": {
+            "away": 0.24255717709931626,
+            "draw": 0.2255806307480916,
+            "home": 0.5318621921525925
+          },
+          "top_three": [
+            {
+              "probability": 0.10527403996446216,
+              "score": "1-1"
+            },
+            {
+              "probability": 0.09552834066386895,
+              "score": "2-1"
+            },
+            {
+              "probability": 0.09056812407463753,
+              "score": "1-0"
+            }
+          ]
+        },
+        "ml_stack_sigmoid_6d49ed57d1ee": {
+          "probabilities": {
+            "away": 0.22130955787528384,
+            "draw": 0.2307823272531811,
+            "home": 0.5479081148715352
+          },
+          "top_three": [
+            {
+              "probability": 0.10770156933142858,
+              "score": "1-1"
+            },
+            {
+              "probability": 0.09841036611026786,
+              "score": "2-1"
+            },
+            {
+              "probability": 0.09330050314038679,
+              "score": "1-0"
+            }
+          ]
+        },
+        "ml_xgboost_sigmoid_6d49ed57d1ee": {
+          "probabilities": {
+            "away": 0.2583308479807922,
+            "draw": 0.24956193893466277,
+            "home": 0.492107213084545
+          },
+          "top_three": [
+            {
+              "probability": 0.11646564443892807,
+              "score": "1-1"
+            },
+            {
+              "probability": 0.08838790609353984,
+              "score": "2-1"
+            },
+            {
+              "probability": 0.0837984496553163,
+              "score": "1-0"
+            }
+          ]
+        },
+        "negative_binomial": {
+          "probabilities": {
+            "away": 0.2264892214153325,
+            "draw": 0.2252620838785572,
+            "home": 0.5482486947061104
+          },
+          "top_three": [
+            {
+              "probability": 0.1051518043945171,
+              "score": "1-1"
+            },
+            {
+              "probability": 0.09843804553022584,
+              "score": "2-1"
+            },
+            {
+              "probability": 0.09346876104689279,
+              "score": "1-0"
+            }
+          ]
+        }
+      },
+      "quote_at": null,
+      "round_id": "18-860ccd1fbfda",
+      "specialist": "form-specialists-v1",
+      "stage": "early",
+      "state_at": "2027-01-02T11:32:08.522235+00:00"
+    },
+    "2026/27:185:projected": {
+      "away": "Newcastle",
+      "checksum": "c30820912d344f1d9447bb8b204514f9746f07583c1c7b8b84a34aa541bbe869",
+      "cutoff": "2027-01-02T11:32:46.491046+00:00",
+      "home": "Chelsea",
+      "inputs": {
+        "Adjusted_Attack_Diff_10": 0.4102148148148148,
+        "Adjusted_Attack_Sum_10": 0.6219099415204679,
+        "Adjusted_Defense_Diff_10": -0.25354970760233925,
+        "Adjusted_Defense_Sum_10": 0.12103430799220272,
+        "Elo_Diff": 13.68538607217829,
+        "Expected_Match_xG": 4.666,
+        "players_attack": 0.34611256283932906,
+        "players_chemistry": 0.07272727272727275,
+        "players_continuity": 0.09090909090909083,
+        "players_defence": 0.18399545453452842,
+        "players_depth": 0.025297025736267277,
+        "players_keeper": -0.31512526652452033,
+        "players_load28": -609.0,
+        "players_load7": 815.0
+      },
+      "issued": "2027-01-02T11:32:49.142709+00:00",
+      "kickoff": "2027-01-03T14:00:00+00:00",
+      "lineup": {
+        "Chelsea": [
+          28,
+          583,
+          149,
+          151,
+          144,
+          40,
+          156,
+          159,
+          154,
+          161,
+          693
+        ],
+        "Newcastle": [
+          567,
+          449,
+          445,
+          593,
+          453,
+          459,
+          456,
+          405,
+          457,
+          634,
+          465
+        ]
+      },
+      "market": null,
+      "match_id": 185,
+      "month": "2027-01",
+      "predictions": {
+        "projected": {
+          "probabilities": {
+            "away": 0.22201403703394937,
+            "draw": 0.21922044055545656,
+            "home": 0.5587655224105942
+          },
+          "top_three": [
+            {
+              "probability": 0.10112964486237923,
+              "score": "1-1"
+            },
+            {
+              "probability": 0.09846999960288452,
+              "score": "2-1"
+            },
+            {
+              "probability": 0.08781725788609811,
+              "score": "1-0"
+            }
+          ]
+        },
+        "projected_blend": {
+          "probabilities": {
+            "away": 0.22439339027287716,
+            "draw": 0.2222314033329874,
+            "home": 0.5533752063941351
+          },
+          "top_three": [
+            {
+              "probability": 0.10312291168950091,
+              "score": "1-1"
+            },
+            {
+              "probability": 0.09844707772221388,
+              "score": "2-1"
+            },
+            {
+              "probability": 0.09056541736965817,
+              "score": "1-0"
+            }
+          ]
+        },
+        "projected_form": {
+          "probabilities": {
+            "away": 0.22677274351180518,
+            "draw": 0.22524236611051832,
+            "home": 0.5479848903776764
+          },
+          "top_three": [
+            {
+              "probability": 0.10511617851662261,
+              "score": "1-1"
+            },
+            {
+              "probability": 0.09842415584154324,
+              "score": "2-1"
+            },
+            {
+              "probability": 0.09331357685321824,
+              "score": "1-0"
+            }
+          ]
+        }
+      },
+      "quote_at": null,
+      "round_id": null,
+      "specialist": "form-specialists-v1",
+      "stage": "projected",
+      "state_at": "2027-01-02T11:32:08.522235+00:00"
+    },
+    "2026/27:185:score": {
+      "away": "Newcastle",
+      "calibration": {
+        "goals": 512,
+        "high": 60,
+        "historical_high": 0.31770334928229665,
+        "historical_mean": 2.8227272727272728,
+        "joint": {
+          "current": [
+            [
+              36,
+              12,
+              6
+            ],
+            [
+              12,
+              22,
+              19
+            ],
+            [
+              39,
+              28,
+              7
+            ]
+          ],
+          "historical": [
+            [
+              705,
+              499,
+              133
+            ],
+            [
+              263,
+              455,
+              272
+            ],
+            [
+              1010,
+              655,
+              188
+            ]
+          ],
+          "previous": [
+            [
+              59,
+              41,
+              14
+            ],
+            [
+              27,
+              47,
+              30
+            ],
+            [
+              81,
+              64,
+              17
+            ]
+          ],
+          "prior": 100,
+          "version": "joint-scores-v1"
+        },
+        "latest_result": "2027-01-01T22:15:51.979710+00:00",
+        "matches": 181,
+        "prior": 100,
+        "production": {
+          "locked_at": "2026-12-30T22:05:00.446168+00:00",
+          "probabilities": [
+            0.3324703529601183,
+            0.24681265652554243,
+            0.4207169905143393
+          ],
+          "version": "603f94bdcd0988c9"
+        },
+        "version": "season-goals-v1"
+      },
+      "checksum": "3c9424af49da8bffd8111347c4c0298351d726747a51986ac0aa6efd0dbd0af9",
+      "cutoff": "2027-01-02T11:32:28.722537+00:00",
+      "home": "Chelsea",
+      "inputs": {
+        "Adjusted_Attack_Diff_10": 0.4102148148148148,
+        "Adjusted_Defense_Diff_10": -0.25354970760233925,
+        "Elo_Diff": 13.68538607217829,
+        "Expected_Match_xG": 4.666
+      },
+      "issued": "2027-01-02T11:32:31.162655+00:00",
+      "kickoff": "2027-01-03T14:00:00+00:00",
+      "lineup": null,
+      "market": null,
+      "match_id": 185,
+      "month": "2027-01",
+      "predictions": {
+        "score_blend_carry": {
+          "probabilities": {
+            "away": 0.3324703529601181,
+            "draw": 0.24681265652554252,
+            "home": 0.4207169905143388
+          },
+          "top_three": [
+            {
+              "probability": 0.11128154605241758,
+              "score": "1-1"
+            },
+            {
+              "probability": 0.08757563603189499,
+              "score": "0-1"
+            },
+            {
+              "probability": 0.07980572720062913,
+              "score": "2-1"
+            }
+          ]
+        },
+        "score_blend_form": {
+          "probabilities": {
+            "away": 0.33247035296011807,
+            "draw": 0.24681265652554246,
+            "home": 0.4207169905143395
+          },
+          "top_three": [
+            {
+              "probability": 0.11518260845639931,
+              "score": "1-1"
+            },
+            {
+              "probability": 0.08680132712275401,
+              "score": "1-2"
+            },
+            {
+              "probability": 0.08229425226130994,
+              "score": "0-1"
+            }
+          ]
+        },
+        "score_blend_mixed": {
+          "probabilities": {
+            "away": 0.3324703529601183,
+            "draw": 0.2468126565255424,
+            "home": 0.42071699051433925
+          },
+          "top_three": [
+            {
+              "probability": 0.11320577430899174,
+              "score": "1-1"
+            },
+            {
+              "probability": 0.08482460527476968,
+              "score": "0-1"
+            },
+            {
+              "probability": 0.08201166060163886,
+              "score": "1-2"
+            }
+          ]
+        },
+        "score_blend_season": {
+          "probabilities": {
+            "away": 0.3324703529601181,
+            "draw": 0.2468126565255424,
+            "home": 0.4207169905143395
+          },
+          "top_three": [
+            {
+              "probability": 0.11513000256556595,
+              "score": "1-1"
+            },
+            {
+              "probability": 0.08680585774796684,
+              "score": "1-2"
+            },
+            {
+              "probability": 0.0820735745176443,
+              "score": "0-1"
+            }
+          ]
+        },
+        "score_blend_separate": {
+          "probabilities": {
+            "away": 0.3324703529601182,
+            "draw": 0.24681265652554243,
+            "home": 0.42071699051433903
+          },
+          "top_three": [
+            {
+              "probability": 0.11067352914204671,
+              "score": "1-1"
+            },
+            {
+              "probability": 0.09061515272560369,
+              "score": "0-1"
+            },
+            {
+              "probability": 0.0777977524019446,
+              "score": "2-1"
+            }
+          ]
+        },
+        "score_blend_tail": {
+          "probabilities": {
+            "away": 0.3324703529601182,
+            "draw": 0.24681265652554243,
+            "home": 0.4207169905143395
+          },
+          "top_three": [
+            {
+              "probability": 0.11370940020782061,
+              "score": "1-1"
+            },
+            {
+              "probability": 0.08573491520317056,
+              "score": "1-2"
+            },
+            {
+              "probability": 0.08128321274804813,
+              "score": "0-1"
+            }
+          ]
+        },
+        "score_carry": {
+          "probabilities": {
+            "away": 0.2267727435118052,
+            "draw": 0.22524236611051826,
+            "home": 0.547984890377677
+          },
+          "top_three": [
+            {
+              "probability": 0.10394715130968074,
+              "score": "2-1"
+            },
+            {
+              "probability": 0.10155605101511132,
+              "score": "1-1"
+            },
+            {
+              "probability": 0.08969763886842468,
+              "score": "1-0"
+            }
+          ]
+        },
+        "score_form": {
+          "probabilities": {
+            "away": 0.22677274351180518,
+            "draw": 0.22524236611051832,
+            "home": 0.5479848903776764
+          },
+          "top_three": [
+            {
+              "probability": 0.10511617851662261,
+              "score": "1-1"
+            },
+            {
+              "probability": 0.09842415584154324,
+              "score": "2-1"
+            },
+            {
+              "probability": 0.09331357685321824,
+              "score": "1-0"
+            }
+          ]
+        },
+        "score_mixed": {
+          "probabilities": {
+            "away": 0.22677274351180512,
+            "draw": 0.22524236611051834,
+            "home": 0.5479848903776765
+          },
+          "top_three": [
+            {
+              "probability": 0.10331211057684064,
+              "score": "1-1"
+            },
+            {
+              "probability": 0.10116601312781637,
+              "score": "2-1"
+            },
+            {
+              "probability": 0.09135949610265892,
+              "score": "1-0"
+            }
+          ]
+        },
+        "score_season": {
+          "probabilities": {
+            "away": 0.22677274351180526,
+            "draw": 0.2252423661105184,
+            "home": 0.5479848903776765
+          },
+          "top_three": [
+            {
+              "probability": 0.10506817013856998,
+              "score": "1-1"
+            },
+            {
+              "probability": 0.09838487494595201,
+              "score": "2-1"
+            },
+            {
+              "probability": 0.09302135333689318,
+              "score": "1-0"
+            }
+          ]
+        },
+        "score_separate": {
+          "probabilities": {
+            "away": 0.22677274351180518,
+            "draw": 0.2252423661105183,
+            "home": 0.5479848903776766
+          },
+          "top_three": [
+            {
+              "probability": 0.10133175931281105,
+              "score": "2-1"
+            },
+            {
+              "probability": 0.10100117198477698,
+              "score": "1-1"
+            },
+            {
+              "probability": 0.09197370366163034,
+              "score": "1-0"
+            }
+          ]
+        },
+        "score_tail": {
+          "probabilities": {
+            "away": 0.22677274351180512,
+            "draw": 0.22524236611051834,
+            "home": 0.5479848903776757
+          },
+          "top_three": [
+            {
+              "probability": 0.10377172188966248,
+              "score": "1-1"
+            },
+            {
+              "probability": 0.09685158848131535,
+              "score": "2-1"
+            },
+            {
+              "probability": 0.09182266353045902,
+              "score": "1-0"
+            }
+          ]
+        }
+      },
+      "quote_at": null,
+      "round_id": null,
+      "specialist": "form-specialists-v1",
+      "stage": "score",
+      "state_at": "2027-01-02T11:32:08.522235+00:00"
+    },
+    "2026/27:185:target": {
+      "away": "Newcastle",
+      "checksum": "84732fb1e1f73413a8de6c2705e67aa332155986e7dcca7f1e1e6271474a1a09",
+      "cutoff": "2027-01-02T11:32:28.722537+00:00",
+      "home": "Chelsea",
+      "inputs": {
+        "Adjusted_Attack_Diff_10": 0.4102148148148148,
+        "Adjusted_Attack_Sum_10": 0.6219099415204679,
+        "Adjusted_Defense_Diff_10": -0.25354970760233925,
+        "Adjusted_Defense_Sum_10": 0.12103430799220272,
+        "Away_Elo": 1517.0219116943304,
+        "Away_Form_Missing_Fraction": 0.0,
+        "Away_Rest_Days": 4.0,
+        "Congestion_Diff": 0.0,
+        "Corner_Diff_roll5": -3.000000000000001,
+        "Dynamic_Away_Rate": 1.5509373236314732,
+        "Dynamic_Home_Rate": 2.10847799414471,
+        "Elo_Diff": 13.68538607217829,
+        "Expected_Match_xG": 4.666,
+        "Foul_Diff_roll5": -0.20000000000000107,
+        "Home_Elo": 1530.7072977665086,
+        "Home_Form_Missing_Fraction": 0.0,
+        "Home_Rest_Days": 4.0,
+        "Rest_Diff": 0.0,
+        "Venue_xG_Attack_Diff": 1.0239999999999998,
+        "xG_Attack_Diff_roll10": 0.5029999999999997,
+        "xG_Attack_Diff_roll3": 0.33000000000000007,
+        "xG_Attack_Diff_roll5": 0.7339999999999998,
+        "xG_Defense_Diff_roll10": 0.24299999999999988,
+        "xG_Defense_Diff_roll3": 1.5533333333333335,
+        "xG_Defense_Diff_roll5": 0.9220000000000002
+      },
+      "issued": "2027-01-02T11:32:31.160746+00:00",
+      "kickoff": "2027-01-03T14:00:00+00:00",
+      "lineup": null,
+      "market": null,
+      "match_id": 185,
+      "month": "2027-01",
+      "predictions": {
+        "target_catboost_3a74a4d50fe0": {
+          "probabilities": {
+            "away": 0.23690320699394057,
+            "draw": 0.24843283182238146,
+            "home": 0.5146639611836782
+          },
+          "top_three": [
+            {
+              "probability": 0.11593871237535387,
+              "score": "1-1"
+            },
+            {
+              "probability": 0.09243934789270579,
+              "score": "2-1"
+            },
+            {
+              "probability": 0.08763952426205672,
+              "score": "1-0"
+            }
+          ]
+        },
+        "target_combined_3a74a4d50fe0": {
+          "probabilities": {
+            "away": 0.23032720695167247,
+            "draw": 0.23337917669886668,
+            "home": 0.536293616349461
+          },
+          "top_three": [
+            {
+              "probability": 0.10894116683727191,
+              "score": "1-1"
+            },
+            {
+              "probability": 0.09631497461304656,
+              "score": "2-1"
+            },
+            {
+              "probability": 0.09148093534982744,
+              "score": "1-0"
+            }
+          ]
+        },
+        "target_default_lightgbm_3a74a4d50fe0": {
+          "probabilities": {
+            "away": 0.2364030130189655,
+            "draw": 0.22347732276433377,
+            "home": 0.5401196642167009
+          },
+          "top_three": [
+            {
+              "probability": 0.10300207401422304,
+              "score": "1-1"
+            },
+            {
+              "probability": 0.09779285424108818,
+              "score": "2-1"
+            },
+            {
+              "probability": 0.08685296218636457,
+              "score": "1-0"
+            }
+          ]
+        },
+        "target_form_3a74a4d50fe0": {
+          "probabilities": {
+            "away": 0.22677274351180518,
+            "draw": 0.22524236611051832,
+            "home": 0.5479848903776764
+          },
+          "top_three": [
+            {
+              "probability": 0.10511617851662261,
+              "score": "1-1"
+            },
+            {
+              "probability": 0.09842415584154324,
+              "score": "2-1"
+            },
+            {
+              "probability": 0.09331357685321824,
+              "score": "1-0"
+            }
+          ]
+        },
+        "target_lightgbm_3a74a4d50fe0": {
+          "probabilities": {
+            "away": 0.22121930893355657,
+            "draw": 0.2280954742164065,
+            "home": 0.5506852168500375
+          },
+          "top_three": [
+            {
+              "probability": 0.10740917954636882,
+              "score": "1-1"
+            },
+            {
+              "probability": 0.0995432059695224,
+              "score": "1-0"
+            },
+            {
+              "probability": 0.09857003191541641,
+              "score": "2-1"
+            }
+          ]
+        }
+      },
+      "quote_at": null,
+      "round_id": null,
+      "stage": "target",
+      "state_at": "2027-01-02T11:32:08.522235+00:00",
+      "target": {
+        "cat": [
+          0.2369032069939405,
+          0.2484328318223815,
+          0.514663961183678
+        ],
+        "default": [
+          1.898852138211983,
+          1.1859362239506188
+        ],
+        "fitted_at": "2026-12-18T23:43:25.840548+00:00",
+        "form": [
+          1.8726737830557427,
+          1.1264832199281118
+        ],
+        "light": [
+          1.835411690727299,
+          1.0790206975979335
+        ],
+        "version": "3a74a4d50fe0b42491cb4eb27e140ca4387d2d7694be77e4190d6e0ddf47503e",
+        "weights": {
+          "catboost": 0.35086878760636414,
+          "lightgbm": 0.028155542704896067
+        }
+      }
+    },
     "2026/27:186:early": {
       "away": "Everton",
       "boost": {
@@ -36777,6 +37882,1111 @@
         "light": [
           3.0823793833598847,
           0.7183196374196832
+        ],
+        "version": "3a74a4d50fe0b42491cb4eb27e140ca4387d2d7694be77e4190d6e0ddf47503e",
+        "weights": {
+          "catboost": 0.35086878760636414,
+          "lightgbm": 0.028155542704896067
+        }
+      }
+    },
+    "2026/27:188:early": {
+      "away": "Tottenham",
+      "boost": {
+        "features": {
+          "Adjusted_Attack_Diff_10": -0.09611832358674466,
+          "Adjusted_Attack_Sum_10": 0.4101035087719299,
+          "Adjusted_Defense_Diff_10": 0.004183430799220289,
+          "Adjusted_Defense_Sum_10": -0.3076933723196881,
+          "Away_Congestion_Flag": 0.0,
+          "Away_Elo": 1479.2065270796222,
+          "Away_Form_Missing_Fraction": 0.0,
+          "Congestion_Diff": 0.0,
+          "Corner_Diff_roll5": 0.40000000000000036,
+          "Dynamic_Away_Rate": 0.9365758687776069,
+          "Dynamic_Home_Rate": 1.6356965361928106,
+          "Elo_Diff": 164.10838315016895,
+          "Expected_Match_xG": 3.772,
+          "Foul_Diff_roll5": 0.0,
+          "Home_Congestion_Flag": 0.0,
+          "Home_Elo": 1643.3149102297912,
+          "Home_Form_Missing_Fraction": 0.0,
+          "Rest_Diff": 0.0,
+          "Venue_xG_Attack_Diff": 0.2659999999999998,
+          "xG_Attack_Diff_roll10": 0.4359999999999997,
+          "xG_Attack_Diff_roll3": -0.2999999999999998,
+          "xG_Attack_Diff_roll5": 0.11799999999999988,
+          "xG_Defense_Diff_roll10": 0.595,
+          "xG_Defense_Diff_roll3": 0.3333333333333335,
+          "xG_Defense_Diff_roll5": 0.45199999999999996
+        },
+        "fitted_at": "2026-12-18T23:16:26.686408+00:00",
+        "outcomes": {
+          "catboost_sigmoid": [
+            0.14592571384771966,
+            0.20209213829573508,
+            0.6519821478565453
+          ],
+          "dynamic_sigmoid": [
+            0.15789203514789127,
+            0.1951750675478071,
+            0.6469328973043016
+          ],
+          "fixed_raw": [
+            0.19298907383232822,
+            0.19512621488158088,
+            0.6118847112860909
+          ],
+          "lightgbm_sigmoid": [
+            0.16142287354069537,
+            0.194268263258996,
+            0.6443088632003086
+          ],
+          "stack_sigmoid": [
+            0.15575825479877056,
+            0.20065424607560364,
+            0.6435874991256257
+          ],
+          "xgboost_sigmoid": [
+            0.18078934362816804,
+            0.17774578659849036,
+            0.6414648697733416
+          ]
+        },
+        "selected": "form_raw",
+        "version": "6d49ed57d1eef47e7f844192177d322dec4658c70faae246ae84516b52369108"
+      },
+      "checksum": "d92a318e4a48f3843efef5bd8f2989c01fe5a06d0e9e5d499d273c9734a14948",
+      "cutoff": "2027-01-02T11:32:28.722537+00:00",
+      "home": "Man City",
+      "inputs": {
+        "Adjusted_Attack_Diff_10": -0.09611832358674466,
+        "Adjusted_Attack_Sum_10": 0.4101035087719299,
+        "Adjusted_Defense_Diff_10": 0.004183430799220289,
+        "Adjusted_Defense_Sum_10": -0.3076933723196881,
+        "Dynamic_Away_Rate": 0.9365758687776069,
+        "Dynamic_Home_Rate": 1.6356965361928106,
+        "Elo_Diff": 164.10838315016895,
+        "Expected_Match_xG": 3.772,
+        "away_log_mean": -0.10355995766200013,
+        "away_log_var": 0.040326698657851726,
+        "home_log_mean": 0.6223762758044117,
+        "home_log_var": 0.03497194715900394
+      },
+      "issued": "2027-01-02T11:32:31.178139+00:00",
+      "kickoff": "2027-01-03T16:30:00+00:00",
+      "lineup": null,
+      "market": null,
+      "match_id": 188,
+      "month": "2027-01",
+      "predictions": {
+        "bayesian": {
+          "probabilities": {
+            "away": 0.18271470224649758,
+            "draw": 0.21979374970172855,
+            "home": 0.597491548051774
+          },
+          "top_three": [
+            {
+              "probability": 0.11499490922842752,
+              "score": "1-0"
+            },
+            {
+              "probability": 0.10576087708054834,
+              "score": "2-0"
+            },
+            {
+              "probability": 0.10200434704520647,
+              "score": "1-1"
+            }
+          ]
+        },
+        "bivariate": {
+          "probabilities": {
+            "away": 0.18634232139580703,
+            "draw": 0.2143080574975933,
+            "home": 0.5993496211065993
+          },
+          "top_three": [
+            {
+              "probability": 0.10093859111841294,
+              "score": "1-1"
+            },
+            {
+              "probability": 0.10072172379712847,
+              "score": "1-0"
+            },
+            {
+              "probability": 0.09955504541818143,
+              "score": "2-1"
+            }
+          ]
+        },
+        "conditional": {
+          "probabilities": {
+            "away": 0.18634232139580714,
+            "draw": 0.21430805749759332,
+            "home": 0.5993496211065994
+          },
+          "top_three": [
+            {
+              "probability": 0.1051620512651274,
+              "score": "1-0"
+            },
+            {
+              "probability": 0.10138930211757055,
+              "score": "2-0"
+            },
+            {
+              "probability": 0.10048046259312209,
+              "score": "1-1"
+            }
+          ]
+        },
+        "dynamic": {
+          "probabilities": {
+            "away": 0.19544969630513578,
+            "draw": 0.222407176217552,
+            "home": 0.582143127477312
+          },
+          "top_three": [
+            {
+              "probability": 0.1059881017087814,
+              "score": "1-0"
+            },
+            {
+              "probability": 0.10531356690778204,
+              "score": "1-1"
+            },
+            {
+              "probability": 0.09986224503289984,
+              "score": "2-0"
+            }
+          ]
+        },
+        "early_draws": {
+          "probabilities": {
+            "away": 0.18620943910513071,
+            "draw": 0.21005518188896258,
+            "home": 0.6037353790059068
+          },
+          "top_three": [
+            {
+              "probability": 0.10191455756389277,
+              "score": "1-0"
+            },
+            {
+              "probability": 0.10046089559419073,
+              "score": "2-0"
+            },
+            {
+              "probability": 0.10008639607548415,
+              "score": "2-1"
+            }
+          ]
+        },
+        "early_form": {
+          "probabilities": {
+            "away": 0.18521708133144477,
+            "draw": 0.21426500006360918,
+            "home": 0.6005179186049463
+          },
+          "top_three": [
+            {
+              "probability": 0.10137142879482318,
+              "score": "1-0"
+            },
+            {
+              "probability": 0.10099353497783378,
+              "score": "1-1"
+            },
+            {
+              "probability": 0.09992551376191919,
+              "score": "2-0"
+            }
+          ]
+        },
+        "early_levels": {
+          "probabilities": {
+            "away": 0.18109756090439943,
+            "draw": 0.21398723631338692,
+            "home": 0.6049152027822133
+          },
+          "top_three": [
+            {
+              "probability": 0.10364275877157623,
+              "score": "1-0"
+            },
+            {
+              "probability": 0.10202078328338515,
+              "score": "2-0"
+            },
+            {
+              "probability": 0.1011012917047961,
+              "score": "1-1"
+            }
+          ]
+        },
+        "early_totals": {
+          "probabilities": {
+            "away": 0.18501849397927822,
+            "draw": 0.2130240091588697,
+            "home": 0.6019574968618524
+          },
+          "top_three": [
+            {
+              "probability": 0.10022181027468993,
+              "score": "1-1"
+            },
+            {
+              "probability": 0.0998120144994861,
+              "score": "1-0"
+            },
+            {
+              "probability": 0.09956907698070326,
+              "score": "2-1"
+            }
+          ]
+        },
+        "ensemble": {
+          "probabilities": {
+            "away": 0.18523898606582018,
+            "draw": 0.21597652316864038,
+            "home": 0.5987844907655394
+          },
+          "top_three": [
+            {
+              "probability": 0.10506289333825945,
+              "score": "1-0"
+            },
+            {
+              "probability": 0.1012937015384299,
+              "score": "2-0"
+            },
+            {
+              "probability": 0.10126273930453056,
+              "score": "1-1"
+            }
+          ]
+        },
+        "form": {
+          "probabilities": {
+            "away": 0.18634232139580703,
+            "draw": 0.2143080574975933,
+            "home": 0.5993496211065993
+          },
+          "top_three": [
+            {
+              "probability": 0.10093859111841294,
+              "score": "1-1"
+            },
+            {
+              "probability": 0.10072172379712847,
+              "score": "1-0"
+            },
+            {
+              "probability": 0.09955504541818143,
+              "score": "2-1"
+            }
+          ]
+        },
+        "ml_catboost_sigmoid_6d49ed57d1ee": {
+          "probabilities": {
+            "away": 0.14592571384771957,
+            "draw": 0.20209213829573502,
+            "home": 0.6519821478565448
+          },
+          "top_three": [
+            {
+              "probability": 0.11005893384576064,
+              "score": "1-0"
+            },
+            {
+              "probability": 0.10848910427104819,
+              "score": "2-0"
+            },
+            {
+              "probability": 0.10808467708478722,
+              "score": "2-1"
+            }
+          ]
+        },
+        "ml_dynamic_sigmoid_6d49ed57d1ee": {
+          "probabilities": {
+            "away": 0.1578920351478912,
+            "draw": 0.19517506754780709,
+            "home": 0.6469328973043018
+          },
+          "top_three": [
+            {
+              "probability": 0.10920658668514126,
+              "score": "1-0"
+            },
+            {
+              "probability": 0.10764891459491378,
+              "score": "2-0"
+            },
+            {
+              "probability": 0.10724761947937021,
+              "score": "2-1"
+            }
+          ]
+        },
+        "ml_fixed_raw_6d49ed57d1ee": {
+          "probabilities": {
+            "away": 0.19298907383232808,
+            "draw": 0.1951262148815808,
+            "home": 0.611884711286091
+          },
+          "top_three": [
+            {
+              "probability": 0.10329021919091824,
+              "score": "1-0"
+            },
+            {
+              "probability": 0.1018169354219543,
+              "score": "2-0"
+            },
+            {
+              "probability": 0.10143738083918682,
+              "score": "2-1"
+            }
+          ]
+        },
+        "ml_lightgbm_sigmoid_6d49ed57d1ee": {
+          "probabilities": {
+            "away": 0.16142287354069526,
+            "draw": 0.19426826325899596,
+            "home": 0.6443088632003081
+          },
+          "top_three": [
+            {
+              "probability": 0.10876363223184857,
+              "score": "1-0"
+            },
+            {
+              "probability": 0.10721227823845096,
+              "score": "2-0"
+            },
+            {
+              "probability": 0.1068126108219676,
+              "score": "2-1"
+            }
+          ]
+        },
+        "ml_stack_sigmoid_6d49ed57d1ee": {
+          "probabilities": {
+            "away": 0.15575825479877048,
+            "draw": 0.20065424607560362,
+            "home": 0.6435874991256253
+          },
+          "top_three": [
+            {
+              "probability": 0.10864186116612962,
+              "score": "1-0"
+            },
+            {
+              "probability": 0.10709224405872235,
+              "score": "2-0"
+            },
+            {
+              "probability": 0.10669302410731751,
+              "score": "2-1"
+            }
+          ]
+        },
+        "ml_xgboost_sigmoid_6d49ed57d1ee": {
+          "probabilities": {
+            "away": 0.18078934362816776,
+            "draw": 0.17774578659849044,
+            "home": 0.6414648697733416
+          },
+          "top_three": [
+            {
+              "probability": 0.10828354717819275,
+              "score": "1-0"
+            },
+            {
+              "probability": 0.10673904089528326,
+              "score": "2-0"
+            },
+            {
+              "probability": 0.1063411376195255,
+              "score": "2-1"
+            }
+          ]
+        },
+        "negative_binomial": {
+          "probabilities": {
+            "away": 0.18634232139580703,
+            "draw": 0.2143080574975933,
+            "home": 0.5993496211065993
+          },
+          "top_three": [
+            {
+              "probability": 0.10093859111841294,
+              "score": "1-1"
+            },
+            {
+              "probability": 0.10072172379712847,
+              "score": "1-0"
+            },
+            {
+              "probability": 0.09955504541818143,
+              "score": "2-1"
+            }
+          ]
+        }
+      },
+      "quote_at": null,
+      "round_id": "18-860ccd1fbfda",
+      "specialist": "form-specialists-v1",
+      "stage": "early",
+      "state_at": "2027-01-02T11:32:08.522235+00:00"
+    },
+    "2026/27:188:projected": {
+      "away": "Tottenham",
+      "checksum": "48837f55ce21ed9c0896d0b4d1d7f2888a677a4b073649257f273614e2ce936d",
+      "cutoff": "2027-01-02T11:32:46.491046+00:00",
+      "home": "Man City",
+      "inputs": {
+        "Adjusted_Attack_Diff_10": -0.09611832358674466,
+        "Adjusted_Attack_Sum_10": 0.4101035087719299,
+        "Adjusted_Defense_Diff_10": 0.004183430799220289,
+        "Adjusted_Defense_Sum_10": -0.3076933723196881,
+        "Elo_Diff": 164.10838315016895,
+        "Expected_Match_xG": 3.772,
+        "players_attack": 0.2640803926506066,
+        "players_chemistry": 0.11515151515151523,
+        "players_continuity": 0.0,
+        "players_defence": -0.15057392225242938,
+        "players_depth": 0.07543376507208144,
+        "players_keeper": -0.12181216931216934,
+        "players_load28": -443.0,
+        "players_load7": -15.0
+      },
+      "issued": "2027-01-02T11:32:49.146718+00:00",
+      "kickoff": "2027-01-03T16:30:00+00:00",
+      "lineup": {
+        "Man City": [
+          384,
+          388,
+          390,
+          393,
+          391,
+          481,
+          400,
+          616,
+          155,
+          397,
+          411
+        ],
+        "Tottenham": [
+          496,
+          503,
+          499,
+          112,
+          502,
+          525,
+          515,
+          522,
+          512,
+          601,
+          526
+        ]
+      },
+      "market": null,
+      "match_id": 188,
+      "month": "2027-01",
+      "predictions": {
+        "projected": {
+          "probabilities": {
+            "away": 0.22393891080262707,
+            "draw": 0.2263262082824799,
+            "home": 0.5497348809148928
+          },
+          "top_three": [
+            {
+              "probability": 0.10607100274979794,
+              "score": "1-1"
+            },
+            {
+              "probability": 0.09854075165764721,
+              "score": "2-1"
+            },
+            {
+              "probability": 0.09600488751879034,
+              "score": "1-0"
+            }
+          ]
+        },
+        "projected_blend": {
+          "probabilities": {
+            "away": 0.20457799606703578,
+            "draw": 0.22029560417304453,
+            "home": 0.5751263997599193
+          },
+          "top_three": [
+            {
+              "probability": 0.10353226886381586,
+              "score": "1-1"
+            },
+            {
+              "probability": 0.09904688085233654,
+              "score": "2-1"
+            },
+            {
+              "probability": 0.09868815815680676,
+              "score": "1-0"
+            }
+          ]
+        },
+        "projected_form": {
+          "probabilities": {
+            "away": 0.18521708133144477,
+            "draw": 0.21426500006360918,
+            "home": 0.6005179186049463
+          },
+          "top_three": [
+            {
+              "probability": 0.10137142879482318,
+              "score": "1-0"
+            },
+            {
+              "probability": 0.10099353497783378,
+              "score": "1-1"
+            },
+            {
+              "probability": 0.09992551376191919,
+              "score": "2-0"
+            }
+          ]
+        }
+      },
+      "quote_at": null,
+      "round_id": null,
+      "specialist": "form-specialists-v1",
+      "stage": "projected",
+      "state_at": "2027-01-02T11:32:08.522235+00:00"
+    },
+    "2026/27:188:score": {
+      "away": "Tottenham",
+      "calibration": {
+        "goals": 512,
+        "high": 60,
+        "historical_high": 0.31770334928229665,
+        "historical_mean": 2.8227272727272728,
+        "joint": {
+          "current": [
+            [
+              36,
+              12,
+              6
+            ],
+            [
+              12,
+              22,
+              19
+            ],
+            [
+              39,
+              28,
+              7
+            ]
+          ],
+          "historical": [
+            [
+              705,
+              499,
+              133
+            ],
+            [
+              263,
+              455,
+              272
+            ],
+            [
+              1010,
+              655,
+              188
+            ]
+          ],
+          "previous": [
+            [
+              59,
+              41,
+              14
+            ],
+            [
+              27,
+              47,
+              30
+            ],
+            [
+              81,
+              64,
+              17
+            ]
+          ],
+          "prior": 100,
+          "version": "joint-scores-v1"
+        },
+        "latest_result": "2027-01-01T22:15:51.979710+00:00",
+        "matches": 181,
+        "prior": 100,
+        "production": {
+          "locked_at": "2026-12-30T22:05:00.447432+00:00",
+          "probabilities": [
+            0.16676095468730884,
+            0.19216388436693743,
+            0.6410751609457538
+          ],
+          "version": "603f94bdcd0988c9"
+        },
+        "version": "season-goals-v1"
+      },
+      "checksum": "0b2dfe6da46e5c3f5b9b40371042b1cebe3cf722e281327671e4582113ab9142",
+      "cutoff": "2027-01-02T11:32:28.722537+00:00",
+      "home": "Man City",
+      "inputs": {
+        "Adjusted_Attack_Diff_10": -0.09611832358674466,
+        "Adjusted_Defense_Diff_10": 0.004183430799220289,
+        "Elo_Diff": 164.10838315016895,
+        "Expected_Match_xG": 3.772
+      },
+      "issued": "2027-01-02T11:32:31.184901+00:00",
+      "kickoff": "2027-01-03T16:30:00+00:00",
+      "lineup": null,
+      "market": null,
+      "match_id": 188,
+      "month": "2027-01",
+      "predictions": {
+        "score_blend_carry": {
+          "probabilities": {
+            "away": 0.16676095468730875,
+            "draw": 0.1921638843669374,
+            "home": 0.6410751609457535
+          },
+          "top_three": [
+            {
+              "probability": 0.11242658256634938,
+              "score": "2-1"
+            },
+            {
+              "probability": 0.10419705938416338,
+              "score": "1-0"
+            },
+            {
+              "probability": 0.10271084086737707,
+              "score": "2-0"
+            }
+          ]
+        },
+        "score_blend_form": {
+          "probabilities": {
+            "away": 0.16676095468730856,
+            "draw": 0.1921638843669374,
+            "home": 0.6410751609457537
+          },
+          "top_three": [
+            {
+              "probability": 0.10821776172959482,
+              "score": "1-0"
+            },
+            {
+              "probability": 0.10667419377980546,
+              "score": "2-0"
+            },
+            {
+              "probability": 0.1062765322420234,
+              "score": "2-1"
+            }
+          ]
+        },
+        "score_blend_mixed": {
+          "probabilities": {
+            "away": 0.16676095468730873,
+            "draw": 0.1921638843669374,
+            "home": 0.6410751609457538
+          },
+          "top_three": [
+            {
+              "probability": 0.10933149356622926,
+              "score": "2-1"
+            },
+            {
+              "probability": 0.10603912285773197,
+              "score": "1-0"
+            },
+            {
+              "probability": 0.10459945433599671,
+              "score": "2-0"
+            }
+          ]
+        },
+        "score_blend_season": {
+          "probabilities": {
+            "away": 0.16676095468730878,
+            "draw": 0.19216388436693746,
+            "home": 0.6410751609457539
+          },
+          "top_three": [
+            {
+              "probability": 0.10788118633130048,
+              "score": "1-0"
+            },
+            {
+              "probability": 0.1064880678046163,
+              "score": "2-0"
+            },
+            {
+              "probability": 0.10623640456610907,
+              "score": "2-1"
+            }
+          ]
+        },
+        "score_blend_separate": {
+          "probabilities": {
+            "away": 0.16676095468730898,
+            "draw": 0.19216388436693746,
+            "home": 0.6410751609457532
+          },
+          "top_three": [
+            {
+              "probability": 0.1094521117565293,
+              "score": "2-1"
+            },
+            {
+              "probability": 0.10669898089181847,
+              "score": "1-0"
+            },
+            {
+              "probability": 0.10517707612731843,
+              "score": "2-0"
+            }
+          ]
+        },
+        "score_blend_tail": {
+          "probabilities": {
+            "away": 0.1667609546873087,
+            "draw": 0.19216388436693746,
+            "home": 0.6410751609457536
+          },
+          "top_three": [
+            {
+              "probability": 0.1064950924835356,
+              "score": "1-0"
+            },
+            {
+              "probability": 0.10497609588870505,
+              "score": "2-0"
+            },
+            {
+              "probability": 0.10458476454377237,
+              "score": "2-1"
+            }
+          ]
+        },
+        "score_carry": {
+          "probabilities": {
+            "away": 0.18521708133144463,
+            "draw": 0.21426500006360918,
+            "home": 0.6005179186049461
+          },
+          "top_three": [
+            {
+              "probability": 0.10531398106114447,
+              "score": "2-1"
+            },
+            {
+              "probability": 0.0978733714746449,
+              "score": "1-1"
+            },
+            {
+              "probability": 0.09760509381430935,
+              "score": "1-0"
+            }
+          ]
+        },
+        "score_form": {
+          "probabilities": {
+            "away": 0.18521708133144477,
+            "draw": 0.21426500006360918,
+            "home": 0.6005179186049463
+          },
+          "top_three": [
+            {
+              "probability": 0.10137142879482318,
+              "score": "1-0"
+            },
+            {
+              "probability": 0.10099353497783378,
+              "score": "1-1"
+            },
+            {
+              "probability": 0.09992551376191919,
+              "score": "2-0"
+            }
+          ]
+        },
+        "score_mixed": {
+          "probabilities": {
+            "away": 0.18521708133144466,
+            "draw": 0.21426500006360913,
+            "home": 0.6005179186049463
+          },
+          "top_three": [
+            {
+              "probability": 0.10241470104301495,
+              "score": "2-1"
+            },
+            {
+              "probability": 0.09941767420261782,
+              "score": "1-1"
+            },
+            {
+              "probability": 0.0993306202275519,
+              "score": "1-0"
+            }
+          ]
+        },
+        "score_season": {
+          "probabilities": {
+            "away": 0.1852170813314447,
+            "draw": 0.21426500006360913,
+            "home": 0.6005179186049467
+          },
+          "top_three": [
+            {
+              "probability": 0.10105614664079444,
+              "score": "1-0"
+            },
+            {
+              "probability": 0.10096197693059077,
+              "score": "1-1"
+            },
+            {
+              "probability": 0.09975116293688649,
+              "score": "2-0"
+            }
+          ]
+        },
+        "score_separate": {
+          "probabilities": {
+            "away": 0.18521708133144454,
+            "draw": 0.21426500006360913,
+            "home": 0.6005179186049462
+          },
+          "top_three": [
+            {
+              "probability": 0.10252768839457295,
+              "score": "2-1"
+            },
+            {
+              "probability": 0.09994873273189506,
+              "score": "1-0"
+            },
+            {
+              "probability": 0.09852311037562685,
+              "score": "2-0"
+            }
+          ]
+        },
+        "score_tail": {
+          "probabilities": {
+            "away": 0.18521708133144474,
+            "draw": 0.2142650000636091,
+            "home": 0.6005179186049465
+          },
+          "top_three": [
+            {
+              "probability": 0.0997976063808169,
+              "score": "1-1"
+            },
+            {
+              "probability": 0.09975774320363281,
+              "score": "1-0"
+            },
+            {
+              "probability": 0.0983348450333934,
+              "score": "2-0"
+            }
+          ]
+        }
+      },
+      "quote_at": null,
+      "round_id": null,
+      "specialist": "form-specialists-v1",
+      "stage": "score",
+      "state_at": "2027-01-02T11:32:08.522235+00:00"
+    },
+    "2026/27:188:target": {
+      "away": "Tottenham",
+      "checksum": "03918326405399d389d25bd817c0bef809d69ed7fcb31be8e88f81255e9a4690",
+      "cutoff": "2027-01-02T11:32:28.722537+00:00",
+      "home": "Man City",
+      "inputs": {
+        "Adjusted_Attack_Diff_10": -0.09611832358674466,
+        "Adjusted_Attack_Sum_10": 0.4101035087719299,
+        "Adjusted_Defense_Diff_10": 0.004183430799220289,
+        "Adjusted_Defense_Sum_10": -0.3076933723196881,
+        "Away_Elo": 1479.2065270796222,
+        "Away_Form_Missing_Fraction": 0.0,
+        "Away_Rest_Days": 5.0,
+        "Congestion_Diff": 0.0,
+        "Corner_Diff_roll5": 0.40000000000000036,
+        "Dynamic_Away_Rate": 0.9365758687776069,
+        "Dynamic_Home_Rate": 1.6356965361928106,
+        "Elo_Diff": 164.10838315016895,
+        "Expected_Match_xG": 3.772,
+        "Foul_Diff_roll5": 0.0,
+        "Home_Elo": 1643.3149102297912,
+        "Home_Form_Missing_Fraction": 0.0,
+        "Home_Rest_Days": 5.0,
+        "Rest_Diff": 0.0,
+        "Venue_xG_Attack_Diff": 0.2659999999999998,
+        "xG_Attack_Diff_roll10": 0.4359999999999997,
+        "xG_Attack_Diff_roll3": -0.2999999999999998,
+        "xG_Attack_Diff_roll5": 0.11799999999999988,
+        "xG_Defense_Diff_roll10": 0.595,
+        "xG_Defense_Diff_roll3": 0.3333333333333335,
+        "xG_Defense_Diff_roll5": 0.45199999999999996
+      },
+      "issued": "2027-01-02T11:32:31.183092+00:00",
+      "kickoff": "2027-01-03T16:30:00+00:00",
+      "lineup": null,
+      "market": null,
+      "match_id": 188,
+      "month": "2027-01",
+      "predictions": {
+        "target_catboost_3a74a4d50fe0": {
+          "probabilities": {
+            "away": 0.17353731315509277,
+            "draw": 0.1754433205944887,
+            "home": 0.6510193662504183
+          },
+          "top_three": [
+            {
+              "probability": 0.10989640989100974,
+              "score": "1-0"
+            },
+            {
+              "probability": 0.10832889848259103,
+              "score": "2-0"
+            },
+            {
+              "probability": 0.10792506851368829,
+              "score": "2-1"
+            }
+          ]
+        },
+        "target_combined_3a74a4d50fe0": {
+          "probabilities": {
+            "away": 0.18111901523188476,
+            "draw": 0.200643684455436,
+            "home": 0.6182373003126792
+          },
+          "top_three": [
+            {
+              "probability": 0.10370666457403756,
+              "score": "1-0"
+            },
+            {
+              "probability": 0.10253808796486584,
+              "score": "2-0"
+            },
+            {
+              "probability": 0.10224364019610657,
+              "score": "2-1"
+            }
+          ]
+        },
+        "target_default_lightgbm_3a74a4d50fe0": {
+          "probabilities": {
+            "away": 0.19633237027174147,
+            "draw": 0.21745801735906053,
+            "home": 0.5862096123691983
+          },
+          "top_three": [
+            {
+              "probability": 0.10220810172606715,
+              "score": "1-1"
+            },
+            {
+              "probability": 0.09944667766208458,
+              "score": "2-1"
+            },
+            {
+              "probability": 0.09892853398658184,
+              "score": "1-0"
+            }
+          ]
+        },
+        "target_form_3a74a4d50fe0": {
+          "probabilities": {
+            "away": 0.18521708133144477,
+            "draw": 0.21426500006360918,
+            "home": 0.6005179186049463
+          },
+          "top_three": [
+            {
+              "probability": 0.10137142879482318,
+              "score": "1-0"
+            },
+            {
+              "probability": 0.10099353497783378,
+              "score": "1-1"
+            },
+            {
+              "probability": 0.09992551376191919,
+              "score": "2-0"
+            }
+          ]
+        },
+        "target_lightgbm_3a74a4d50fe0": {
+          "probabilities": {
+            "away": 0.1614226069665438,
+            "draw": 0.1909995682209406,
+            "home": 0.6475778248125157
+          },
+          "top_three": [
+            {
+              "probability": 0.09817056651276465,
+              "score": "2-1"
+            },
+            {
+              "probability": 0.09525947198986646,
+              "score": "2-0"
+            },
+            {
+              "probability": 0.08750870644262114,
+              "score": "1-1"
+            }
+          ]
+        }
+      },
+      "quote_at": null,
+      "round_id": null,
+      "stage": "target",
+      "state_at": "2027-01-02T11:32:08.522235+00:00",
+      "target": {
+        "cat": [
+          0.1735373131550929,
+          0.1754433205944887,
+          0.6510193662504183
+        ],
+        "default": [
+          1.9459646736932148,
+          1.0331508777834526
+        ],
+        "fitted_at": "2026-12-18T23:43:25.840548+00:00",
+        "form": [
+          1.9714729278240608,
+          0.9962721861427618
+        ],
+        "light": [
+          2.24367541250617,
+          1.0305596332006528
         ],
         "version": "3a74a4d50fe0b42491cb4eb27e140ca4387d2d7694be77e4190d6e0ddf47503e",
         "weights": {
